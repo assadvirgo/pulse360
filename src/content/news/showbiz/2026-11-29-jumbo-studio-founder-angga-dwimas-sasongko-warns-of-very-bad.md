@@ -5,7 +5,7 @@ countryCode: ID
 description: Indonesia's film industry is facing significant challenges, as noted
   by Angga Dwimas Sasongko, founder of Visinema. He highlighted that the Jakarta Composite
   Index has decreased…
-displayOrder: 1
+displayOrder: 999
 heroImage: ''
 importance: 58.8
 pubDate: '2026-11-29T10:18:38Z'

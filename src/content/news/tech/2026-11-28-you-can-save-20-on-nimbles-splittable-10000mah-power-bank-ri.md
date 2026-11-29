@@ -5,7 +5,7 @@ countryCode: US
 description: Nimble's 10,000mAh SharePower portable charger is currently available
   at a discounted price of $59.96, reflecting a $20 savings due to a Black Friday
   promotion. This price is…
-displayOrder: 8
+displayOrder: 999
 heroImage: ''
 importance: 48.2
 pubDate: '2026-11-28T18:15:00Z'

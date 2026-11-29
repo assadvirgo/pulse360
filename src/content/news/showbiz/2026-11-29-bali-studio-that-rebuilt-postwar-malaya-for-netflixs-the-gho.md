@@ -5,7 +5,7 @@ countryCode: ID
 description: A beachfront studio in Bali has completed the construction of 14 sets
   designed to represent 1948 Malaya for Netflix’s production of "The Ghost and the
   Gun." The studio, Viking…
-displayOrder: 7
+displayOrder: 999
 heroImage: ''
 importance: 50.8
 pubDate: '2026-11-29T07:16:52Z'

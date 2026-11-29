@@ -5,7 +5,7 @@ countryCode: ID
 description: Former Indonesian Trade Minister Tom Lembong advocated for financing
   Indonesian films as portfolios rather than funding individual projects during a
   panel at the JAFF Market. The…
-displayOrder: 4
+displayOrder: 999
 heroImage: ''
 importance: 48.8
 pubDate: '2026-11-29T10:01:19Z'

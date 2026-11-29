@@ -5,7 +5,7 @@ countryCode: ID
 description: A German restoration specialist in Bali is working to restore the original
   colors of "Pernikahan Berdarah," a 1987 Indonesian film that has faded to a single
   shade of red. Charles…
-displayOrder: 5
+displayOrder: 999
 heroImage: ''
 importance: 48.8
 pubDate: '2026-11-29T08:55:17Z'

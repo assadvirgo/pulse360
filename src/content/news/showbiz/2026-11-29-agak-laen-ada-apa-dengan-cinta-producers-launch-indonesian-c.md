@@ -5,7 +5,7 @@ countryCode: ID
 description: Five Indonesian companies have formed a consortium named Sinerona to
   support new production houses in the local film industry. The consortium was announced
   at the JAFF Market in…
-displayOrder: 6
+displayOrder: 999
 heroImage: ''
 importance: 50.8
 pubDate: '2026-11-29T07:57:56Z'
