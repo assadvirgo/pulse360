@@ -3,7 +3,7 @@ category: Tech
 description: The cost of flagship smartphones has significantly increased, with prices
   now starting at $1,000 or more. The Verge notes that before the RAM crisis, high-end
   phones were…
-displayOrder: 12
+displayOrder: 11
 heroImage: ''
 importance: 44.2
 pubDate: '2026-11-28T17:15:00Z'

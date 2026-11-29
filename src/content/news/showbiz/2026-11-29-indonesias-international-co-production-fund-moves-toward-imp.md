@@ -5,7 +5,7 @@ countryCode: ID
 description: Indonesia's international co-production fund, developed in collaboration
   with France's CNC, is set to move into implementation in the coming weeks. Six Indonesian
   projects are…
-displayOrder: 1
+displayOrder: 999
 heroImage: ''
 importance: 67.8
 pubDate: '2026-11-29T00:02:33Z'

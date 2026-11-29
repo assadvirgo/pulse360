@@ -5,7 +5,7 @@ countryCode: CM
 description: Auguste Bernard Kouemo Yanghu’s film “House of the Wind” won the top
   prize, the Étoile d’Or, at the Marrakech Film Festival. This year marked a record-breaking
   event for the…
-displayOrder: 5
+displayOrder: 999
 heroImage: ''
 importance: 48.8
 pubDate: '2026-11-28T20:45:04Z'

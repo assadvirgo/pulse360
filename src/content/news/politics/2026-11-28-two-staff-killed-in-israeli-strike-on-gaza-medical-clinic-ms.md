@@ -5,7 +5,7 @@ countryCode: IL
 description: Two staff members of Médecins Sans Frontières (MSF) were killed in an
   Israeli strike on a medical clinic in Gaza. The Israeli military stated that the
   strike targeted "Hamas…
-displayOrder: 13
+displayOrder: 999
 heroImage: ''
 importance: 45.2
 pubDate: '2026-11-28T10:34:58Z'

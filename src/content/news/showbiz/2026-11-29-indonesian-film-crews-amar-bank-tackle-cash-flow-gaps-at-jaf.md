@@ -5,7 +5,7 @@ countryCode: ID
 description: Three Indonesian guilds representing editors, cinematographers, and casting
   directors participated in a panel with Amar Bank at the 2026 JAFF Market. The discussion
   focused on how…
-displayOrder: 3
+displayOrder: 999
 heroImage: ''
 importance: 47.8
 pubDate: '2026-11-29T00:09:29Z'

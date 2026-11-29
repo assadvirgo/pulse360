@@ -5,7 +5,7 @@ countryCode: US
 description: Nathan Fillion provided an update on the animated reboot of "Firefly,"
   indicating that the project is progressing. He mentioned that he is adapting to
   new methods to reprise his…
-displayOrder: 4
+displayOrder: 999
 heroImage: ''
 importance: 53.0
 pubDate: '2026-11-28T20:32:57Z'
