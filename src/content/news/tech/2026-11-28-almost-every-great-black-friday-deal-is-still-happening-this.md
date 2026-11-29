@@ -3,7 +3,7 @@ category: Tech
 description: Black Friday has passed, but many deals are still available this weekend.
   Some retailers plan to end their promotions early Sunday morning, while expired
   deals may return for…
-displayOrder: 7
+displayOrder: 11
 heroImage: ''
 importance: 52.2
 pubDate: '2026-11-28T15:17:57Z'

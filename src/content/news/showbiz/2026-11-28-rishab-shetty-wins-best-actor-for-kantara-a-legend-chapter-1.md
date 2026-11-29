@@ -5,7 +5,7 @@ countryCode: IN
 description: 'Rishab Shetty won the Best Actor award for his performance in "Kantara:
   A Legend – Chapter 1" at the 57th International Film Festival of India (IFFI). The
   festival concluded in…'
-displayOrder: 1
+displayOrder: 6
 heroImage: ''
 importance: 61.8
 pubDate: '2026-11-28T15:57:32Z'

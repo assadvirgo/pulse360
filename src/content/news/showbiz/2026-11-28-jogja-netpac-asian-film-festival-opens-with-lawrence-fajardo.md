@@ -5,7 +5,7 @@ countryCode: ID
 description: The 21st Jogja-Netpac Asian Film Festival (JAFF) commenced on November
   28 at the Empire XXI cinema in Yogyakarta, Indonesia. The festival opened with the
   thriller "Silenced…
-displayOrder: 8
+displayOrder: 999
 heroImage: ''
 importance: 47.8
 pubDate: '2026-11-28T16:16:24Z'

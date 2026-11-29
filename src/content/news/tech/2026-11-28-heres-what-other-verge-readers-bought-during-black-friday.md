@@ -3,7 +3,7 @@ category: Tech
 description: The Verge reported on consumer behavior during Black Friday, noting that
   readers showed a preference for certain deals. Price was a significant factor in
   these purchases, but…
-displayOrder: 6
+displayOrder: 10
 heroImage: ''
 importance: 51.2
 pubDate: '2026-11-28T16:17:05Z'
