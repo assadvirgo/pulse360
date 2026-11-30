@@ -3,7 +3,7 @@ category: Tech
 description: Lip Critic's album "Theft World" has been highlighted as a thrilling
   electro-punk experience. Originally recommended upon its release in May, it is now
   being revisited for those…
-displayOrder: 2
+displayOrder: 9
 heroImage: ''
 importance: 58.2
 pubDate: '2026-11-29T21:01:01Z'

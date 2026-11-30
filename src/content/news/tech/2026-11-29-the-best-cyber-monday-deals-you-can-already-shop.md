@@ -3,7 +3,7 @@ category: Tech
 description: Cyber Monday is approaching, providing an opportunity for consumers to
   save on various goods and gear before the holidays. According to The Verge, the
   deal landscape has remained…
-displayOrder: 12
+displayOrder: 999
 heroImage: ''
 importance: 51.2
 pubDate: '2026-11-29T12:21:28Z'

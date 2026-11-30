@@ -5,7 +5,7 @@ countryCode: GB
 description: RuneScape and Old School RuneScape experienced a security breach that
   led to unauthorized access to developer Jagex's systems. The breach exposed millions
   of player email…
-displayOrder: 7
+displayOrder: 12
 heroImage: ''
 importance: 52.2
 pubDate: '2026-11-29T20:02:26Z'

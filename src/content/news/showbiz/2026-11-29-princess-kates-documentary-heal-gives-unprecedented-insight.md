@@ -5,7 +5,7 @@ countryCode: GB
 description: Catherine, Princess of Wales, is featured in a documentary titled "Heal,"
   which provides insight into her cancer journey. The documentary reveals her experiences
   during a…
-displayOrder: 4
+displayOrder: 999
 heroImage: ''
 importance: 54.8
 pubDate: '2026-11-29T21:21:43Z'

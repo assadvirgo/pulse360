@@ -5,7 +5,7 @@ countryCode: US
 description: Eric Winter, a star of the television show "The Rookie," expressed his
   frustration with fans who confuse the show's characters with real life. He described
   the situation as…
-displayOrder: 6
+displayOrder: 999
 heroImage: ''
 importance: 51.8
 pubDate: '2026-11-29T21:26:10Z'
