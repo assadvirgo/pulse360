@@ -5,7 +5,7 @@ countryCode: US
 description: A former star of Bravo's Below Deck has made allegations of workplace
   harassment against the network and the show's production company following her firing
   over three years ago.…
-displayOrder: 2
+displayOrder: 999
 heroImage: ''
 importance: 57.0
 pubDate: '2026-11-30T03:44:32Z'

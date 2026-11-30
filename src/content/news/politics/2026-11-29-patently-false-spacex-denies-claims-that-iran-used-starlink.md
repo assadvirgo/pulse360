@@ -5,7 +5,7 @@ countryCode: US
 description: SpaceX has denied claims that Iran used its Starlink satellite internet
   services to attack US forces. The company described a report by The Washington Post
   as "patently false" and…
-displayOrder: 8
+displayOrder: 999
 heroImage: ''
 importance: 61.5
 pubDate: '2026-11-29T21:14:23Z'

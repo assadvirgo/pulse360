@@ -5,7 +5,7 @@ countryCode: KR
 description: Showbox's mystery thriller "White Blast" maintained its position at the
   top of the South Korean box office during the weekend of November 27-29. The film
   successfully outperformed…
-displayOrder: 5
+displayOrder: 999
 heroImage: ''
 importance: 48.8
 pubDate: '2026-11-30T03:24:22Z'

@@ -5,7 +5,7 @@ countryCode: US
 description: The latest episode of "The Gilded Age," titled "Dinner Is Served," features
   a significant event for the characters, the Russells, which does not go as expected.
   The episode is now…
-displayOrder: 6
+displayOrder: 999
 heroImage: ''
 importance: 48.8
 pubDate: '2026-11-30T03:01:00Z'

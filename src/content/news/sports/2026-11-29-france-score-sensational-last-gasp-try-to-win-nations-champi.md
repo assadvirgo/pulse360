@@ -5,7 +5,7 @@ countryCode: FR
 description: France secured a dramatic victory in the Nations Championship with a
   last-minute try by Theo Attissogbe. The match appeared to be heading towards a South
   Africa win until…
-displayOrder: 11
+displayOrder: 999
 heroImage: ''
 importance: 56.2
 pubDate: '2026-11-29T19:43:40Z'

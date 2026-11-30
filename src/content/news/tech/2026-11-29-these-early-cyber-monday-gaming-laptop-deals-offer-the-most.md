@@ -5,7 +5,7 @@ countryCode: US
 description: Buying a new gaming laptop is challenging due to the current market conditions.
   Nvidia has not released new GPUs since 2025, leading to higher prices for 2026 models,
   which mainly…
-displayOrder: 14
+displayOrder: 999
 heroImage: ''
 importance: 44.2
 pubDate: '2026-11-29T17:17:00Z'

@@ -5,7 +5,7 @@ countryCode: US
 description: Nvidia CEO Jensen Huang is scheduled to testify before both houses of
   Congress this week. Nvidia General Counsel Tim Teter will also participate in a
   closed-door session with…
-displayOrder: 10
+displayOrder: 999
 heroImage: ''
 importance: 55.2
 pubDate: '2026-11-29T21:43:48Z'
