@@ -5,7 +5,7 @@ countryCode: US
 description: Pedro Pascal shared that he changed his name to "Alex" as a young actor
   to increase his chances of landing roles, as opportunities for Latinos were limited.
   He initially went by…
-displayOrder: 4
+displayOrder: 999
 heroImage: ''
 importance: 57.8
 pubDate: '2026-11-30T20:17:57Z'

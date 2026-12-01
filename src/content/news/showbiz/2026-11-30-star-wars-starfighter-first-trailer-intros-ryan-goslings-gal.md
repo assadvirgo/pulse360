@@ -5,7 +5,7 @@ countryCode: US
 description: 'A new trailer for the upcoming film "Star Wars: Starfighter" has been
   released, featuring Ryan Gosling. Directed by Shawn Levy, the teaser showcases elements
   typical of the Star…'
-displayOrder: 1
+displayOrder: 999
 heroImage: ''
 importance: 71.0
 pubDate: '2026-11-30T17:32:25Z'

@@ -5,7 +5,7 @@ countryCode: ES
 description: Spain's far-right Vox leader Santiago Abascal celebrated the election
   defeat of Prime Minister Pedro Sanchez, who conceded shortly after the election
   results. The election marks…
-displayOrder: 10
+displayOrder: 999
 heroImage: ''
 importance: 67.5
 pubDate: '2026-11-30T00:14:34Z'

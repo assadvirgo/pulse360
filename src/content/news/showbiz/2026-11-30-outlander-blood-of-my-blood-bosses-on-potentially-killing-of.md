@@ -5,7 +5,7 @@ countryCode: US
 description: Showrunner Matthew B. Roberts and executive producer Maril Davis discussed
   the future of the "Outlander" series, including the potential for killing off a
   key couple. They…
-displayOrder: 6
+displayOrder: 999
 heroImage: ''
 importance: 54.8
 pubDate: '2026-11-30T19:35:00Z'

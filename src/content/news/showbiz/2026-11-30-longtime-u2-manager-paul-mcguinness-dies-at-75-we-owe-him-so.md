@@ -5,7 +5,7 @@ countryCode: IE
 description: Paul McGuinness, the longtime manager of U2, has died at the age of 75.
   His passing was announced on the band's social media accounts, although no cause
   of death was provided.
-displayOrder: 2
+displayOrder: 999
 heroImage: ''
 importance: 62.8
 pubDate: '2026-11-30T19:23:52Z'

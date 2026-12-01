@@ -5,7 +5,7 @@ countryCode: US
 description: Anthropic has announced a delay in the training of its next AI model
   to address safety concerns. The company is implementing a new 14-day waiting period
   to impose a "speed limit"…
-displayOrder: 9
+displayOrder: 999
 heroImage: ''
 importance: 48.0
 pubDate: '2026-11-30T17:22:08Z'
