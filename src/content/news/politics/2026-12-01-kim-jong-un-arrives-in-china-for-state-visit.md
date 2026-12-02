@@ -5,7 +5,7 @@ countryCode: CN
 description: North Korean leader Kim Jong Un is in Beijing for his first official
   state visit to China since 1982. During this visit, he has met with President Xi
   Jinping.
-displayOrder: 2
+displayOrder: 999
 heroImage: ''
 importance: 64.5
 pubDate: '2026-12-01T12:54:20Z'

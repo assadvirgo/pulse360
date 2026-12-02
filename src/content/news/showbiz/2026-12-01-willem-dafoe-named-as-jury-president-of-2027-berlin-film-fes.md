@@ -5,7 +5,7 @@ countryCode: DE
 description: U.S. actor Willem Dafoe has been named the president of the jury for
   the 2027 Berlin Film Festival. He follows previous jury presidents including Wim
   Wenders, Todd Haynes, Lupita…
-displayOrder: 1
+displayOrder: 999
 heroImage: ''
 importance: 81.0
 pubDate: '2026-12-01T11:13:25Z'

@@ -5,7 +5,7 @@ countryCode: US
 description: The Carolina Panthers defeated the Tampa Bay Buccaneers 38-20 in the
   NFC South. Chuba Hubbard scored three touchdowns during the game, contributing to
   the Panthers' victory.
-displayOrder: 10
+displayOrder: 999
 heroImage: ''
 importance: 38.2
 pubDate: '2026-12-01T11:41:02Z'

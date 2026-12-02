@@ -5,7 +5,7 @@ countryCode: GB
 description: The Motion Picture Association (MPA) has responded to UK proposals to
   extend the licence fee to include commercial streaming services like Netflix. The
   MPA argues that this…
-displayOrder: 9
+displayOrder: 999
 heroImage: ''
 importance: 51.0
 pubDate: '2026-12-01T10:38:03Z'

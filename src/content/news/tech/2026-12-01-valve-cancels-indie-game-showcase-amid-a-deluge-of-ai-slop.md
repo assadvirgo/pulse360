@@ -5,7 +5,7 @@ countryCode: US
 description: Valve has canceled the Steam Next Fest event scheduled for February 2027
   due to challenges in managing a significant increase in game submissions. The company
   stated that it…
-displayOrder: 8
+displayOrder: 999
 heroImage: ''
 importance: 52.2
 pubDate: '2026-12-01T11:48:41Z'

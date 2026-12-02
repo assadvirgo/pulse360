@@ -5,7 +5,7 @@ countryCode: GB
 description: Alex Hassell discusses his experience with newfound fame as a sex symbol
   in the series "Rivals." He reflects on his reluctance to audition for a specific
   role and shares insights…
-displayOrder: 4
+displayOrder: 999
 heroImage: ''
 importance: 55.8
 pubDate: '2026-12-01T13:30:00Z'

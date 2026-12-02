@@ -5,7 +5,7 @@ countryCode: US
 description: Cyber Monday is nearing its end, offering discounts on various gaming
   gear, particularly for Nintendo fans. A notable deal includes a Switch 2 bundled
   with a copy of Mario Kart…
-displayOrder: 11
+displayOrder: 999
 heroImage: ''
 importance: 58.2
 pubDate: '2026-12-01T02:46:53Z'

@@ -5,7 +5,7 @@ countryCode: GB
 description: British comedian Michael Palin received the Rose d'Or lifetime achievement
   award at a ceremony on Monday night, recognizing over six decades of his television
   work. Palin…
-displayOrder: 6
+displayOrder: 999
 heroImage: ''
 importance: 58.8
 pubDate: '2026-12-01T09:45:15Z'

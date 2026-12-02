@@ -5,7 +5,7 @@ countryCode: US
 description: A former Marvel Studios executive producer, who contributed to the critically
   acclaimed "WandaVision" trilogy, is now involved with a new startup focused on AI-hybrid
   projects.…
-displayOrder: 3
+displayOrder: 999
 heroImage: ''
 importance: 62.8
 pubDate: '2026-12-01T11:00:00Z'

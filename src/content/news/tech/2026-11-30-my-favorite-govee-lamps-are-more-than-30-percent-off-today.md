@@ -5,7 +5,7 @@ countryCode: US
 description: Govee's Table Lamp 2 is currently available for $53.99, which is a $26
   discount, marking its best price to date. This offer is available at Amazon, Target,
   and Govee for Cyber…
-displayOrder: 12
+displayOrder: 999
 heroImage: ''
 importance: 48.2
 pubDate: '2026-11-30T19:15:00Z'
