@@ -5,7 +5,7 @@ countryCode: US
 description: Google is introducing a new setting that allows users to opt out of having
   their activity used for AI training without losing their search history. This change
   reverses a previous…
-displayOrder: 12
+displayOrder: 999
 heroImage: ''
 importance: 52.2
 pubDate: '2026-12-01T22:15:33Z'

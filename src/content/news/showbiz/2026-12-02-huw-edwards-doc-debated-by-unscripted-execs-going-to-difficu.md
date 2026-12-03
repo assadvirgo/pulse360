@@ -5,7 +5,7 @@ countryCode: GB
 description: Channel 4's Huw Edwards documentary was a topic of discussion among unscripted
   executives at Content London. The conversation focused on the broadcaster's decision
   to withdraw the…
-displayOrder: 6
+displayOrder: 999
 heroImage: ''
 importance: 58.8
 pubDate: '2026-12-02T11:47:18Z'

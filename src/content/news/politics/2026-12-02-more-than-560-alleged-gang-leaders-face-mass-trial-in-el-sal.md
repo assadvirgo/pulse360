@@ -5,7 +5,7 @@ countryCode: SV
 description: A mass trial involving 564 individuals accused of being members of a
   prominent criminal gang has commenced in El Salvador. The defendants have reportedly
   been detained for several…
-displayOrder: 10
+displayOrder: 999
 heroImage: ''
 importance: 54.0
 pubDate: '2026-12-02T10:45:00Z'

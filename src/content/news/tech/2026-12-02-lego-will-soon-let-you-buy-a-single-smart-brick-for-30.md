@@ -5,7 +5,7 @@ countryCode: DK
 description: Lego has announced that it will soon allow customers to purchase a single
   Smart Brick for $29.99. This decision addresses a longstanding complaint regarding
   its Smart Play sets.…
-displayOrder: 2
+displayOrder: 999
 heroImage: ''
 importance: 65.2
 pubDate: '2026-12-02T12:44:16Z'

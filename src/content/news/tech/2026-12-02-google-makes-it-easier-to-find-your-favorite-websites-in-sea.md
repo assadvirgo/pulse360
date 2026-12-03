@@ -5,7 +5,7 @@ countryCode: US
 description: Google is implementing updates to its Search features to enhance user
   access to preferred websites. The updates include a new "Favorites" feature that
   consolidates content from…
-displayOrder: 9
+displayOrder: 999
 heroImage: ''
 importance: 55.2
 pubDate: '2026-12-02T12:27:57Z'

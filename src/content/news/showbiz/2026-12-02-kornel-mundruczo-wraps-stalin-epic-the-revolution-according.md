@@ -5,7 +5,7 @@ countryCode: HU
 description: Hungarian filmmaker Kornél Mundruczó has completed filming on "The Revolution
   According to Kamo" in Budapest. The historical epic focuses on Joseph Stalin’s rise
   to power through…
-displayOrder: 5
+displayOrder: 999
 heroImage: ''
 importance: 64.8
 pubDate: '2026-12-02T11:00:00Z'

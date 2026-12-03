@@ -5,7 +5,7 @@ countryCode: US
 description: A sweeping infrastructure bill has cleared the House and is expected
   to be signed into law by President Donald Trump. The Bipartisan American Affordability
   and Jobs Act (BAAJA)…
-displayOrder: 11
+displayOrder: 999
 heroImage: ''
 importance: 54.2
 pubDate: '2026-12-01T22:59:01Z'

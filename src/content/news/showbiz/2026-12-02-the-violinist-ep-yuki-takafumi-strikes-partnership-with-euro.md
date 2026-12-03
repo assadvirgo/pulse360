@@ -5,7 +5,7 @@ countryCode: JP
 description: Japanese producer Yuki Takafumi has formed a strategic partnership with
   France-based producers Sophie Erbs and Myriam Sassine. This collaboration was established
   during the…
-displayOrder: 1
+displayOrder: 999
 heroImage: ''
 importance: 74.0
 pubDate: '2026-12-02T13:00:18Z'

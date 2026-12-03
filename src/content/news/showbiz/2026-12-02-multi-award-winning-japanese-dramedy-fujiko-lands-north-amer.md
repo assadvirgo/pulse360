@@ -5,7 +5,7 @@ countryCode: JP
 description: Award-winning Japanese dramedy "Fujiko" has secured a North American
   distribution deal with Outsider Pictures. The film, directed by Kimura Taichi, is
   set to reach U.S. and…
-displayOrder: 3
+displayOrder: 999
 heroImage: ''
 importance: 61.8
 pubDate: '2026-12-02T13:21:43Z'

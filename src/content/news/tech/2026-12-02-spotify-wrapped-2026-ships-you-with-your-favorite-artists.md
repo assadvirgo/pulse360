@@ -3,7 +3,7 @@ category: Tech
 description: Spotify has announced new features for its Wrapped 2026, emphasizing
   its commitment to AI and competition. The platform is introducing nine new features
   while refreshing several…
-displayOrder: 7
+displayOrder: 999
 heroImage: ''
 importance: 55.2
 pubDate: '2026-12-02T13:00:00Z'

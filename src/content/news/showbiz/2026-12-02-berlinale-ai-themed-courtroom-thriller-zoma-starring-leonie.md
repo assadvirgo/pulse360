@@ -5,7 +5,7 @@ countryCode: DE
 description: German director Alireza Golafshan's AI-themed courtroom thriller "Zoma,"
   featuring Leonie Benesch and Barbara Sukowa, has been announced as the opening film
   of the 77th Berlin…
-displayOrder: 8
+displayOrder: 999
 heroImage: ''
 importance: 61.0
 pubDate: '2026-12-02T10:16:00Z'
