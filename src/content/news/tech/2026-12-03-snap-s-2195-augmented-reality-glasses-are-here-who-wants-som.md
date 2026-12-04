@@ -5,7 +5,7 @@ countryCode: US
 description: Snap has announced that preorders for its $2,195 Specs augmented reality
   smart glasses are starting to ship today. A limited number of these glasses are
   available immediately at…
-displayOrder: 4
+displayOrder: 999
 heroImage: ''
 importance: 62.2
 pubDate: '2026-12-03T15:21:54Z'

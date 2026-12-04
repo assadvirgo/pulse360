@@ -4,7 +4,7 @@ country: United States
 countryCode: US
 description: Xbox has acquired Methodical Games to develop a new "Halo" game. Halo
   Studios will continue to support the current "Halo" franchise titles.
-displayOrder: 8
+displayOrder: 999
 heroImage: ''
 importance: 55.8
 pubDate: '2026-12-03T17:05:00Z'

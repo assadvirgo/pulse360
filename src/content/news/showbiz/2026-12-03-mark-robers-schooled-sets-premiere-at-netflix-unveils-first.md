@@ -5,7 +5,7 @@ countryCode: US
 description: Mark Rober's new kids competition series, "Schooled!", is set to premiere
   on Netflix on January 1. The streaming service has also released the first trailer
   for the show, which…
-displayOrder: 3
+displayOrder: 999
 heroImage: ''
 importance: 60.0
 pubDate: '2026-12-03T17:00:00Z'

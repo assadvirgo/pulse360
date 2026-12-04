@@ -5,7 +5,7 @@ countryCode: US
 description: Production for Season 3 of "The Hunting Wives" has officially begun in
   Atlanta. The series has added Emmy winner Christian Clemenson as a series regular
   and is introducing three…
-displayOrder: 7
+displayOrder: 999
 heroImage: ''
 importance: 56.0
 pubDate: '2026-12-03T17:25:00Z'

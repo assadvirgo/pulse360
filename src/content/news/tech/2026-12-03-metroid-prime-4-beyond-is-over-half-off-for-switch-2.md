@@ -5,7 +5,7 @@ countryCode: US
 description: 'The Nintendo Switch 2 features improved performance for games, including
   Metroid Prime 4: Beyond, which runs and looks best on the updated hardware. The
   game, originally launched…'
-displayOrder: 9
+displayOrder: 999
 heroImage: ''
 importance: 58.2
 pubDate: '2026-12-03T15:17:48Z'
