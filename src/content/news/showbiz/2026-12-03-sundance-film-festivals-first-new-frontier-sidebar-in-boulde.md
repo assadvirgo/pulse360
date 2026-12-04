@@ -5,7 +5,7 @@ countryCode: US
 description: The Sundance Institute has announced eleven projects for the New Frontier
   Program at the 2027 Sundance Film Festival in Boulder, Colorado. This program has
   been recognized for its…
-displayOrder: 13
+displayOrder: 999
 heroImage: ''
 importance: 64.0
 pubDate: '2026-12-03T17:00:00Z'

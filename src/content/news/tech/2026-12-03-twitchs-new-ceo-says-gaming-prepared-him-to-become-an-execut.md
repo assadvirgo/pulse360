@@ -4,7 +4,7 @@ country: United States
 countryCode: US
 description: Twitch has announced Stephen Gillett as its new CEO, following the resignation
   of Dan Clancy. Gillett is currently the CEO of health tech company Verily.
-displayOrder: 9
+displayOrder: 999
 heroImage: ''
 importance: 58.2
 pubDate: '2026-12-03T21:33:10Z'

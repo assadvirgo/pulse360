@@ -5,7 +5,7 @@ countryCode: US
 description: The U.S. economy experienced significant growth in November, driven by
   an increase in new orders. However, high supply costs and shortages have hindered
   further growth and hiring.
-displayOrder: 16
+displayOrder: 999
 heroImage: ''
 importance: 42.5
 pubDate: '2026-12-03T16:54:00Z'

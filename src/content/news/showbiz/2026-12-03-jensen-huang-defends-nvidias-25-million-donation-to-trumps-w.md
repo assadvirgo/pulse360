@@ -5,7 +5,7 @@ countryCode: US
 description: Jensen Huang defended Nvidia's $25 million donation to President Donald
   Trump's White House ballroom during a Senate hearing. The donation has raised concerns
   among Democrats…
-displayOrder: 14
+displayOrder: 999
 heroImage: ''
 importance: 60.0
 pubDate: '2026-12-03T17:23:00Z'

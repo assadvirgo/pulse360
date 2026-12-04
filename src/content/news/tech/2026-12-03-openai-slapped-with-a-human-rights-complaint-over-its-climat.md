@@ -3,7 +3,7 @@ category: Tech
 description: OpenAI is facing a human rights complaint regarding its impact on climate
   change, according to a filing with the United Nations Human Rights Council. The
   complaint alleges that…
-displayOrder: 12
+displayOrder: 999
 heroImage: ''
 importance: 54.2
 pubDate: '2026-12-03T20:22:46Z'

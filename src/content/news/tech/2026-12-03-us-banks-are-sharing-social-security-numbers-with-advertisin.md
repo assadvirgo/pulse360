@@ -5,7 +5,7 @@ countryCode: US
 description: One bank has removed data-collecting code after researchers discovered
   it was sharing Social Security numbers and personal information of bank account
   applicants with advertising…
-displayOrder: 11
+displayOrder: 999
 heroImage: ''
 importance: 50.0
 pubDate: '2026-12-03T22:10:01Z'

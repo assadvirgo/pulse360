@@ -5,7 +5,7 @@ countryCode: US
 description: At Tesla's annual meeting in Austin, shareholders expressed admiration
   for Elon Musk's vision for the company's future, focusing on innovations like robotaxis
   and humanoid robots.…
-displayOrder: 8
+displayOrder: 12
 heroImage: ''
 importance: 52.2
 pubDate: '2026-12-04T00:06:25Z'

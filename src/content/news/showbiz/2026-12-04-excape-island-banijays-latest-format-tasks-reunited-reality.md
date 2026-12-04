@@ -5,7 +5,7 @@ countryCode: FR
 description: Banijay Entertainment has acquired a new reality format called EXcape
   Island, which features pairs of reunited reality stars tasked with escaping a tropical
   paradise. The format…
-displayOrder: 2
+displayOrder: 999
 heroImage: ''
 importance: 51.0
 pubDate: '2026-12-04T08:30:00Z'

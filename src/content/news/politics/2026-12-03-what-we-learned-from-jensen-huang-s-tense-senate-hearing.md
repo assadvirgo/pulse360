@@ -5,7 +5,7 @@ countryCode: US
 description: Nvidia CEO Jensen Huang faced a Senate Banking Committee hearing where
   he was questioned for approximately three hours. Senators addressed issues including
   national security…
-displayOrder: 7
+displayOrder: 14
 heroImage: ''
 importance: 59.2
 pubDate: '2026-12-03T22:57:43Z'
