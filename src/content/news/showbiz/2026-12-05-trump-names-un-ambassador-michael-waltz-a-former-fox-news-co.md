@@ -5,7 +5,7 @@ countryCode: US
 description: President Donald Trump has announced that Michael Waltz, the current
   U.S. ambassador to the United Nations, will be the next White House press secretary.
   Trump made the…
-displayOrder: 1
+displayOrder: 6
 heroImage: ''
 importance: 71.8
 pubDate: '2026-12-05T05:05:23Z'

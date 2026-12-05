@@ -5,7 +5,7 @@ countryCode: US
 description: President Trump has granted a posthumous pardon to jazz singer Billie
   Holiday for her 1947 conviction on a drug possession charge. Holiday, whose legal
   name was Eleanora Fagan,…
-displayOrder: 4
+displayOrder: 999
 heroImage: ''
 importance: 58.8
 pubDate: '2026-12-05T01:19:47Z'

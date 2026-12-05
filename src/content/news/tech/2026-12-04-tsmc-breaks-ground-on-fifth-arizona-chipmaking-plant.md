@@ -5,7 +5,7 @@ countryCode: US
 description: Taiwan Semiconductor Manufacturing Company (TSMC) has begun construction
   on its fifth chipmaking facility in Arizona. The groundbreaking ceremony took place
   in Phoenix and was…
-displayOrder: 5
+displayOrder: 10
 heroImage: ''
 importance: 62.2
 pubDate: '2026-12-04T22:57:28Z'

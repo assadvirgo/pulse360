@@ -5,7 +5,7 @@ countryCode: US
 description: Teddy Schwarzman, CEO of Black Bear, spoke at the Jewish Federation of
   Los Angeles gala, emphasizing the need for peace and speaking out against antisemitism.
   He was honored for…
-displayOrder: 3
+displayOrder: 999
 heroImage: ''
 importance: 68.8
 pubDate: '2026-12-04T22:28:33Z'

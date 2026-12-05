@@ -5,7 +5,7 @@ countryCode: US
 description: DoorDash has reported a data breach that compromised the address and
   contact information of its users. The company stated that hackers utilized "automated
   AI tools" to access its…
-displayOrder: 12
+displayOrder: 999
 heroImage: ''
 importance: 48.2
 pubDate: '2026-12-04T13:57:34Z'

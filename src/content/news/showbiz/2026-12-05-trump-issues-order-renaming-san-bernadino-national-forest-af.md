@@ -5,7 +5,7 @@ countryCode: US
 description: President Donald Trump issued an order to rename the San Bernardino National
   Forest in Southern California to "John Wayne National Forest." This decision follows
   the Orange County…
-displayOrder: 2
+displayOrder: 999
 heroImage: ''
 importance: 66.8
 pubDate: '2026-12-05T04:22:47Z'
