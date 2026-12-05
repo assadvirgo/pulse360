@@ -5,7 +5,7 @@ countryCode: US
 description: Tomi Adeyemi, the author of "Children of Blood and Bone," has retracted
   her previous opposition to the film adaptation by Paramount Pictures. After expressing
   her dissatisfaction…
-displayOrder: 5
+displayOrder: 999
 heroImage: ''
 importance: 51.8
 pubDate: '2026-12-04T19:40:44Z'

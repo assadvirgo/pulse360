@@ -5,7 +5,7 @@ countryCode: US
 description: ESPN has reshuffled its top executive ranks, assigning new roles to Burke
   Magnus and Rosalyn Durant. Durant has been named Head of Sports Integration, Optimization,
   and…
-displayOrder: 1
+displayOrder: 7
 heroImage: ''
 importance: 60.0
 pubDate: '2026-12-04T19:59:30Z'

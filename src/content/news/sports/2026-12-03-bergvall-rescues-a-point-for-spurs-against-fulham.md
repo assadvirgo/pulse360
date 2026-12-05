@@ -5,7 +5,7 @@ countryCode: GB
 description: In a match between Tottenham Hotspur and Fulham, Spurs managed to secure
   a draw after being down in the first half. Fulham's Rodrigo Muniz scored the opening
   goal, but Tottenham…
-displayOrder: 15
+displayOrder: 999
 heroImage: ''
 importance: 52.2
 pubDate: '2026-12-03T22:34:40Z'

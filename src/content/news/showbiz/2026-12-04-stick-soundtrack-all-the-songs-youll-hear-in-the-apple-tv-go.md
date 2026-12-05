@@ -5,7 +5,7 @@ countryCode: US
 description: The Apple TV series "Stick," created by Jason Keller, tells the story
   of Pryce Cahill, an optimistic ex-professional golfer. The first season premiered
   in early June 2025.
-displayOrder: 4
+displayOrder: 999
 heroImage: ''
 importance: 57.0
 pubDate: '2026-12-04T18:04:18Z'

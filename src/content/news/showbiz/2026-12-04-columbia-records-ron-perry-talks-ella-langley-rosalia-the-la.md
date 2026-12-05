@@ -5,7 +5,7 @@ countryCode: US
 description: Ron Perry became the CEO of Columbia Records in 2018, marking a significant
   change for the label. His appointment was considered a gamble due to his age and
   lack of prior…
-displayOrder: 7
+displayOrder: 999
 heroImage: ''
 importance: 51.8
 pubDate: '2026-12-04T19:30:00Z'

@@ -5,7 +5,7 @@ countryCode: US
 description: The Kindle has been described as an impressive piece of hardware for
   the first time, according to The Verge. Historically, Amazon's e-readers have been
   seen as relatively…
-displayOrder: 9
+displayOrder: 11
 heroImage: ''
 importance: 48.2
 pubDate: '2026-12-04T14:00:00Z'

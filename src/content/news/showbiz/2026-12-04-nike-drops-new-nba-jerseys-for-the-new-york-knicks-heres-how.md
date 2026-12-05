@@ -5,7 +5,7 @@ countryCode: US
 description: Nike has released new NBA jerseys for the New York Knicks, celebrating
   the team's recent success. The Knicks gained significant attention after winning
   the NBA Finals last summer,…
-displayOrder: 6
+displayOrder: 999
 heroImage: ''
 importance: 51.8
 pubDate: '2026-12-04T19:30:06Z'
