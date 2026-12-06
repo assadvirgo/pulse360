@@ -5,7 +5,7 @@ countryCode: AU
 description: A surfer has died following a shark attack at Handkerchief Beach in New
   South Wales, Australia. Police reported that the remains of a man in his 20s were
   discovered during a…
-displayOrder: 3
+displayOrder: 10
 heroImage: ''
 importance: 59.2
 pubDate: '2026-12-06T03:04:45Z'

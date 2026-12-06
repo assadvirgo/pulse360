@@ -5,7 +5,7 @@ countryCode: US
 description: Epic Games has announced a reboot of Fortnite, introducing a new phase
   called Fortnite Infinite. This update features a significant change where players
   who win a battle royale…
-displayOrder: 8
+displayOrder: 999
 heroImage: ''
 importance: 48.2
 pubDate: '2026-12-05T20:33:04Z'

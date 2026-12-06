@@ -5,7 +5,7 @@ countryCode: US
 description: Variety's annual Hitmakers brunch celebrated its diamond anniversary,
   recognizing artists, musicians, executives, and talent representatives in the music
   industry. The event has…
-displayOrder: 7
+displayOrder: 999
 heroImage: ''
 importance: 54.8
 pubDate: '2026-12-06T00:23:26Z'
