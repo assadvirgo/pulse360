@@ -5,7 +5,7 @@ countryCode: US
 description: Gianmarco Soresi has gained recognition as a prominent figure in stand-up
   comedy, known for his theatrical style and sharp humor. His approach includes a
   digital clipping strategy…
-displayOrder: 1
+displayOrder: 999
 heroImage: ''
 importance: 51.8
 pubDate: '2026-12-05T16:30:00Z'

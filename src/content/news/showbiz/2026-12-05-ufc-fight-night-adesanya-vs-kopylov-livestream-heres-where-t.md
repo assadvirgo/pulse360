@@ -5,7 +5,7 @@ countryCode: US
 description: UFC Fight Night is set to feature a main event with former UFC champion
   Israel Adesanya stepping in to replace Shara Magomedov, who withdrew due to illness.
   The event aims to…
-displayOrder: 8
+displayOrder: 999
 heroImage: ''
 importance: 48.8
 pubDate: '2026-12-05T12:00:00Z'

@@ -5,7 +5,7 @@ countryCode: GB
 description: Shaun Murphy demonstrated sportsmanship by calling a foul on himself
   during his UK Championship quarter-final match against Wu Yize. The foul went unnoticed
   by the referee, but…
-displayOrder: 9
+displayOrder: 999
 heroImage: ''
 importance: 52.2
 pubDate: '2026-12-05T00:51:24Z'

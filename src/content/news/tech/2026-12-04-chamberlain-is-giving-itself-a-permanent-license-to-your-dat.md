@@ -5,7 +5,7 @@ countryCode: US
 description: Chamberlain Group plans to overhaul its Terms of Service on January 6,
   2027, which will grant the company a permanent license to access and use customer
   data. This change may…
-displayOrder: 11
+displayOrder: 999
 heroImage: ''
 importance: 48.2
 pubDate: '2026-12-04T23:32:35Z'

@@ -5,7 +5,7 @@ countryCode: FR
 description: France’s Lumière Festival will take place in Buenos Aires for the first
   time in 2027. The festival is organized by the Institut Lumière in Lyon and will
   occur from February 17 to…
-displayOrder: 5
+displayOrder: 999
 heroImage: ''
 importance: 48.8
 pubDate: '2026-12-05T13:05:12Z'
