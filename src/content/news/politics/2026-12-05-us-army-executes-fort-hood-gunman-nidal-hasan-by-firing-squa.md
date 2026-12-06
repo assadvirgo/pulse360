@@ -5,7 +5,7 @@ countryCode: US
 description: The US Army executed Nidal Hasan, the gunman responsible for the Fort
   Hood shooting, by firing squad. This marks the first execution by firing squad in
   the US military since 1945.
-displayOrder: 7
+displayOrder: 9
 heroImage: ''
 importance: 53.5
 pubDate: '2026-12-05T19:24:53Z'

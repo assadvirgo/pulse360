@@ -5,7 +5,7 @@ countryCode: US
 description: Charl Laubscher, co-founder and CEO of Telepathic Instruments, expressed
   discomfort about his reliance on Google. He is known for his role in creating the
   Orchid synth, a viral…
-displayOrder: 10
+displayOrder: 11
 heroImage: ''
 importance: 51.2
 pubDate: '2026-12-05T16:00:00Z'

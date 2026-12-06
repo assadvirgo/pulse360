@@ -5,7 +5,7 @@ countryCode: PK
 description: Five people have been killed in an attack on a copper-gold mine in southwestern
   Pakistan, where around two dozen individuals are being held hostage by gunmen. The
   incident…
-displayOrder: 11
+displayOrder: 999
 heroImage: ''
 importance: 54.0
 pubDate: '2026-12-05T11:32:00Z'

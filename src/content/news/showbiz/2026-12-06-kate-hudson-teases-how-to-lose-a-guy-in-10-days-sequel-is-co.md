@@ -5,7 +5,7 @@ countryCode: US
 description: Kate Hudson has confirmed that a sequel to "How to Lose a Guy in 10 Days"
   is in development. She stated that "we're cooking" on the follow-up to the 2003
   romantic comedy.
-displayOrder: 1
+displayOrder: 4
 heroImage: ''
 importance: 56.0
 pubDate: '2026-12-06T00:56:09Z'

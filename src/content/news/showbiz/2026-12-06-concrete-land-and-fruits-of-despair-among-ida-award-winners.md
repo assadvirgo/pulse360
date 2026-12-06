@@ -5,7 +5,7 @@ countryCode: US
 description: The International Documentary Association held its 42nd Annual IDA Documentary
   Awards, recognizing several winners including "Concrete Land" and "Fruits of Despair."
   The awards…
-displayOrder: 6
+displayOrder: 999
 heroImage: ''
 importance: 48.8
 pubDate: '2026-12-06T00:02:14Z'
