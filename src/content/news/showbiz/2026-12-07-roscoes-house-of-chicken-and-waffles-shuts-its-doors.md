@@ -5,7 +5,7 @@ countryCode: US
 description: Roscoe's House of Chicken and Waffles, a well-known establishment in
   Los Angeles, has closed its doors, potentially for the last time. The closure affects
   its locations in…
-displayOrder: 4
+displayOrder: 999
 heroImage: ''
 importance: 46.0
 pubDate: '2026-12-07T05:18:20Z'

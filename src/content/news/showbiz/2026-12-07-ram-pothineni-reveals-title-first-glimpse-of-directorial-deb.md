@@ -5,7 +5,7 @@ countryCode: IN
 description: Telugu cinema star Ram Pothineni has announced the title and first look
   of his directorial debut, titled "Eka Vrika – The Story of a Lone Wolf." The film
   is a psychological action…
-displayOrder: 3
+displayOrder: 999
 heroImage: ''
 importance: 47.8
 pubDate: '2026-12-07T05:37:00Z'

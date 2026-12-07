@@ -5,7 +5,7 @@ countryCode: US
 description: Framework's Laptop 12 has been noted for its modular ports and easy repairs,
   providing a unique user experience. However, the use of Windows 11 may detract from
   this experience…
-displayOrder: 12
+displayOrder: 999
 heroImage: ''
 importance: 44.2
 pubDate: '2026-12-06T14:00:00Z'

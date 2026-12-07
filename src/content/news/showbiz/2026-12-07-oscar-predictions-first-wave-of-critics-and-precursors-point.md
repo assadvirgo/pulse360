@@ -3,7 +3,7 @@ category: Showbiz
 description: Variety has released its first wave of predictions for the upcoming Oscars,
   indicating an unpredictable awards season ahead. The predictions are curated by
   Variety's chief awards…
-displayOrder: 6
+displayOrder: 999
 heroImage: ''
 importance: 50.8
 pubDate: '2026-12-07T01:30:00Z'

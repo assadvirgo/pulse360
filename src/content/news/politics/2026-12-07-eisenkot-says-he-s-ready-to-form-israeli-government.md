@@ -5,7 +5,7 @@ countryCode: IL
 description: Gadi Eisenkot has declared his readiness to form a new government in
   Israel, which could potentially end Benjamin Netanyahu's rule. This announcement
   brings Eisenkot closer to…
-displayOrder: 7
+displayOrder: 10
 heroImage: ''
 importance: 49.2
 pubDate: '2026-12-07T01:32:32Z'
