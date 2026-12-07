@@ -5,7 +5,7 @@ countryCode: US
 description: Grace Snell is making her debut in period costume design with the film
   "Sense and Sensibility." She reflects on the personal nature of her work in this
   genre, drawing inspiration…
-displayOrder: 7
+displayOrder: 999
 heroImage: ''
 importance: 54.8
 pubDate: '2026-12-06T18:30:00Z'

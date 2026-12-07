@@ -5,7 +5,7 @@ countryCode: US
 description: Luke Grimes discussed the challenges of filming the second season of
   the CBS show "Marshals" without Kelsey Asbille, who played his character's wife,
   Monica. He expressed that her…
-displayOrder: 2
+displayOrder: 999
 heroImage: ''
 importance: 56.0
 pubDate: '2026-12-06T21:42:48Z'

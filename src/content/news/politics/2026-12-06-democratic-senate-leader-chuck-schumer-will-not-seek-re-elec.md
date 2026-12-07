@@ -4,7 +4,7 @@ country: United States
 countryCode: US
 description: Democratic Senate leader Chuck Schumer announced that he will not seek
   re-election in 2028. He stated that it is time for him to "pass the baton."
-displayOrder: 3
+displayOrder: 9
 heroImage: ''
 importance: 65.2
 pubDate: '2026-12-06T18:02:44Z'

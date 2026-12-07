@@ -5,7 +5,7 @@ countryCode: US
 description: A selection of independent films is performing well at the specialty
   box office this weekend. Sumerian Pictures' film "Josephine" has expanded nationally
   in its third weekend,…
-displayOrder: 6
+displayOrder: 999
 heroImage: ''
 importance: 53.0
 pubDate: '2026-12-06T20:15:00Z'

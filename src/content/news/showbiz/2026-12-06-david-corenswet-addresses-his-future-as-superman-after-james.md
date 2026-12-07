@@ -5,7 +5,7 @@ countryCode: US
 description: David Corenswet has spoken about his future as Superman following the
   exit of James Gunn and Peter Safran from DC Studios. Corenswet portrayed Clark Kent
   in Gunn's upcoming…
-displayOrder: 4
+displayOrder: 999
 heroImage: ''
 importance: 58.8
 pubDate: '2026-12-06T19:29:17Z'

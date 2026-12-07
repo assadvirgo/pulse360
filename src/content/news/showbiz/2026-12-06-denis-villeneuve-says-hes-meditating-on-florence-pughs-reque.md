@@ -5,7 +5,7 @@ countryCode: US
 description: Denis Villeneuve is considering Florence Pugh's request to play a villain
   in his upcoming James Bond film. Pugh has expressed her desire to take on the role,
   and Villeneuve has…
-displayOrder: 1
+displayOrder: 999
 heroImage: ''
 importance: 55.8
 pubDate: '2026-12-06T21:53:46Z'
