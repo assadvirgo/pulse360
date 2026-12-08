@@ -5,7 +5,7 @@ countryCode: US
 description: Comedian Olivia Carter has raised concerns about AI joke theft after
   discovering an AI avatar performing one of her jokes verbatim. She was unable to
   view the offending reel…
-displayOrder: 7
+displayOrder: 999
 heroImage: ''
 importance: 50.0
 pubDate: '2026-12-07T20:45:00Z'

@@ -5,7 +5,7 @@ countryCode: US
 description: Suno has expressed support for YouTube's decision to demonetize fully
   AI-generated songs. The company advocates for a music industry that prioritizes
   human artistry in the…
-displayOrder: 2
+displayOrder: 999
 heroImage: ''
 importance: 66.8
 pubDate: '2026-12-07T20:00:00Z'

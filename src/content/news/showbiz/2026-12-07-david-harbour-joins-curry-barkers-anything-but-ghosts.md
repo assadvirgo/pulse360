@@ -5,7 +5,7 @@ countryCode: US
 description: David Harbour has joined the cast of Curry Barker's film "Anything But
   Ghosts," a follow-up to his previous work "Obsession," according to Variety. The
   details regarding Harbour's…
-displayOrder: 1
+displayOrder: 999
 heroImage: ''
 importance: 65.8
 pubDate: '2026-12-07T20:34:44Z'

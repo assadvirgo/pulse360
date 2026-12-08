@@ -5,7 +5,7 @@ countryCode: US
 description: A US F-16 fighter jet was downed over the Strait of Hormuz during a routine
   patrol due to a friendly fire incident, according to the US military. The pilot
   ejected and was rescued…
-displayOrder: 11
+displayOrder: 999
 heroImage: ''
 importance: 49.2
 pubDate: '2026-12-07T00:45:21Z'

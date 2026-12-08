@@ -5,7 +5,7 @@ countryCode: US
 description: '"Toy Story 5" has received three Golden Globe nominations, according
   to Deadline. The nominations include Best Animated Motion Picture, Cinematic and
   Box Office Achievement, and…'
-displayOrder: 4
+displayOrder: 999
 heroImage: ''
 importance: 53.0
 pubDate: '2026-12-07T20:15:55Z'
