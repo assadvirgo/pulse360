@@ -5,7 +5,7 @@ countryCode: US
 description: Adam Ware has been promoted to executive vice president of programming
   and content strategy for Sinclair Broadcast Group. He is based in Los Angeles and
   oversees programming…
-displayOrder: 6
+displayOrder: 999
 heroImage: ''
 importance: 64.8
 pubDate: '2026-12-08T00:57:50Z'

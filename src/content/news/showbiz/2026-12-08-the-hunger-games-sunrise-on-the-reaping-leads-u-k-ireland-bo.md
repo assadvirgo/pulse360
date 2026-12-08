@@ -5,7 +5,7 @@ countryCode: GB
 description: 'Lionsgate U.K.''s film "The Hunger Games: Sunrise on the Reaping" has
   maintained its position at the top of the U.K. and Ireland box office for the third
   consecutive weekend. The…'
-displayOrder: 2
+displayOrder: 999
 heroImage: ''
 importance: 51.8
 pubDate: '2026-12-08T08:55:41Z'

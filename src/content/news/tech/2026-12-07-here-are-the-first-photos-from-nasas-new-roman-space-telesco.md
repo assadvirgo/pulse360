@@ -5,7 +5,7 @@ countryCode: US
 description: NASA released the first seven images from the Nancy Grace Roman Space
   Telescope, which launched in August. The images include a 10-gigapixel image of
   the center of the Milky Way…
-displayOrder: 8
+displayOrder: 999
 heroImage: ''
 importance: 48.2
 pubDate: '2026-12-07T23:46:01Z'

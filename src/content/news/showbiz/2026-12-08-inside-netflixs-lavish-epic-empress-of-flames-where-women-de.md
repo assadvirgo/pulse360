@@ -5,7 +5,7 @@ countryCode: TH
 description: Netflix's new Thai drama series, "Empress of Flames" (or "Plerng Phra
   Nang"), centers on Princess Ananthip, the daughter and sole heir of King Phuka.
   The series explores themes of…
-displayOrder: 3
+displayOrder: 999
 heroImage: ''
 importance: 51.8
 pubDate: '2026-12-08T08:53:31Z'

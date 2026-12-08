@@ -5,7 +5,7 @@ countryCode: US
 description: Jon Stewart criticized Nvidia CEO Jensen Huang during an episode of "The
   Daily Show." His commentary centered on Huang's recent congressional hearing and
   the implications of AI…
-displayOrder: 1
+displayOrder: 999
 heroImage: ''
 importance: 72.8
 pubDate: '2026-12-08T05:14:27Z'

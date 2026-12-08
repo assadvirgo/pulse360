@@ -5,7 +5,7 @@ countryCode: GB
 description: Ellie James and Scooter Crick will star in the independent drama "Giants,"
   which is the debut feature of writer and director Emma Miranda Moore. The film also
   features British…
-displayOrder: 5
+displayOrder: 999
 heroImage: ''
 importance: 47.8
 pubDate: '2026-12-08T09:00:00Z'

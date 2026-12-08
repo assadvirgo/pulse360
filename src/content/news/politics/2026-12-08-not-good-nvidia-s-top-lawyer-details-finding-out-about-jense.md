@@ -5,7 +5,7 @@ countryCode: US
 description: Nvidia's general counsel Tim Teter provided revelations during congressional
   questioning regarding the company's compliance with US export controls and an affair
   involving CEO…
-displayOrder: 7
+displayOrder: 13
 heroImage: ''
 importance: 59.2
 pubDate: '2026-12-08T01:09:29Z'

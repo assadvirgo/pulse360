@@ -5,7 +5,7 @@ countryCode: US
 description: Amazon has reinstated several Black Friday discounts on its Echo smart
   speakers and displays, including the Echo Time, which is now available at its Black
   Friday price.
-displayOrder: 9
+displayOrder: 999
 heroImage: ''
 importance: 55.2
 pubDate: '2026-12-07T20:22:14Z'

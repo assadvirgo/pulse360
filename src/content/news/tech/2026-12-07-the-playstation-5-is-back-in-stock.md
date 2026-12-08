@@ -5,7 +5,7 @@ countryCode: US
 description: The PlayStation 5 has recently returned to stock at Sony's PS Direct
   site, but it is currently out of stock again. The availability of the console has
   been affected by the release…
-displayOrder: 10
+displayOrder: 999
 heroImage: ''
 importance: 52.2
 pubDate: '2026-12-07T19:04:46Z'
