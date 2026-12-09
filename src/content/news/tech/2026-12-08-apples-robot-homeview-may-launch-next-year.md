@@ -5,7 +5,7 @@ countryCode: US
 description: Apple is reportedly planning to release a robotic version of its HomeView
   smart display in 2027, according to Bloomberg. This new device is expected to feature
   a rectangular…
-displayOrder: 10
+displayOrder: 999
 heroImage: ''
 importance: 52.2
 pubDate: '2026-12-08T21:25:51Z'

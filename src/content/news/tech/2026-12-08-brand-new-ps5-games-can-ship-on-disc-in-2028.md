@@ -5,7 +5,7 @@ countryCode: US
 description: Sony announced that it will stop producing PlayStation discs for new
   games starting in January 2028. Publishers have been informed that they must submit
   orders for discs for new…
-displayOrder: 11
+displayOrder: 999
 heroImage: ''
 importance: 52.2
 pubDate: '2026-12-08T20:34:50Z'

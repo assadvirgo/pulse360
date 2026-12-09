@@ -5,7 +5,7 @@ countryCode: US
 description: 'Magic: The Gathering has entered a multiyear collaboration deal with
   Star Wars, as announced by Wizards of the Coast and Lucasfilm. The partnership will
   feature a crossover set…'
-displayOrder: 3
+displayOrder: 999
 heroImage: ''
 importance: 58.8
 pubDate: '2026-12-08T20:33:58Z'

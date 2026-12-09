@@ -5,7 +5,7 @@ countryCode: JP
 description: The team behind the film adaptation of the video game "Lollipop Chainsaw"
   has launched a new Japanese IP studio with plans to raise $100 million. The studio
   aims to combine IP…
-displayOrder: 5
+displayOrder: 999
 heroImage: ''
 importance: 54.0
 pubDate: '2026-12-08T22:30:00Z'
