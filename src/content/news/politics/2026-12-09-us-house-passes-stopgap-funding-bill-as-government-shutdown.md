@@ -5,7 +5,7 @@ countryCode: US
 description: The US House of Representatives has passed a stopgap funding bill to
   keep the government funded until March. The measure does not include limits on Iran
   war funding, and it is…
-displayOrder: 5
+displayOrder: 999
 heroImage: ''
 importance: 63.5
 pubDate: '2026-12-09T20:02:41Z'

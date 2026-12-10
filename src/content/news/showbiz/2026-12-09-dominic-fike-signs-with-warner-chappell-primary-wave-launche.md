@@ -5,7 +5,7 @@ countryCode: US
 description: Singer-songwriter Dominic Fike has signed a worldwide administration
   deal with Warner Chappell Music. The announcement was made this week, coinciding
   with the release of his third…
-displayOrder: 3
+displayOrder: 999
 heroImage: ''
 importance: 62.8
 pubDate: '2026-12-09T22:50:30Z'

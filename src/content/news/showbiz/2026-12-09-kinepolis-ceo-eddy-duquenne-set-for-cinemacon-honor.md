@@ -5,7 +5,7 @@ countryCode: BE
 description: Eddy Duquenne, the CEO of Kinepolis, will receive the Marquee Award at
   CinemaCon 2027. This award is given to an exceptional executive in the theatrical
   exhibition industry.
-displayOrder: 1
+displayOrder: 999
 heroImage: ''
 importance: 63.0
 pubDate: '2026-12-09T23:43:51Z'

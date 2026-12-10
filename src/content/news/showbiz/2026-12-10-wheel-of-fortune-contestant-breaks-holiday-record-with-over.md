@@ -5,7 +5,7 @@ countryCode: US
 description: A contestant on "Wheel of Fortune" has set a record for the longest winning
   streak in the show's history, achieving a seven-night win streak. The contestant,
   a teacher from North…
-displayOrder: 6
+displayOrder: 999
 heroImage: ''
 importance: 48.8
 pubDate: '2026-12-10T01:00:00Z'

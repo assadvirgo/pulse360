@@ -5,7 +5,7 @@ countryCode: IT
 description: Napoli secured a crucial victory against Club Brugge, winning 2-1 in
   a Champions League match. Rasmus Hojlund scored an early goal, and Kevin de Bruyne
   added a late penalty to…
-displayOrder: 7
+displayOrder: 13
 heroImage: ''
 importance: 52.2
 pubDate: '2026-12-09T22:08:02Z'

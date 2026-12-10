@@ -5,7 +5,7 @@ countryCode: US
 description: Cloudflare CEO Matthew Prince has sparked controversy on X by suggesting
   security flaws in Bitcoin. His comments have led to a backlash from the crypto community,
   particularly…
-displayOrder: 8
+displayOrder: 999
 heroImage: ''
 importance: 58.2
 pubDate: '2026-12-09T18:20:18Z'

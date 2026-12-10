@@ -5,7 +5,7 @@ countryCode: US
 description: Billionaire investor Chamath Palihapitiya, along with Anita Verma-Lallian,
   is investing hundreds of millions in Arizona, anticipating it will become a significant
   hub for AI…
-displayOrder: 9
+displayOrder: 999
 heroImage: ''
 importance: 50.0
 pubDate: '2026-12-09T16:30:00Z'

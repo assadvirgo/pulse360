@@ -5,7 +5,7 @@ countryCode: AU
 description: Untitled Goose Game developer House House has confirmed the game has
   been delisted from the Xbox Store. This decision aligns with the Palestinian-led
   Boycott, Divestment,…
-displayOrder: 2
+displayOrder: 11
 heroImage: ''
 importance: 58.2
 pubDate: '2026-12-10T00:45:02Z'
