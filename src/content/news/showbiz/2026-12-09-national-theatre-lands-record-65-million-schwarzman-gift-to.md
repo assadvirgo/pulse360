@@ -5,7 +5,7 @@ countryCode: GB
 description: The National Theatre in London has received a £50 million ($65 million)
   gift from the Stephen A. Schwarzman Foundation. This contribution will establish
   the first large-scale…
-displayOrder: 1
+displayOrder: 12
 heroImage: ''
 importance: 65.8
 pubDate: '2026-12-09T08:38:36Z'

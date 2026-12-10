@@ -5,7 +5,7 @@ countryCode: US
 description: Anthropic has announced that it will prevent its AI model, Claude, from
   developing methods to break cryptography. This decision comes as a response to recent
   advancements that…
-displayOrder: 10
+displayOrder: 999
 heroImage: ''
 importance: 56.2
 pubDate: '2026-12-08T21:31:00Z'

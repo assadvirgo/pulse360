@@ -5,7 +5,7 @@ countryCode: US
 description: Concept has raised $18 million to develop AI agents that can function
   effectively as coworkers. The company aims to address the gap in AI understanding
   of a company's mission,…
-displayOrder: 11
+displayOrder: 999
 heroImage: ''
 importance: 58.0
 pubDate: '2026-12-08T20:32:13Z'

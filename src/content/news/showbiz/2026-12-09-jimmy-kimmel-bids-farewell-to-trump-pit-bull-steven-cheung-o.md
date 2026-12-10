@@ -5,7 +5,7 @@ countryCode: US
 description: Jimmy Kimmel dedicated part of his monologue on "Jimmy Kimmel Live" to
   Steven Cheung, who is stepping down as Trump's White House communications director
   at the end of the year.…
-displayOrder: 5
+displayOrder: 999
 heroImage: ''
 importance: 58.8
 pubDate: '2026-12-09T05:09:09Z'

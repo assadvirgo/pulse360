@@ -5,7 +5,7 @@ countryCode: US
 description: Spotify has announced layoffs affecting approximately 400 employees,
   which represent around 5 percent of its global workforce. The company indicated
   that an additional 250…
-displayOrder: 3
+displayOrder: 13
 heroImage: ''
 importance: 55.2
 pubDate: '2026-12-09T09:03:19Z'

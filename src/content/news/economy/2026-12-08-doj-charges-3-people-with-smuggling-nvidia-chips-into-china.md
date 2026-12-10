@@ -4,7 +4,7 @@ country: United States
 countryCode: US
 description: The U.S. Department of Justice has charged three individuals with smuggling
   Nvidia chips into China. None of the charged individuals are employees of Nvidia.
-displayOrder: 12
+displayOrder: 999
 heroImage: ''
 importance: 42.5
 pubDate: '2026-12-08T22:20:00Z'

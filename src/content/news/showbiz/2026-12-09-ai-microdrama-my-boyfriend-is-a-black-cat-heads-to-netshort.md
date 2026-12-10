@@ -5,7 +5,7 @@ countryCode: SG
 description: The AI microdrama "My Boyfriend Is a Black Cat" will launch worldwide
   on the microdrama platform NetShort in January 2027. The series was conceived in
   Singapore and produced using…
-displayOrder: 4
+displayOrder: 14
 heroImage: ''
 importance: 51.8
 pubDate: '2026-12-09T08:53:27Z'
