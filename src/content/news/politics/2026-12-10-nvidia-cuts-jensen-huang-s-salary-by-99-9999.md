@@ -5,7 +5,7 @@ countryCode: US
 description: Nvidia has significantly reduced the annual base salary of its CEO Jensen
   Huang to $1. This decision comes amid warnings from the company regarding potential
   penalties for…
-displayOrder: 12
+displayOrder: 999
 heroImage: ''
 importance: 46.0
 pubDate: '2026-12-10T02:04:00Z'

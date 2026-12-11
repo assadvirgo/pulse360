@@ -5,7 +5,7 @@ countryCode: US
 description: TriStar Pictures has acquired the spec script "Green Eyes" from JT Mollner,
   who is set to direct the project. The film is produced by Roy Lee's Vertigo, Steven
   Schneider's Room…
-displayOrder: 3
+displayOrder: 999
 heroImage: ''
 importance: 60.0
 pubDate: '2026-12-10T19:00:00Z'

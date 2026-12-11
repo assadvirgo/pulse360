@@ -5,7 +5,7 @@ countryCode: US
 description: The Society of Composers & Lyricists honored Randy Newman with a Lifetime
   Achievement Award. Taylor Swift made a surprise introduction at the event, expressing
   her admiration for…
-displayOrder: 2
+displayOrder: 999
 heroImage: ''
 importance: 67.8
 pubDate: '2026-12-10T19:03:27Z'

@@ -3,7 +3,7 @@ category: Showbiz
 description: 'Linden Entertainment has signed Tara Emad, an Egyptian-Montenegrin actress.
   She is set to make her Hollywood debut in "The Mummy: Book of The Dead," which features
   Academy Award…'
-displayOrder: 1
+displayOrder: 999
 heroImage: ''
 importance: 70.0
 pubDate: '2026-12-10T18:58:23Z'

@@ -5,7 +5,7 @@ countryCode: US
 description: Noah Feldman, a Harvard Law professor, played a key role in designing
   Anthropic's unique corporate structure. This structure includes a Long-Term Benefit
   Trust (LTBT) that has the…
-displayOrder: 9
+displayOrder: 999
 heroImage: ''
 importance: 58.2
 pubDate: '2026-12-10T15:00:00Z'

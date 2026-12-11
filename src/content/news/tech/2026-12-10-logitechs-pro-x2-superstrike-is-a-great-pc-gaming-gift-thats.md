@@ -5,7 +5,7 @@ countryCode: US
 description: Logitech's G Pro X2 Superstrike gaming mouse is currently available at
   a $50 discount. The mouse features haptic actuators under its main buttons that
   replicate the sensation of…
-displayOrder: 6
+displayOrder: 999
 heroImage: ''
 importance: 60.2
 pubDate: '2026-12-10T15:58:54Z'
