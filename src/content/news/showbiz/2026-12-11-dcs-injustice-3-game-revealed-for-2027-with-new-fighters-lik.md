@@ -4,7 +4,7 @@ country: United States
 countryCode: US
 description: The next entry in DC's fighting video game series "Injustice" has been
   announced. The game, titled "Injustice 3," was revealed at the Game Awards.
-displayOrder: 6
+displayOrder: 999
 heroImage: ''
 importance: 50.8
 pubDate: '2026-12-11T04:10:03Z'

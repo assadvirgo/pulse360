@@ -5,7 +5,7 @@ countryCode: US
 description: Paapa Essiedu has shared that he read Alan Rickman's diaries while filming
   the HBO series based on Harry Potter. Essiedu will portray Severus Snape, a role
   previously played by…
-displayOrder: 3
+displayOrder: 999
 heroImage: ''
 importance: 50.0
 pubDate: '2026-12-11T09:46:09Z'

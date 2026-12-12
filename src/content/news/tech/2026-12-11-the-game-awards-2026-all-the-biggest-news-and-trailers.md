@@ -3,7 +3,7 @@ category: Tech
 description: Another edition of The Game Awards took place, featuring a variety of
   news and trailers. House House, the developer of Big Walk, gained attention for
   winning awards and making a…
-displayOrder: 8
+displayOrder: 999
 heroImage: ''
 importance: 58.2
 pubDate: '2026-12-11T00:30:00Z'

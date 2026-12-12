@@ -4,7 +4,7 @@ country: Italy
 countryCode: IT
 description: George and Amal Clooney are in Rome to attend a Vatican Christmas concert.
   During the event, Clooney is expected to launch an appeal for global peace.
-displayOrder: 1
+displayOrder: 999
 heroImage: ''
 importance: 67.8
 pubDate: '2026-12-11T09:20:52Z'

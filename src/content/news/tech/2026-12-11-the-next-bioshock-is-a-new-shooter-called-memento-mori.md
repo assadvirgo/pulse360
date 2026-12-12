@@ -5,7 +5,7 @@ countryCode: US
 description: 2K announced details about two upcoming BioShock titles at The Game Awards,
   including a new game called BioShock Memento Mori and a remake of the original BioShock.
   The release…
-displayOrder: 7
+displayOrder: 999
 heroImage: ''
 importance: 58.2
 pubDate: '2026-12-11T01:29:29Z'

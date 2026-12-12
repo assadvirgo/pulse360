@@ -5,7 +5,7 @@ countryCode: US
 description: Apple has released the first major software update for its HomeView smart
   display, allowing users to interact with third-party AI chatbots such as ChatGPT,
   Gemini, and Claude.…
-displayOrder: 10
+displayOrder: 999
 heroImage: ''
 importance: 58.2
 pubDate: '2026-12-10T21:59:56Z'

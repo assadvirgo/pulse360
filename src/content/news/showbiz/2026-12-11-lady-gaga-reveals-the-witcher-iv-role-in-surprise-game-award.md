@@ -5,7 +5,7 @@ countryCode: US
 description: Lady Gaga made a surprise appearance at the Game Awards to announce her
   role in the upcoming video game The Witcher IV. She will voice the character Aurelia,
   who is the governor…
-displayOrder: 5
+displayOrder: 999
 heroImage: ''
 importance: 59.0
 pubDate: '2026-12-11T01:46:28Z'

@@ -5,7 +5,7 @@ countryCode: US
 description: Federal Communications Commission Chair Brendan Carr announced plans
   to block the import of additional tech products from China and other countries.
   He indicated that these…
-displayOrder: 12
+displayOrder: 999
 heroImage: ''
 importance: 56.2
 pubDate: '2026-12-10T17:01:08Z'
