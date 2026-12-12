@@ -5,7 +5,7 @@ countryCode: US
 description: Congress has passed a bill to extend government funding through March
   19, averting a government shutdown. The Senate vote was 82-14 and occurred just
   before funding was set to…
-displayOrder: 5
+displayOrder: 999
 heroImage: ''
 importance: 51.0
 pubDate: '2026-12-12T02:17:08Z'

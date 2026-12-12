@@ -3,7 +3,7 @@ category: Tech
 description: Logitech Harmony remotes are experiencing functionality issues, with
   users reporting slow response times or complete unresponsiveness. This problem is
   linked to ongoing server…
-displayOrder: 10
+displayOrder: 999
 heroImage: ''
 importance: 48.2
 pubDate: '2026-12-11T18:09:24Z'

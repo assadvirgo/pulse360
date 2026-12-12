@@ -5,7 +5,7 @@ countryCode: US
 description: Microsoft has introduced a new collection of wallpapers for Windows 11,
   replacing the current default wallpaper, Bloom. This change comes five years after
   the operating system's…
-displayOrder: 9
+displayOrder: 999
 heroImage: ''
 importance: 48.2
 pubDate: '2026-12-11T18:10:38Z'

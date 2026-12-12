@@ -5,7 +5,7 @@ countryCode: US
 description: Trailmark Games and Nickelodeon announced a new life-simulation game
   titled "Nickelodeon Cozy Adventures." The game features characters such as SpongeBob,
   Katara, and Garfield,…
-displayOrder: 4
+displayOrder: 999
 heroImage: ''
 importance: 48.8
 pubDate: '2026-12-12T03:41:00Z'

@@ -5,7 +5,7 @@ countryCode: US
 description: Google's SynthID Detector has been updated to identify C2PA content credentials.
   This enhancement aims to flag more instances of AI-generated or AI-edited media
   and provide…
-displayOrder: 7
+displayOrder: 999
 heroImage: ''
 importance: 48.2
 pubDate: '2026-12-11T23:13:05Z'

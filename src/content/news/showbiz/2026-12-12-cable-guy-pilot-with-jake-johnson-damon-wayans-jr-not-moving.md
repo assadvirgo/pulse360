@@ -5,7 +5,7 @@ countryCode: US
 description: The Hulu comedy pilot inspired by "The Cable Guy," featuring Jake Johnson
   and Damon Wayans Jr., will not be moving forward to series, according to Variety.
   The pilot was initially…
-displayOrder: 1
+displayOrder: 999
 heroImage: ''
 importance: 67.8
 pubDate: '2026-12-12T04:30:00Z'

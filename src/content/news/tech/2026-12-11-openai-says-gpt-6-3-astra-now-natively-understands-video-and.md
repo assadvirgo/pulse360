@@ -5,7 +5,7 @@ countryCode: US
 description: OpenAI has announced the rollout of GPT-6.3 Astra, a new AI model that
   can natively understand audio and video. This marks a significant advancement as
   the model processes these…
-displayOrder: 8
+displayOrder: 999
 heroImage: ''
 importance: 48.2
 pubDate: '2026-12-11T19:00:00Z'

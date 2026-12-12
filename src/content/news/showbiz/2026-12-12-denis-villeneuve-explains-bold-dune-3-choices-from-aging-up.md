@@ -5,7 +5,7 @@ countryCode: US
 description: Denis Villeneuve discussed various opinions surrounding the casting of
   James Bond, including those from his family and the Pope. He noted that many people
   have strong opinions…
-displayOrder: 2
+displayOrder: 999
 heroImage: ''
 importance: 64.8
 pubDate: '2026-12-12T00:25:15Z'
