@@ -4,7 +4,7 @@ country: United States
 countryCode: US
 description: Lamorne Morris is voicing Garfield in a new animated series on Paramount+.
   The show premiered on December 7 at the Linwood Dunn Theater in Hollywood.
-displayOrder: 5
+displayOrder: 999
 heroImage: ''
 importance: 54.8
 pubDate: '2026-12-12T19:44:39Z'

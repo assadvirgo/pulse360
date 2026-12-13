@@ -5,7 +5,7 @@ countryCode: US
 description: Post Malone has announced the creation of his own deck-building strategy
   video game titled "Sundown." He revealed the project during the 2026 Game Awards
   in Los Angeles.
-displayOrder: 1
+displayOrder: 5
 heroImage: ''
 importance: 68.8
 pubDate: '2026-12-12T21:27:28Z'

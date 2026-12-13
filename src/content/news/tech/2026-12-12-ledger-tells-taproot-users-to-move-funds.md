@@ -3,7 +3,7 @@ category: Tech
 description: Crypto wallet maker Ledger has confirmed a flaw in older versions of
   its Bitcoin app that left users with Taproot addresses vulnerable. The company advised
   users to take action…
-displayOrder: 6
+displayOrder: 7
 heroImage: ''
 importance: 58.2
 pubDate: '2026-12-12T17:20:14Z'

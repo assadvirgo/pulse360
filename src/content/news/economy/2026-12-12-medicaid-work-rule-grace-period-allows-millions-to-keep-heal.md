@@ -5,7 +5,7 @@ countryCode: US
 description: At least 29 states and the District of Columbia will delay work requirements
   for Medicaid coverage. This decision provides additional time to address administrative
   burdens and to…
-displayOrder: 9
+displayOrder: 10
 heroImage: ''
 importance: 29.5
 pubDate: '2026-12-12T18:28:00Z'

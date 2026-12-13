@@ -4,7 +4,7 @@ country: United States
 countryCode: US
 description: Rosie O'Donnell has returned to the United States after spending time
   in Ireland. In a TikTok video, she announced her arrival back in New York City.
-displayOrder: 2
+displayOrder: 999
 heroImage: ''
 importance: 57.0
 pubDate: '2026-12-12T21:08:20Z'

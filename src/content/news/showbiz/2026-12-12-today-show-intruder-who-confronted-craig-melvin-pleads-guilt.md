@@ -5,7 +5,7 @@ countryCode: US
 description: Andrew Truelove, who broke into the NBC Today show's Rockefeller Center
   studio and confronted anchor Craig Melvin while shouting a racial slur, has pleaded
   guilty to menacing in…
-displayOrder: 7
+displayOrder: 999
 heroImage: ''
 importance: 53.0
 pubDate: '2026-12-12T19:19:59Z'

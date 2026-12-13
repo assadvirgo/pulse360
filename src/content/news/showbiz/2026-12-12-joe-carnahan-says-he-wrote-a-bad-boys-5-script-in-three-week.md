@@ -5,7 +5,7 @@ countryCode: US
 description: Joe Carnahan has revealed that he wrote a script for "Bad Boys 5" in
   three weeks, utilizing AI as a research assistant. He shared his thoughts on the
   impact of technology on his…
-displayOrder: 3
+displayOrder: 999
 heroImage: ''
 importance: 52.8
 pubDate: '2026-12-12T22:10:45Z'
