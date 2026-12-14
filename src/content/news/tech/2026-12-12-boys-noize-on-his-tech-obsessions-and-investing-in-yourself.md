@@ -5,7 +5,7 @@ countryCode: US
 description: Alex Ridha, known as Boys Noize, has had a busy year with multiple projects
   and tours. He has toured with Nine Inch Nails, released a collaborative album titled
   "Nine Inch Noize,"…
-displayOrder: 9
+displayOrder: 999
 heroImage: ''
 importance: 42.2
 pubDate: '2026-12-12T16:00:00Z'

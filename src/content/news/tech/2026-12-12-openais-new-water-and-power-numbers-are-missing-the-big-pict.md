@@ -5,7 +5,7 @@ countryCode: US
 description: OpenAI has released a new technical report and blog post detailing its
   environmental impact metrics. The report indicates that a single ChatGPT query consumes
   a median of 0.33…
-displayOrder: 8
+displayOrder: 999
 heroImage: ''
 importance: 52.2
 pubDate: '2026-12-12T17:24:57Z'

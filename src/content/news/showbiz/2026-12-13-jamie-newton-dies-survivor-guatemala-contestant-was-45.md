@@ -5,7 +5,7 @@ countryCode: US
 description: 'Jamie Newton, a contestant from Season 11 of "Survivor: Guatemala,"
   has died at the age of 45. His twin brother Ramie announced the news, but a cause
   of death and further details…'
-displayOrder: 3
+displayOrder: 999
 heroImage: ''
 importance: 57.0
 pubDate: '2026-12-13T02:02:15Z'

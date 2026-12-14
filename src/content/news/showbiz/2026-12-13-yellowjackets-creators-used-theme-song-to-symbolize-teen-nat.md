@@ -5,7 +5,7 @@ countryCode: US
 description: The creators of "Yellowjackets" used a haunting rendition of the show's
   theme song to symbolize the character Natalie’s journey in the latest episode titled
   "Burnout." This…
-displayOrder: 2
+displayOrder: 999
 heroImage: ''
 importance: 57.0
 pubDate: '2026-12-13T03:20:00Z'
