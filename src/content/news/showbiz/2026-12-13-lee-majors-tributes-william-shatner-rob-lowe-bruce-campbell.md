@@ -5,7 +5,7 @@ countryCode: US
 description: Following the death of Lee Majors, tributes have poured in from various
   Hollywood figures. Majors, known for his roles in "The Six Million Dollar Man,"
   "The Big Valley," and "The…
-displayOrder: 3
+displayOrder: 999
 heroImage: ''
 importance: 57.0
 pubDate: '2026-12-13T22:25:45Z'

@@ -5,7 +5,7 @@ countryCode: US
 description: Actor Lee Majors, known for his roles in several popular television series,
   has died at the age of 87. He passed away on December 12, according to a statement
   from his wife, Faith.
-displayOrder: 7
+displayOrder: 999
 heroImage: ''
 importance: 57.0
 pubDate: '2026-12-13T16:15:55Z'

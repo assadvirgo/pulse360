@@ -5,7 +5,7 @@ countryCode: US
 description: Nintendo is offering a holiday discount on its Switch 2 Sports Resort
   bundle. The bundle is available for $499, which is $30 off the regular price, until
   December 19th.
-displayOrder: 8
+displayOrder: 999
 heroImage: ''
 importance: 48.2
 pubDate: '2026-12-13T15:34:23Z'

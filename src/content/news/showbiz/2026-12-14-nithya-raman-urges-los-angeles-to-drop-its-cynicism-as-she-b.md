@@ -5,7 +5,7 @@ countryCode: US
 description: Nithya Raman took the oath on Sunday to become Los Angeles' 44th mayor.
   In her inaugural address, she urged Angelenos to set aside their cynicism and demand
   more from City Hall.
-displayOrder: 4
+displayOrder: 999
 heroImage: ''
 importance: 48.8
 pubDate: '2026-12-14T01:20:35Z'

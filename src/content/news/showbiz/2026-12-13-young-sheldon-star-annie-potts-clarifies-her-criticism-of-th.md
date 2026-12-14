@@ -5,7 +5,7 @@ countryCode: US
 description: Annie Potts, known for her role as Connie "Meemaw" Tucker on "Young Sheldon,"
   has clarified her earlier comments regarding her disappointment with the show's
   finale. She expressed…
-displayOrder: 6
+displayOrder: 999
 heroImage: ''
 importance: 44.8
 pubDate: '2026-12-13T21:28:56Z'

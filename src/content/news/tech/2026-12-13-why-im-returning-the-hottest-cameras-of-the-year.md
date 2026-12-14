@@ -5,7 +5,7 @@ countryCode: US
 description: Last weekend, a reviewer tested 2026's new cameras at a kids' ballet
   recital. The event highlighted challenges in capturing quality video in a poorly
   lit auditorium.
-displayOrder: 10
+displayOrder: 999
 heroImage: ''
 importance: 48.2
 pubDate: '2026-12-13T14:00:00Z'
