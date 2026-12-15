@@ -5,7 +5,7 @@ countryCode: US
 description: The Beats 360 headphones are currently available at their lowest price
   of $249, reflecting a discount of $101. These headphones are designed to be sweat-resistant,
   making them…
-displayOrder: 10
+displayOrder: 999
 heroImage: ''
 importance: 48.2
 pubDate: '2026-12-14T18:17:55Z'

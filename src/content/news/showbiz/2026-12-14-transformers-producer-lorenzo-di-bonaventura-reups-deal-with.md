@@ -5,7 +5,7 @@ countryCode: US
 description: Lorenzo di Bonaventura has renewed his first-look deal with Paramount
   Pictures. He has been associated with the studio since 2002 and is known for producing
   the Transformers and…
-displayOrder: 6
+displayOrder: 999
 heroImage: ''
 importance: 58.8
 pubDate: '2026-12-14T18:36:46Z'

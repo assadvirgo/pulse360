@@ -5,7 +5,7 @@ countryCode: US
 description: Skydance has appointed Alex Okuliar as executive vice president, deputy
   general counsel, and head of litigation. Okuliar will oversee the company's global
   litigation, which…
-displayOrder: 1
+displayOrder: 999
 heroImage: ''
 importance: 75.8
 pubDate: '2026-12-14T19:49:53Z'

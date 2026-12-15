@@ -4,7 +4,7 @@ country: United States
 countryCode: US
 description: Oscar winner Gore Verbinski is set to direct a new take on "The Saint"
   for Paramount. The project is based on a pitch Verbinski presented to the studio.
-displayOrder: 3
+displayOrder: 999
 heroImage: ''
 importance: 61.0
 pubDate: '2026-12-14T18:47:13Z'

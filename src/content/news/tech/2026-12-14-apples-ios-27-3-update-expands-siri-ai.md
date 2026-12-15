@@ -5,7 +5,7 @@ countryCode: US
 description: Apple has released iOS 27.3, which introduces expanded capabilities for
   Siri AI. The update also includes additional enhancements to the Safari, Health,
   and Apple TV apps on…
-displayOrder: 2
+displayOrder: 999
 heroImage: ''
 importance: 62.2
 pubDate: '2026-12-14T18:32:19Z'

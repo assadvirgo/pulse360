@@ -5,7 +5,7 @@ countryCode: US
 description: A new LGBTQ+ romantic comedy titled "Go Love Go" has been acquired by
   Starboard Entertainment. The film is set to be released in select North American
   theaters in June to coincide…
-displayOrder: 7
+displayOrder: 999
 heroImage: ''
 importance: 52.8
 pubDate: '2026-12-14T18:21:06Z'

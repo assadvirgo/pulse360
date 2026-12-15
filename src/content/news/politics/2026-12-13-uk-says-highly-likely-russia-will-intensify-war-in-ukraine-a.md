@@ -5,7 +5,7 @@ countryCode: GB
 description: The UK government has stated that it is "highly likely" Russia will intensify
   its war in Ukraine next year. British intelligence suggests that Russia will probably
   increase…
-displayOrder: 12
+displayOrder: 999
 heroImage: ''
 importance: 70.0
 pubDate: '2026-12-13T22:20:00Z'
