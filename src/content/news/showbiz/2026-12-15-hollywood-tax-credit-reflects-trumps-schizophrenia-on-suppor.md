@@ -5,7 +5,7 @@ countryCode: US
 description: President Donald Trump has historically opposed federal support for the
   arts, attempting to defund the National Endowments for the Arts and the Humanities
   and eliminating federal…
-displayOrder: 2
+displayOrder: 999
 heroImage: ''
 importance: 67.8
 pubDate: '2026-12-15T17:45:00Z'

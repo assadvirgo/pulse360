@@ -3,7 +3,7 @@ category: Tech
 description: Tesla's Assisted Driving system has received approval from the European
   Union, allowing for its rollout across the bloc. The approval follows a vote by
   EU countries to broadly…
-displayOrder: 7
+displayOrder: 999
 heroImage: ''
 importance: 62.2
 pubDate: '2026-12-15T14:57:35Z'

@@ -5,7 +5,7 @@ countryCode: US
 description: The Wikimedia Foundation reported that its hardware costs have tripled
   over the past year due to price hikes from a shortage of RAM and other components.
   The foundation's annual…
-displayOrder: 5
+displayOrder: 9
 heroImage: ''
 importance: 62.2
 pubDate: '2026-12-15T16:46:04Z'

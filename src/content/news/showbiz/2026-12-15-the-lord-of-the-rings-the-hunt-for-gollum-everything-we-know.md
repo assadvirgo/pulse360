@@ -5,7 +5,7 @@ countryCode: US
 description: The "Lord of the Rings" franchise will continue to expand with a new
   project titled "The Hunt For Gollum," which will explore Middle Earth from Gollum's
   perspective. This follows…
-displayOrder: 8
+displayOrder: 999
 heroImage: ''
 importance: 56.0
 pubDate: '2026-12-15T17:26:25Z'

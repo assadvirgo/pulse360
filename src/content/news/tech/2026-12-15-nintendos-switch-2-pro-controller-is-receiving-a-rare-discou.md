@@ -5,7 +5,7 @@ countryCode: US
 description: Nintendo's Switch 2 Pro Controller is currently available at a discounted
   price due to Woot's Super Awesome Holiday Gaming Sale. The controller is priced
   at $82.99, which is a $7…
-displayOrder: 4
+displayOrder: 8
 heroImage: ''
 importance: 61.2
 pubDate: '2026-12-15T17:36:09Z'
