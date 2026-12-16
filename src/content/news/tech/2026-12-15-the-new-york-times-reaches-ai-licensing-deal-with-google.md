@@ -5,7 +5,7 @@ countryCode: US
 description: The New York Times has reached an AI content licensing deal with Google.
   The publisher announced the multiyear agreement, which allows Google to train its
   AI models on the NYT's…
-displayOrder: 7
+displayOrder: 999
 heroImage: ''
 importance: 48.2
 pubDate: '2026-12-15T21:09:49Z'

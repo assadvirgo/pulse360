@@ -5,7 +5,7 @@ countryCode: US
 description: 'Disney+ has canceled "Daredevil: Born Again," marking the end of the
   series after its upcoming third season. Star Charlie Cox has commented on the differences
   between this…'
-displayOrder: 5
+displayOrder: 999
 heroImage: ''
 importance: 47.0
 pubDate: '2026-12-16T04:15:02Z'

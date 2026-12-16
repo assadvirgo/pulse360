@@ -5,7 +5,7 @@ countryCode: GB
 description: U.K. Prime Minister Andy Burnham has confirmed plans to implement a compulsory
   BBC license fee for every household. This announcement includes a reduction of the
   current fee,…
-displayOrder: 2
+displayOrder: 999
 heroImage: ''
 importance: 54.8
 pubDate: '2026-12-16T07:15:52Z'

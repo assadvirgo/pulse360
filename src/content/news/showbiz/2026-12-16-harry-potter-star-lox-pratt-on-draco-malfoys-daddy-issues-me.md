@@ -5,7 +5,7 @@ countryCode: GB
 description: Lox Pratt, a 15-year-old British actor, will portray Draco Malfoy in
   HBO's upcoming Harry Potter series. This role marks his second major screen appearance
   and is expected to…
-displayOrder: 4
+displayOrder: 999
 heroImage: ''
 importance: 46.0
 pubDate: '2026-12-16T08:30:00Z'

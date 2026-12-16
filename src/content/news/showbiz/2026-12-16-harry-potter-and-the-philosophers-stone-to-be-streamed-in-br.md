@@ -5,7 +5,7 @@ countryCode: GB
 description: '"Harry Potter and the Philosopher''s Stone" will be the first HBO Max
   show to be streamed with in-vision British Sign Language (BSL). The BSL and American
   Sign Language (ASL)…'
-displayOrder: 3
+displayOrder: 999
 heroImage: ''
 importance: 46.0
 pubDate: '2026-12-16T09:00:16Z'

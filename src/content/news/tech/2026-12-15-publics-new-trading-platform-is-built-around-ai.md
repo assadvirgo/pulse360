@@ -5,7 +5,7 @@ countryCode: US
 description: The digital brokerage Public is launching a waitlist for a new trading
   platform called Public Pro, which incorporates AI capabilities. The platform allows
   traders to interact with…
-displayOrder: 11
+displayOrder: 999
 heroImage: ''
 importance: 56.2
 pubDate: '2026-12-15T16:03:16Z'

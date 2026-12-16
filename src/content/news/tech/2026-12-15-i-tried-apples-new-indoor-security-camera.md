@@ -5,7 +5,7 @@ countryCode: US
 description: Apple's new Home Collection smart home devices, including an indoor security
   camera, have been reviewed positively for their ease of setup. The new NFC pairing
   process allows…
-displayOrder: 10
+displayOrder: 999
 heroImage: ''
 importance: 55.2
 pubDate: '2026-12-15T17:00:20Z'
