@@ -3,7 +3,7 @@ category: Tech
 description: OpenAI has expressed the view that AI agents should be simplified. The
   company noted that the industry has established annual themes for the development
   of AI technology,…
-displayOrder: 11
+displayOrder: 13
 heroImage: ''
 importance: 52.2
 pubDate: '2026-12-16T16:33:19Z'

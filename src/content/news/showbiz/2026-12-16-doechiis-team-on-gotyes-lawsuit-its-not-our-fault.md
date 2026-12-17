@@ -5,7 +5,7 @@ countryCode: US
 description: Doechii's management has responded to a lawsuit filed by Gotye regarding
   the use of his song "Somebody That I Used to Know" in her track "Anxiety." They
   claim they were unaware of…
-displayOrder: 6
+displayOrder: 999
 heroImage: ''
 importance: 51.8
 pubDate: '2026-12-16T20:10:31Z'

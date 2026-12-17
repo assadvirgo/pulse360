@@ -5,7 +5,7 @@ countryCode: US
 description: Meta has unveiled new technology at its annual Meta Connect keynote,
   including a $1,300 pair of virtual reality glasses, a new generation of Ray-Ban
   smart AI glasses, and an…
-displayOrder: 9
+displayOrder: 999
 heroImage: ''
 importance: 52.8
 pubDate: '2026-12-16T19:16:11Z'

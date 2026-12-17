@@ -5,7 +5,7 @@ countryCode: US
 description: Apple Vision Pro is reportedly no longer available for pickup at nearly
   all of Apple's US stores, according to Bloomberg. This situation may indicate that
   Apple is "scaling back"…
-displayOrder: 5
+displayOrder: 10
 heroImage: ''
 importance: 55.2
 pubDate: '2026-12-16T20:21:56Z'

@@ -5,7 +5,7 @@ countryCode: US
 description: The Anchorage International Film Festival has announced its award winners,
   with "Kikuyu Land" winning both the Outstanding Documentary Feature Award and the
   Audience Award for…
-displayOrder: 4
+displayOrder: 999
 heroImage: ''
 importance: 60.0
 pubDate: '2026-12-16T20:22:42Z'

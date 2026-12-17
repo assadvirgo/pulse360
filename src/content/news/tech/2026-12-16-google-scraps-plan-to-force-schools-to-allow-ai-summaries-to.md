@@ -5,7 +5,7 @@ countryCode: US
 description: Google has reversed its policy that mandated the use of AI overviews
   and other features in its school-focused products. This decision comes as part of
   a settlement with the…
-displayOrder: 10
+displayOrder: 12
 heroImage: ''
 importance: 50.2
 pubDate: '2026-12-16T18:20:59Z'
