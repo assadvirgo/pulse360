@@ -5,7 +5,7 @@ countryCode: IT
 description: Sky Italia has appointed Fabrizio Salini as its executive vice president
   of sport, news, and entertainment, effective January 2027. Salini is a veteran high-ranking
   Italian TV…
-displayOrder: 9
+displayOrder: 999
 heroImage: ''
 importance: 54.8
 pubDate: '2026-12-17T09:50:14Z'

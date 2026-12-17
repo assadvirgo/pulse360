@@ -5,7 +5,7 @@ countryCode: US
 description: Denis Villeneuve, the director of the upcoming James Bond film, has expressed
   his belief that Robert Pattinson will embody a "rock star" version of the iconic
   character.…
-displayOrder: 6
+displayOrder: 999
 heroImage: ''
 importance: 58.8
 pubDate: '2026-12-17T10:24:49Z'

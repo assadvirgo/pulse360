@@ -5,7 +5,7 @@ countryCode: DE
 description: Germany's far-right political party AfD has initiated the process of
   dismantling the country's public broadcasting system. This action follows AfD taking
   control of the government…
-displayOrder: 3
+displayOrder: 999
 heroImage: ''
 importance: 58.8
 pubDate: '2026-12-17T12:38:57Z'

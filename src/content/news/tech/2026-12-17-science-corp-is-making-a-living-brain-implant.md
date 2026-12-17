@@ -2,7 +2,7 @@
 category: Tech
 description: Science Corp. is developing a brain implant designed to treat Parkinson's
   disease. The device will incorporate living brain cells along with electronic components.
-displayOrder: 8
+displayOrder: 999
 heroImage: ''
 importance: 48.0
 pubDate: '2026-12-17T13:00:01Z'

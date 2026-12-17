@@ -5,7 +5,7 @@ countryCode: US
 description: Tesla's annual shareholder meeting featured the introduction of the revamped
   Roadster and the Cybercab, according to The Verge. The Roadster is described as
   a wedge-shaped vehicle…
-displayOrder: 10
+displayOrder: 999
 heroImage: ''
 importance: 48.2
 pubDate: '2026-12-17T12:00:00Z'
