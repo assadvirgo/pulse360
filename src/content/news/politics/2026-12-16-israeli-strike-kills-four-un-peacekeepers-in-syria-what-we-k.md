@@ -5,7 +5,7 @@ countryCode: SY
 description: An Israeli artillery strike in southern Syria resulted in the deaths
   of four UN peacekeepers, according to reports. The incident occurred ahead of a
   UN Security Council vote…
-displayOrder: 1
+displayOrder: 13
 heroImage: ''
 importance: 74.5
 pubDate: '2026-12-16T20:08:52Z'

@@ -5,7 +5,7 @@ countryCode: US
 description: Clark Gable, a prominent actor who passed away in 1960, will be featured
   in a new microdrama through the use of artificial intelligence. His son, John Clark
   Gable, supports this…
-displayOrder: 9
+displayOrder: 999
 heroImage: ''
 importance: 48.8
 pubDate: '2026-12-17T00:48:10Z'

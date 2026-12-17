@@ -5,7 +5,7 @@ countryCode: US
 description: Film Independent will not be programming screenings at the new Steve
   Tisch Theater at the Los Angeles Museum of Art, as previously planned. This decision
   follows recent reports…
-displayOrder: 7
+displayOrder: 999
 heroImage: ''
 importance: 52.8
 pubDate: '2026-12-17T00:24:43Z'

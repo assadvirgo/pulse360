@@ -5,7 +5,7 @@ countryCode: US
 description: The creators of "Cobra Kai" are adapting Grady Hendrix's 2022 sci-fi
   comedy novella "BadAsstronauts" for the big screen at Paramount. Josh Heald, who
   will also direct, is making…
-displayOrder: 4
+displayOrder: 999
 heroImage: ''
 importance: 63.0
 pubDate: '2026-12-16T22:31:25Z'

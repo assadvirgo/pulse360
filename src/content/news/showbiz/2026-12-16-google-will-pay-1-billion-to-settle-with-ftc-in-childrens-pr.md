@@ -5,7 +5,7 @@ countryCode: US
 description: Google will pay $1 billion to settle charges from the Federal Trade Commission
   (FTC) regarding children's privacy. The settlement addresses allegations that Google
   activated its…
-displayOrder: 6
+displayOrder: 999
 heroImage: ''
 importance: 68.0
 pubDate: '2026-12-16T20:02:33Z'

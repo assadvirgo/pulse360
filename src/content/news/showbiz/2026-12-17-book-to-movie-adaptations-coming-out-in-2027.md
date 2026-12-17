@@ -3,7 +3,7 @@ category: Showbiz
 description: Several book-to-movie adaptations are set to be released in 2027, following
   the conclusion of major adaptations in 2026. Among these is Suzanne Collins' Hunger
   Games prequel…
-displayOrder: 3
+displayOrder: 999
 heroImage: ''
 importance: 53.0
 pubDate: '2026-12-17T03:04:51Z'
