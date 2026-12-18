@@ -5,7 +5,7 @@ countryCode: US
 description: Nintendo is offering a holiday discount on its Switch 2 Sports Resort
   bundle. The bundle, which includes a three-month subscription to Nintendo Switch
   Online and a digital copy of…
-displayOrder: 12
+displayOrder: 999
 heroImage: ''
 importance: 52.2
 pubDate: '2026-12-17T18:12:00Z'

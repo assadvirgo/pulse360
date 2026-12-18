@@ -3,7 +3,7 @@ category: Tech
 description: Venture capital is increasingly focusing on industrial hardware, with
   a trend towards high-visibility products like rocket ships and nuclear reactors.
   This approach often leads to…
-displayOrder: 9
+displayOrder: 10
 heroImage: ''
 importance: 66.0
 pubDate: '2026-12-17T19:30:32Z'

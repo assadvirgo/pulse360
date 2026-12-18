@@ -5,7 +5,7 @@ countryCode: US
 description: Justin Timberlake has revealed that he was sexually abused as a child
   during the third episode of his Apple TV docuseries "Timberlake." He described the
   experience as emotional…
-displayOrder: 7
+displayOrder: 999
 heroImage: ''
 importance: 52.8
 pubDate: '2026-12-18T02:00:00Z'

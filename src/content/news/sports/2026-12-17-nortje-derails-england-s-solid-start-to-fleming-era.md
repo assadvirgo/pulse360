@@ -5,7 +5,7 @@ countryCode: GB
 description: England's promising start under coach Stephen Fleming faced a setback
   due to a strong performance by South Africa's Anrich Nortje during the first day
   of the first Test. Mistakes…
-displayOrder: 13
+displayOrder: 14
 heroImage: ''
 importance: 48.2
 pubDate: '2026-12-17T15:43:03Z'

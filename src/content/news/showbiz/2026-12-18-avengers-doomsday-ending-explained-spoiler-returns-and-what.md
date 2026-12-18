@@ -5,7 +5,7 @@ countryCode: US
 description: 'The article from Variety discusses the ending of "Avengers: Doomsday,"
   which contains significant spoilers. It notes that the film''s conclusion has a
   high standard to meet…'
-displayOrder: 4
+displayOrder: 5
 heroImage: ''
 importance: 58.8
 pubDate: '2026-12-18T01:30:00Z'
