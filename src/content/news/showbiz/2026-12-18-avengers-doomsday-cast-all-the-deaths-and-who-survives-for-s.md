@@ -5,7 +5,7 @@ countryCode: US
 description: 'The article from Variety discusses significant plot developments in
   "Avengers: Doomsday," including major character deaths. It notes that the film raises
   the death toll compared…'
-displayOrder: 3
+displayOrder: 999
 heroImage: ''
 importance: 54.8
 pubDate: '2026-12-18T03:30:00Z'

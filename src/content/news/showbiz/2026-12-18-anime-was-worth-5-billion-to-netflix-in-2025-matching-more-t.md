@@ -5,7 +5,7 @@ countryCode: US
 description: Japanese anime contributed an estimated $5.04 billion to Netflix's global
   streaming revenue in 2025, according to Parrot Analytics. This amount represents
   11.1% of the total…
-displayOrder: 4
+displayOrder: 999
 heroImage: ''
 importance: 44.8
 pubDate: '2026-12-18T07:38:13Z'

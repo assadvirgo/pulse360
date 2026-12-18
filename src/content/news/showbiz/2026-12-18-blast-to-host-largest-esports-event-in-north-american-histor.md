@@ -5,7 +5,7 @@ countryCode: US
 description: The global competitive entertainment company Blast will host the Las
   Vegas Major, which is set to be the largest esports event in North American history.
   The event will take place…
-displayOrder: 2
+displayOrder: 999
 heroImage: ''
 importance: 55.8
 pubDate: '2026-12-18T03:30:00Z'

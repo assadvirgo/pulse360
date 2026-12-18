@@ -5,7 +5,7 @@ countryCode: US
 description: Meta is planning a massive AI data center in rural Louisiana, which has
   raised concerns regarding the impact on local residents. The local utility, Entergy,
   intends to construct…
-displayOrder: 1
+displayOrder: 11
 heroImage: ''
 importance: 62.2
 pubDate: '2026-12-18T02:01:55Z'

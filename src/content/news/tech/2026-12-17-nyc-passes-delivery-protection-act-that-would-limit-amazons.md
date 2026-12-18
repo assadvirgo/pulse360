@@ -5,7 +5,7 @@ countryCode: US
 description: The New York City Council approved the Delivery Protection Act, making
   it the first city in the United States to regulate "last mile deliveries" by Amazon
   and other companies.…
-displayOrder: 11
+displayOrder: 999
 heroImage: ''
 importance: 48.2
 pubDate: '2026-12-17T23:52:44Z'

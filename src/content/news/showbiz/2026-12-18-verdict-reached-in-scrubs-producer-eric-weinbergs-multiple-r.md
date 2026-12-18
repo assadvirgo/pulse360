@@ -5,7 +5,7 @@ countryCode: US
 description: The jury in Eric Weinberg's trial for multiple rape and sex crimes has
   reached a verdict. This announcement follows a shortened day of deliberation for
   the jury, which consists of…
-displayOrder: 7
+displayOrder: 999
 heroImage: ''
 importance: 61.0
 pubDate: '2026-12-18T00:15:00Z'
