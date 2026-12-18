@@ -5,7 +5,7 @@ countryCode: JP
 description: Nintendo has announced a Nintendo Direct presentation scheduled for next
   week, which will focus on the live-action Legend of Zelda movie. The presentation
   will feature footage…
-displayOrder: 9
+displayOrder: 10
 heroImage: ''
 importance: 48.2
 pubDate: '2026-12-18T14:21:39Z'

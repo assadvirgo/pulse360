@@ -5,7 +5,7 @@ countryCode: AU
 description: An Australian electronics retailer has leaked details about Google's
   upcoming midrange Pixel phone, the Pixel 11a. A photo taken by a Reddit user at
   a JB Hi-Fi store shows…
-displayOrder: 8
+displayOrder: 7
 heroImage: ''
 importance: 52.2
 pubDate: '2026-12-18T14:18:28Z'

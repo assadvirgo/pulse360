@@ -3,7 +3,7 @@ category: Tech
 description: 'Hollow Knight: Silksong has released a new, free expansion titled Sea
   of Sorrow. This expansion adds to the already vast game, which features an intricately
   crafted world with…'
-displayOrder: 10
+displayOrder: 11
 heroImage: ''
 importance: 48.2
 pubDate: '2026-12-18T14:00:00Z'

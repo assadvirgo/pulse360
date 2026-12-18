@@ -5,7 +5,7 @@ countryCode: AU
 description: Warwick Thornton has begun directing "First Warrior," a feature film
   about Pemulwuy, an Aboriginal warrior who fought against British colonization. Filming
   is currently taking…
-displayOrder: 3
+displayOrder: 999
 heroImage: ''
 importance: 65.8
 pubDate: '2026-12-18T16:40:00Z'

@@ -5,7 +5,7 @@ countryCode: US
 description: Texas GOP Senator Ted Cruz blocked a proposed Senate resolution to honor
   the Golden State Valkyries, the WNBA championship team. Cruz objected to the resolution,
   which was…
-displayOrder: 2
+displayOrder: 999
 heroImage: ''
 importance: 65.8
 pubDate: '2026-12-18T16:56:51Z'

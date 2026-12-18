@@ -5,7 +5,7 @@ countryCode: US
 description: Netflix has canceled the sitcom "Leanne" after two seasons. The series,
   co-created and headlined by comedian Leanne Morgan, may be seeking a new home at
   CBS.
-displayOrder: 4
+displayOrder: 999
 heroImage: ''
 importance: 60.0
 pubDate: '2026-12-18T17:00:00Z'
