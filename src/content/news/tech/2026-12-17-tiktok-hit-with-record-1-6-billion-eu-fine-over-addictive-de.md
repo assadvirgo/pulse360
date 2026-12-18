@@ -3,7 +3,7 @@ category: Tech
 description: TikTok has been fined €1.91 billion (approximately $1.6 billion) by the
   European Commission for neglecting the harmful impact of its addictive design on
   users. This fine is the…
-displayOrder: 10
+displayOrder: 999
 heroImage: ''
 importance: 60.2
 pubDate: '2026-12-17T13:07:21Z'

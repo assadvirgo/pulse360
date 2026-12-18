@@ -5,7 +5,7 @@ countryCode: US
 description: The third and final season of Hulu's postapocalyptic drama "Paradise"
   will premiere on April 26, 2027. The announcement was made by the streamer, detailing
   the release schedule…
-displayOrder: 3
+displayOrder: 999
 heroImage: ''
 importance: 59.8
 pubDate: '2026-12-17T19:43:56Z'

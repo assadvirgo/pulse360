@@ -5,7 +5,7 @@ countryCode: US
 description: Nvidia is facing scrutiny regarding its decision to cut off a chip customer
   in Singapore, with questions about what Washington communicated to the company prior
   to this action.…
-displayOrder: 13
+displayOrder: 14
 heroImage: ''
 importance: 32.5
 pubDate: '2026-12-17T14:09:00Z'

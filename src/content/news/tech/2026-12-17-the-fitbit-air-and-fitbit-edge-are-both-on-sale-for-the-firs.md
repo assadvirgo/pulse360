@@ -5,7 +5,7 @@ countryCode: US
 description: The Fitbit Air and Fitbit Edge are now on sale for the first time, with
   discounts available at several retailers. The Fitbit Air is priced at $89.99, while
   the Fitbit Edge is…
-displayOrder: 9
+displayOrder: 999
 heroImage: ''
 importance: 52.2
 pubDate: '2026-12-17T16:32:31Z'

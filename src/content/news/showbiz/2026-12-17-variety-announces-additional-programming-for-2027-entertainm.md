@@ -5,7 +5,7 @@ countryCode: US
 description: Variety has announced additional programming for its Entertainment Summit
   at CES, scheduled for January 7 at Aria Las Vegas. Comedian and actor Jim Gaffigan
   will headline a…
-displayOrder: 2
+displayOrder: 999
 heroImage: ''
 importance: 65.8
 pubDate: '2026-12-17T19:30:00Z'

@@ -4,7 +4,7 @@ country: United States
 countryCode: US
 description: The U.S. Congress has overridden President Trump's veto of the Epstein
   bill. The veto was announced shortly before the bill was set to become law.
-displayOrder: 12
+displayOrder: 15
 heroImage: ''
 importance: 61.2
 pubDate: '2026-12-17T07:52:54Z'

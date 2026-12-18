@@ -5,7 +5,7 @@ countryCode: US
 description: The US Supreme Court will review a judgment against former President
   Donald Trump related to defamation claims made by writer E Jean Carroll. The court
   has agreed to hear a bid…
-displayOrder: 17
+displayOrder: 999
 heroImage: ''
 importance: 59.2
 pubDate: '2026-12-16T21:50:42Z'

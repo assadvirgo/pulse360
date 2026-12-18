@@ -5,7 +5,7 @@ countryCode: US
 description: Meredith Whittaker, president of the Signal Foundation, has warned that
   artificial intelligence could potentially end private messaging within two years.
   Whittaker, who is also…
-displayOrder: 5
+displayOrder: 11
 heroImage: ''
 importance: 68.2
 pubDate: '2026-12-17T15:00:00Z'

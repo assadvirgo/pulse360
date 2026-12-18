@@ -5,7 +5,7 @@ countryCode: US
 description: Hill Harper has been cast as a series regular in the USA Network's new
   series "Diplomatic Immunity." He will portray Ambassador Jeffrey Lake, the U.S.
   Ambassador to Italy, joining…
-displayOrder: 7
+displayOrder: 999
 heroImage: ''
 importance: 50.0
 pubDate: '2026-12-17T19:34:15Z'
