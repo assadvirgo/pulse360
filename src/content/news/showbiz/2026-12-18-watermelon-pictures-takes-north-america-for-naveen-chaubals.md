@@ -5,7 +5,7 @@ countryCode: US
 description: Watermelon Pictures has acquired North American rights to the documentary
   "Pinball," directed by Naveen Chaubal. The film is described as an intimate coming-of-age
   portrait of a…
-displayOrder: 4
+displayOrder: 999
 heroImage: ''
 importance: 77.0
 pubDate: '2026-12-18T15:15:00Z'

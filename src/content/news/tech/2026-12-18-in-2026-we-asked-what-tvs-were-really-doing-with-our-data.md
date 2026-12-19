@@ -3,7 +3,7 @@ category: Tech
 description: The conversation around TV privacy has intensified recently, marking
   the most significant discussion in a decade. This follows Vizio's settlement in
   2017 regarding claims of…
-displayOrder: 9
+displayOrder: 999
 heroImage: ''
 importance: 58.2
 pubDate: '2026-12-18T12:00:00Z'

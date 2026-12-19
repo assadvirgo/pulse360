@@ -3,7 +3,7 @@ category: Tech
 description: IO Interactive is developing a sequel to its James Bond game, 007 First
   Light. Details about the sequel are limited, but the studio has confirmed that development
   is currently…
-displayOrder: 8
+displayOrder: 999
 heroImage: ''
 importance: 48.2
 pubDate: '2026-12-18T15:18:04Z'

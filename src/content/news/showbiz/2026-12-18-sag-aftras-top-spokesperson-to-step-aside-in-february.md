@@ -5,7 +5,7 @@ countryCode: US
 description: Pam Greenwalt, the head of communications and marketing at SAG-AFTRA,
   will step aside in February after 20 years as the union's lead spokesperson. She
   will transition to a…
-displayOrder: 5
+displayOrder: 999
 heroImage: ''
 importance: 51.8
 pubDate: '2026-12-18T23:03:32Z'

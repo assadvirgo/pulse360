@@ -5,7 +5,7 @@ countryCode: US
 description: A week before the 2026 Game Awards, significant announcements and trailers
   have generated excitement online. Notable news includes the announcement of "Kingdom
   Hearts 4," a remake…
-displayOrder: 2
+displayOrder: 4
 heroImage: ''
 importance: 58.8
 pubDate: '2026-12-18T22:04:47Z'
