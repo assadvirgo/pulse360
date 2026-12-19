@@ -5,7 +5,7 @@ countryCode: US
 description: Nikki Glaser is set to host the Golden Globe Awards for the third time
   and has begun sending flowers to celebrities she jokes about during the event. She
   considers this gesture…
-displayOrder: 6
+displayOrder: 999
 heroImage: ''
 importance: 46.0
 pubDate: '2026-12-19T03:18:00Z'

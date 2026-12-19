@@ -5,7 +5,7 @@ countryCode: US
 description: Samuel L. Jackson has expressed confusion over the absence of his character,
   Nick Fury, in the Avengers movies, particularly in "Endgame." While promoting his
   new series on…
-displayOrder: 7
+displayOrder: 999
 heroImage: ''
 importance: 58.0
 pubDate: '2026-12-18T22:40:46Z'

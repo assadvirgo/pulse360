@@ -5,7 +5,7 @@ countryCode: US
 description: Googlebooks have introduced a full desktop version of Chrome, addressing
   a significant limitation that existed since their launch. Previously, users were
   restricted to mobile…
-displayOrder: 8
+displayOrder: 9
 heroImage: ''
 importance: 52.2
 pubDate: '2026-12-18T23:47:42Z'

@@ -5,7 +5,7 @@ countryCode: CN
 description: 'The premiere of "Dune: Part Three" in China has been canceled. Director
   Denis Villeneuve was scheduled to attend the event in Beijing on December 21-22,
   but the cancellation…'
-displayOrder: 3
+displayOrder: 7
 heroImage: ''
 importance: 51.8
 pubDate: '2026-12-19T08:50:38Z'
