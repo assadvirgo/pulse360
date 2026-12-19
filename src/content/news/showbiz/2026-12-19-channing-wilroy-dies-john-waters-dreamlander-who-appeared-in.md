@@ -5,7 +5,7 @@ countryCode: US
 description: Channing Wilroy, a Baltimore native and member of John Waters' Dreamlanders
   acting ensemble, has died at the age of 86. He appeared in nine of Waters' early
   films, including "Pink…
-displayOrder: 6
+displayOrder: 999
 heroImage: ''
 importance: 43.0
 pubDate: '2026-12-19T15:03:34Z'

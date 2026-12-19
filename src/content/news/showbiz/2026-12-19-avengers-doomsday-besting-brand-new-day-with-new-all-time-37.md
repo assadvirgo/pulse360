@@ -5,7 +5,7 @@ countryCode: US
 description: 'Disney/Marvel Studio''s "Avengers: Doomsday" has achieved the biggest
   opening day ever at the domestic box office, with $180 million. This performance
   is expected to lead to a new…'
-displayOrder: 2
+displayOrder: 6
 heroImage: ''
 importance: 50.0
 pubDate: '2026-12-19T16:20:00Z'

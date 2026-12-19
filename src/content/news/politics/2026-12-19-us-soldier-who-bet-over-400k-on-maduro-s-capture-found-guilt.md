@@ -5,7 +5,7 @@ countryCode: US
 description: A US soldier involved in the capture of Venezuelan leader Nicolas Maduro
   has been found guilty of wire fraud. The soldier made over $400,000 by betting on
   Maduro's removal through…
-displayOrder: 8
+displayOrder: 11
 heroImage: ''
 importance: 60.0
 pubDate: '2026-12-19T01:51:00Z'

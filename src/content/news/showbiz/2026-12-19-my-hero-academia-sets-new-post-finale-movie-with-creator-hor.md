@@ -5,7 +5,7 @@ countryCode: JP
 description: Toho has announced a new theatrical feature for "My Hero Academia," which
   will be an original story set after the conclusion of the superhero franchise. Manga
   creator Horikoshi…
-displayOrder: 5
+displayOrder: 999
 heroImage: ''
 importance: 55.8
 pubDate: '2026-12-19T09:32:30Z'

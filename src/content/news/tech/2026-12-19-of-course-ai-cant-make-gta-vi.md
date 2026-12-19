@@ -5,7 +5,7 @@ countryCode: US
 description: The launch of Grand Theft Auto VI has been highlighted as a significant
   cultural event, primarily due to its creation by people rather than artificial intelligence.
   The game…
-displayOrder: 1
+displayOrder: 7
 heroImage: ''
 importance: 56.2
 pubDate: '2026-12-19T14:00:00Z'
