@@ -5,7 +5,7 @@ countryCode: US
 description: Skydance has announced a deal with Xbox to develop a movie based on the
   game franchise "Halo" and a TV series based on "Warcraft." The "Warcraft" series
   will be executive produced…
-displayOrder: 1
+displayOrder: 2
 heroImage: ''
 importance: 72.8
 pubDate: '2026-12-19T01:59:17Z'

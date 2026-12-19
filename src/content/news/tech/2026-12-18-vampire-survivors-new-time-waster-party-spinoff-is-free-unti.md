@@ -5,7 +5,7 @@ countryCode: US
 description: Vampire Survivors developer Poncle has released a new title called Vampire
   Party, a retro-style party game where players throw rocks at opponents. The game
   is currently available…
-displayOrder: 10
+displayOrder: 11
 heroImage: ''
 importance: 44.2
 pubDate: '2026-12-18T19:01:12Z'

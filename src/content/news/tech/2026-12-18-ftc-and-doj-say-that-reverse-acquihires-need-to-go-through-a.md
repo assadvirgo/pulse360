@@ -5,7 +5,7 @@ countryCode: US
 description: The Federal Trade Commission (FTC) and the Department of Justice (DOJ)
   have issued a policy statement regarding "reverse acquihires," stating that these
   deals must undergo…
-displayOrder: 8
+displayOrder: 9
 heroImage: ''
 importance: 50.2
 pubDate: '2026-12-18T22:37:33Z'

@@ -5,7 +5,7 @@ countryCode: US
 description: OpenAI has launched its Skydive voice control mode for the ChatGPT desktop
   app on Windows. This feature was previously made available for macOS and is now
   accessible to more…
-displayOrder: 9
+displayOrder: 10
 heroImage: ''
 importance: 48.2
 pubDate: '2026-12-18T23:04:08Z'
