@@ -5,7 +5,7 @@ countryCode: US
 description: OpenAI claims to have solved a significant open problem in mathematics,
   which has been a challenge for many mathematicians for decades. This achievement,
   if verified, would…
-displayOrder: 4
+displayOrder: 10
 heroImage: ''
 importance: 48.2
 pubDate: '2026-12-20T11:59:15Z'
