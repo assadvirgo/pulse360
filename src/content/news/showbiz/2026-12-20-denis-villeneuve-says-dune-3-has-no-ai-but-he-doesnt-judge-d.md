@@ -5,7 +5,7 @@ countryCode: US
 description: 'Denis Villeneuve stated that there will be no artificial intelligence
   (AI) used in "Dune: Part Three." He expressed that using AI would be counterproductive
   to his filmmaking…'
-displayOrder: 1
+displayOrder: 6
 heroImage: ''
 importance: 62.8
 pubDate: '2026-12-20T01:08:40Z'

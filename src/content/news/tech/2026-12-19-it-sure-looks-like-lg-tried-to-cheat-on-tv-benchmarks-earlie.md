@@ -3,7 +3,7 @@ category: Tech
 description: A video from product test site Rtings revealed suspicious findings in
   the firmware of TVs from several companies, including LG. The firmware contained
   multiple instances of…
-displayOrder: 10
+displayOrder: 11
 heroImage: ''
 importance: 54.2
 pubDate: '2026-12-19T14:00:00Z'

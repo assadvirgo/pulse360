@@ -5,7 +5,7 @@ countryCode: US
 description: Promoters Top Rank Boxing will host a welterweight unification title
   bout this weekend in California. American boxer Devin Haney will face Australian
   boxer Liam Paro, with Haney's…
-displayOrder: 2
+displayOrder: 999
 heroImage: ''
 importance: 55.8
 pubDate: '2026-12-19T22:00:00Z'

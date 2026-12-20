@@ -5,7 +5,7 @@ countryCode: IN
 description: India's Nitin Kumar has extended a record winning return for Asian darts
   at the World Championship by upsetting Mike De Dekker. In another match, Lisa Ashton
   was defeated by Dave…
-displayOrder: 3
+displayOrder: 8
 heroImage: ''
 importance: 50.2
 pubDate: '2026-12-20T00:22:01Z'

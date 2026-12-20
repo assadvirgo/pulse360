@@ -5,7 +5,7 @@ countryCode: US
 description: 'In "Dune: Part Three," Robert Pattinson portrays Scytale, a shape-shifting
   assassin. The character has the ability to alter his appearance to impersonate others.
   Sound designer…'
-displayOrder: 6
+displayOrder: 999
 heroImage: ''
 importance: 54.8
 pubDate: '2026-12-19T18:30:00Z'
