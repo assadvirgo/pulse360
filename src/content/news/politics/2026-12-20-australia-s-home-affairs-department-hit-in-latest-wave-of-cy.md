@@ -5,7 +5,7 @@ countryCode: AU
 description: Australia's Department of Home Affairs is responding to a cyber attack,
   part of a recent wave of cyber-attacks affecting multiple organizations across the
   country.
-displayOrder: 2
+displayOrder: 7
 heroImage: ''
 importance: 59.2
 pubDate: '2026-12-20T05:26:43Z'

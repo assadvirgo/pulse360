@@ -5,7 +5,7 @@ countryCode: US
 description: Pete Davidson returned to "Saturday Night Live" for its cold open, portraying
   Secretary of Commerce Howard Lutnick. In this sketch, Davidson's character attempted
   to shift blame…
-displayOrder: 5
+displayOrder: 9
 heroImage: ''
 importance: 53.0
 pubDate: '2026-12-20T04:56:43Z'
