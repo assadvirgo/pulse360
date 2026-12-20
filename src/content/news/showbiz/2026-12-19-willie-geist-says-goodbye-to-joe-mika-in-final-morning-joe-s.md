@@ -5,7 +5,7 @@ countryCode: US
 description: Willie Geist said goodbye to "Morning Joe" in a segment that included
   his colleagues Joe Scarborough and Mika Brzezinski. Geist reflected on his time
   with the show, stating that…
-displayOrder: 5
+displayOrder: 999
 heroImage: ''
 importance: 41.0
 pubDate: '2026-12-19T21:08:06Z'

@@ -3,7 +3,7 @@ category: Tech
 description: With Christmas approaching, there are still opportunities to find discounted
   gifts. Many items are currently available at steep discounts, with some returning
   to their lowest…
-displayOrder: 9
+displayOrder: 8
 heroImage: ''
 importance: 44.2
 pubDate: '2026-12-19T18:00:00Z'
