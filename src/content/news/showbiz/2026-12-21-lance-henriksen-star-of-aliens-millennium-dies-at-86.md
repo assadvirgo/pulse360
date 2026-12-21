@@ -5,7 +5,7 @@ countryCode: US
 description: Lance Henriksen, known for his roles in the "Alien" franchise and the
   series "Millennium," has died at the age of 86. His passing was announced on December
   17 through his official…
-displayOrder: 1
+displayOrder: 4
 heroImage: ''
 importance: 65.8
 pubDate: '2026-12-21T03:07:35Z'

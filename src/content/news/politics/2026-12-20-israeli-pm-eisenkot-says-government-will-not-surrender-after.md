@@ -5,7 +5,7 @@ countryCode: IL
 description: Thousands of people protested in Tel Aviv against the Israeli government,
   following calls from former Prime Minister Benjamin Netanyahu. The protests intensified,
   with over 7,000…
-displayOrder: 11
+displayOrder: 999
 heroImage: ''
 importance: 55.2
 pubDate: '2026-12-20T11:14:22Z'

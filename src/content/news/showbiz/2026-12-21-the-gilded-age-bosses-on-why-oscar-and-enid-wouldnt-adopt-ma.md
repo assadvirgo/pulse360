@@ -5,7 +5,7 @@ countryCode: US
 description: The Season 4 finale of "The Gilded Age," titled "Break the Glass," has
   been released on HBO Max. The episode features significant plot developments, including
   a shotgun wedding.
-displayOrder: 7
+displayOrder: 999
 heroImage: ''
 importance: 55.8
 pubDate: '2026-12-21T03:00:00Z'

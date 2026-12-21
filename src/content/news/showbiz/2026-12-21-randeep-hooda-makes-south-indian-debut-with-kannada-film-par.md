@@ -5,7 +5,7 @@ countryCode: IN
 description: Randeep Hooda is making his debut in South Indian cinema with the Kannada
   film "Paraak." He plays a character inspired by Ashwatthama from the Hindu epic
   "Mahabharata," alongside…
-displayOrder: 6
+displayOrder: 999
 heroImage: ''
 importance: 57.8
 pubDate: '2026-12-21T03:30:00Z'
