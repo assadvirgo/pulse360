@@ -5,7 +5,7 @@ countryCode: GB
 description: Beau Greaves made history by becoming the second woman to reach the third
   round at the PDC World Championship. Defending champion Luke Littler is pursuing
   his third consecutive…
-displayOrder: 9
+displayOrder: 999
 heroImage: ''
 importance: 44.2
 pubDate: '2026-12-20T21:33:46Z'

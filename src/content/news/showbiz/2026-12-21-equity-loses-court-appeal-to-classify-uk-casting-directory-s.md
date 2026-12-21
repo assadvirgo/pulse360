@@ -5,7 +5,7 @@ countryCode: GB
 description: UK acting union Equity has lost its appeal in a legal battle regarding
   the classification of the UK casting directory Spotlight. The Court of Appeal upheld
   a previous High Court…
-displayOrder: 2
+displayOrder: 999
 heroImage: ''
 importance: 54.0
 pubDate: '2026-12-21T11:11:46Z'

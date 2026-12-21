@@ -5,7 +5,7 @@ countryCode: KR
 description: 'Marvel Studios'' "Avengers: Doomsday" achieved a significant market
   share in South Korea, capturing 75.52% of theatrical receipts during its opening
   weekend from December 18 to 20.…'
-displayOrder: 5
+displayOrder: 999
 heroImage: ''
 importance: 48.8
 pubDate: '2026-12-21T08:19:53Z'

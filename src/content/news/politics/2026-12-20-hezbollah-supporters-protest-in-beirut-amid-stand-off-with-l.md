@@ -5,7 +5,7 @@ countryCode: LB
 description: More than 150,000 Hezbollah supporters protested in Beirut amid a stand-off
   with the Lebanese government, according to AFP. The demonstration was marked by
   violence, as one man…
-displayOrder: 10
+displayOrder: 999
 heroImage: ''
 importance: 59.2
 pubDate: '2026-12-20T16:23:27Z'

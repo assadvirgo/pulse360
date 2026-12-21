@@ -5,7 +5,7 @@ countryCode: US
 description: Singer Frankie Valli, known for his work with the Four Seasons, has died
   at the age of 92. His family announced his passing on social media, but no cause
   of death was provided.
-displayOrder: 6
+displayOrder: 999
 heroImage: ''
 importance: 58.8
 pubDate: '2026-12-21T04:15:10Z'

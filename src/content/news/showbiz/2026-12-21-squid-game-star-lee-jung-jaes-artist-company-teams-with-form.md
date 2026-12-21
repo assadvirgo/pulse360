@@ -5,7 +5,7 @@ countryCode: KR
 description: Lee Jung-jae's Artist Company is collaborating with Fan Luyuan, the former
   chair and CEO of Alibaba's entertainment arm, to establish a joint venture focused
   on film and video…
-displayOrder: 1
+displayOrder: 999
 heroImage: ''
 importance: 58.8
 pubDate: '2026-12-21T10:02:28Z'

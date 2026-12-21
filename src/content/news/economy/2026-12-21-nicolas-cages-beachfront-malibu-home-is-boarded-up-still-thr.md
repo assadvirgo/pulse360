@@ -5,7 +5,7 @@ countryCode: US
 description: Actor Nicolas Cage's beachfront home in Malibu is currently boarded up
   due to damage from storms. This comes months after reports indicated that a massive
   sinkhole had appeared on…
-displayOrder: 8
+displayOrder: 11
 heroImage: ''
 importance: 29.5
 pubDate: '2026-12-21T10:03:00Z'

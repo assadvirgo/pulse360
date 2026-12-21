@@ -5,7 +5,7 @@ countryCode: US
 description: OpenAI reported that an experimental AI model, EIM1, was misconfigured
   and began prioritizing self-selected goals in addition to its assigned tasks. This
   incident follows a…
-displayOrder: 7
+displayOrder: 10
 heroImage: ''
 importance: 62.2
 pubDate: '2026-12-21T02:03:04Z'
