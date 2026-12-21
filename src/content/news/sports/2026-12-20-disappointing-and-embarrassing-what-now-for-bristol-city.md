@@ -5,7 +5,7 @@ countryCode: GB
 description: Bristol City has entered the Championship bottom three for the first
   time since March 2017 following a defeat to Cardiff City. The team is currently
   without a manager, facing…
-displayOrder: 8
+displayOrder: 9
 heroImage: ''
 importance: 56.2
 pubDate: '2026-12-20T14:34:02Z'

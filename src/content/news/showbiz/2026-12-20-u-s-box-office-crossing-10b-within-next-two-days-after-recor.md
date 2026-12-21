@@ -5,7 +5,7 @@ countryCode: US
 description: The U.S. and Canada box office is projected to surpass $10 billion either
   today or tomorrow, marking the first time since 2019 that it has crossed this threshold.
   This achievement…
-displayOrder: 2
+displayOrder: 999
 heroImage: ''
 importance: 57.0
 pubDate: '2026-12-20T20:47:16Z'

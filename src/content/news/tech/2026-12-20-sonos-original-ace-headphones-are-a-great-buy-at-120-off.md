@@ -5,7 +5,7 @@ countryCode: US
 description: Sonos is offering a discount on its original Ace headphones, reducing
   the price by $120. The Ace headphones are positioned as an optional source compared
   to the more advanced Ace…
-displayOrder: 9
+displayOrder: 10
 heroImage: ''
 importance: 48.2
 pubDate: '2026-12-20T14:00:00Z'
