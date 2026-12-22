@@ -5,7 +5,7 @@ countryCode: US
 description: The reality series "Summer House" is returning for its 11th season, with
   a new trailer released by Bravo. The upcoming season is expected to feature a different
   atmosphere…
-displayOrder: 4
+displayOrder: 999
 heroImage: ''
 importance: 57.0
 pubDate: '2026-12-21T18:00:00Z'

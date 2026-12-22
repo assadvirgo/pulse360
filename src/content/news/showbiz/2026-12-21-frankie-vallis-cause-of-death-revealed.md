@@ -5,7 +5,7 @@ countryCode: US
 description: Singer Frankie Valli died due to pneumonia caused by respiratory failure,
   according to a representative. He was 92 years old at the time of his death, which
   was announced on his…
-displayOrder: 6
+displayOrder: 999
 heroImage: ''
 importance: 51.8
 pubDate: '2026-12-21T19:43:16Z'

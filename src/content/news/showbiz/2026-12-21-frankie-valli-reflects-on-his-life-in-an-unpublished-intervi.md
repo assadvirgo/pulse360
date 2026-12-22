@@ -5,7 +5,7 @@ countryCode: US
 description: Frankie Valli, known for his signature falsetto and as a member of The
   Four Seasons, passed away at the age of 92. He had a long career that began in 1951
   and continued until his…
-displayOrder: 8
+displayOrder: 999
 heroImage: ''
 importance: 52.8
 pubDate: '2026-12-21T18:21:36Z'

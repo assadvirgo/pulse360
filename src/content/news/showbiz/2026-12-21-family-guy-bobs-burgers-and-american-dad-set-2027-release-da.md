@@ -5,7 +5,7 @@ countryCode: US
 description: Fox has announced the return of its animated series "Family Guy," "Bob's
   Burgers," and "American Dad," which will premiere new seasons in February 2027 after
   taking the fall off.…
-displayOrder: 3
+displayOrder: 999
 heroImage: ''
 importance: 55.8
 pubDate: '2026-12-21T20:00:00Z'

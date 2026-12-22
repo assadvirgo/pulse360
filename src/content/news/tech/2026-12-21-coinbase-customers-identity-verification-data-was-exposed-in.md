@@ -5,7 +5,7 @@ countryCode: US
 description: Coinbase reported a data breach involving the personal data of its customers.
   Hackers accessed information stored by a third-party identity verification provider,
   raising concerns…
-displayOrder: 9
+displayOrder: 11
 heroImage: ''
 importance: 52.2
 pubDate: '2026-12-21T17:22:16Z'

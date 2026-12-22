@@ -5,7 +5,7 @@ countryCode: US
 description: NBCUniversal is expanding its "Dungeon Crawler Carl" franchise to include
   both a television series and a theatrical film. The movie will be directed by Taika
   Waititi and is being…
-displayOrder: 5
+displayOrder: 999
 heroImage: ''
 importance: 56.8
 pubDate: '2026-12-21T18:00:00Z'

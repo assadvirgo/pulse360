@@ -5,7 +5,7 @@ countryCode: IL
 description: Former Israeli Prime Minister Benjamin Netanyahu has commented on the
   new government's decision to cancel a planned strike on Iran, stating that it has
   "serious and dire…
-displayOrder: 2
+displayOrder: 9
 heroImage: ''
 importance: 68.0
 pubDate: '2026-12-21T16:51:00Z'
