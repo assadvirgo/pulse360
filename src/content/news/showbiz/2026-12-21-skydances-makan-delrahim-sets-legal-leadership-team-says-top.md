@@ -5,7 +5,7 @@ countryCode: US
 description: Skydance Chief Legal Officer Makan Delrahim has announced the members
   of the legal leadership team for the merged company. In a memo to staff, he emphasized
   that a top priority…
-displayOrder: 8
+displayOrder: 999
 heroImage: ''
 importance: 65.8
 pubDate: '2026-12-21T19:48:05Z'

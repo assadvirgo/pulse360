@@ -3,7 +3,7 @@ category: Showbiz
 description: 'Jamie Dornan discussed his experience filming "Lord of the Rings: The
   Hunt for Gollum," where he plays Aragorn. He recounted a moment from the first day
   of filming when Ian…'
-displayOrder: 2
+displayOrder: 999
 heroImage: ''
 importance: 57.8
 pubDate: '2026-12-22T04:33:43Z'

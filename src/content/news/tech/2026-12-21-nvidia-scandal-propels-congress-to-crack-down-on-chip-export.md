@@ -5,7 +5,7 @@ countryCode: US
 description: Congress has sent three chip export control bills to President Donald
   Trump's desk following a security scandal at Nvidia. The House voted unanimously
   to approve the package.
-displayOrder: 4
+displayOrder: 11
 heroImage: ''
 importance: 66.2
 pubDate: '2026-12-21T23:05:26Z'

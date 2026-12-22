@@ -5,7 +5,7 @@ countryCode: US
 description: David Corenswet will reprise his role as Clark Kent in the upcoming Superman
   sequel, scheduled for release in 2027. In a recent interview, he expressed his belief
   that the sequel,…
-displayOrder: 7
+displayOrder: 999
 heroImage: ''
 importance: 47.0
 pubDate: '2026-12-22T03:10:44Z'

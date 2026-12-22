@@ -5,7 +5,7 @@ countryCode: US
 description: Anthropic has introduced two new models, Claude Opus 5.6 and Claude Sonnet
   5.6, which are aimed at enhancing everyday coding and professional work. However,
   the company has also…
-displayOrder: 10
+displayOrder: 999
 heroImage: ''
 importance: 52.2
 pubDate: '2026-12-21T19:00:00Z'

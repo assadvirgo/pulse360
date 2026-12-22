@@ -5,7 +5,7 @@ countryCode: US
 description: Congress has reauthorized Section 702 of the Foreign Intelligence Surveillance
   Act, allowing the federal government to intercept communications of foreigners without
   a warrant.…
-displayOrder: 3
+displayOrder: 12
 heroImage: ''
 importance: 68.2
 pubDate: '2026-12-21T22:37:01Z'

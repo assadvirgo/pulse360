@@ -5,7 +5,7 @@ countryCode: US
 description: Richard Portnow, known for his role as lawyer Harold "Mel" Melvoin on
   "The Sopranos," has died at the age of 79 in Los Angeles. TMZ reported that Portnow
   died by suicide at his…
-displayOrder: 6
+displayOrder: 999
 heroImage: ''
 importance: 54.8
 pubDate: '2026-12-22T00:54:33Z'
