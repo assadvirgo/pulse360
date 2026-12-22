@@ -5,7 +5,7 @@ countryCode: US
 description: Comcast chairman and CEO Brian Roberts is selling his super-voting Class
   B shares in Versant to AI Media, an affiliate of Len Blavatnik’s Access Industries.
   Following the…
-displayOrder: 9
+displayOrder: 999
 heroImage: ''
 importance: 51.0
 pubDate: '2026-12-22T14:02:55Z'

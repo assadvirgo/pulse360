@@ -5,7 +5,7 @@ countryCode: IQ
 description: Tehran has accused the United States of carrying out a drone strike in
   southern Iraq that resulted in the deaths of three Iranians and one Iraqi. The incident
   occurred in Dhi Qar,…
-displayOrder: 6
+displayOrder: 12
 heroImage: ''
 importance: 61.5
 pubDate: '2026-12-22T10:54:11Z'

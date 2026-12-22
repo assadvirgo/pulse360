@@ -5,7 +5,7 @@ countryCode: US
 description: Google has acknowledged that its AI search features are reducing traffic
   to publishers and websites. This admission was made in a now-deleted blog post on
   Google Cloud, where…
-displayOrder: 10
+displayOrder: 999
 heroImage: ''
 importance: 52.2
 pubDate: '2026-12-22T13:27:18Z'

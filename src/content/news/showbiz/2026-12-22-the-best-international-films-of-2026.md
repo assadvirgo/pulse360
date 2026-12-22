@@ -3,7 +3,7 @@ category: Showbiz
 description: Cinema is experiencing a significant shift as international films are
   gaining prominence during this awards season, traditionally dominated by American
   movies. This trend was…
-displayOrder: 3
+displayOrder: 6
 heroImage: ''
 importance: 61.8
 pubDate: '2026-12-22T14:30:00Z'
