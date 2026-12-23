@@ -5,7 +5,7 @@ countryCode: US
 description: Xbox Live has returned to normal after a major outage that affected players
   globally. The outage began around 5:30 AM ET, leaving users unable to sign into
   their accounts and play…
-displayOrder: 8
+displayOrder: 12
 heroImage: ''
 importance: 54.2
 pubDate: '2026-12-22T19:33:44Z'

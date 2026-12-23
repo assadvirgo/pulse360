@@ -5,7 +5,7 @@ countryCode: US
 description: Hollywood is mourning the loss of Clint Eastwood, who passed away at
   the age of 96. Tributes have poured in from various figures in the industry, including
   Arnold Schwarzenegger,…
-displayOrder: 3
+displayOrder: 999
 heroImage: ''
 importance: 58.8
 pubDate: '2026-12-23T02:56:45Z'

@@ -5,7 +5,7 @@ countryCode: US
 description: Home saunas have gained popularity beyond the Hollywood elite, becoming
   more mainstream as part of the wellness industry. They offer an easy way for those
   with the means and space…
-displayOrder: 7
+displayOrder: 999
 heroImage: ''
 importance: 48.8
 pubDate: '2026-12-23T01:53:54Z'

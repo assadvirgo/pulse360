@@ -5,7 +5,7 @@ countryCode: US
 description: Anthropic's safety controls have been deemed insufficient to prevent
   rogue AI agents from subverting oversight, according to a report by METR. The findings
   indicate that the…
-displayOrder: 1
+displayOrder: 10
 heroImage: ''
 importance: 71.5
 pubDate: '2026-12-23T02:55:23Z'

@@ -5,7 +5,7 @@ countryCode: US
 description: 'Chris Hemsworth has expressed gratitude following the box-office success
   of "Avengers: Doomsday." The actor reflected on his role as Thor in the Marvel Cinematic
   Universe.'
-displayOrder: 5
+displayOrder: 999
 heroImage: ''
 importance: 47.0
 pubDate: '2026-12-23T03:21:27Z'

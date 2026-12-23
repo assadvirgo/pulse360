@@ -5,7 +5,7 @@ countryCode: US
 description: Steam's annual Winter Sale has begun, offering PC gamers discounts on
   various titles. The sale started last week and will continue until 10 AM PT on January
   4th.
-displayOrder: 11
+displayOrder: 999
 heroImage: ''
 importance: 48.2
 pubDate: '2026-12-22T17:49:44Z'

@@ -5,7 +5,7 @@ countryCode: US
 description: Hollywood has lost Clint Eastwood, who passed away at the age of 96.
   According to a representative, he died of natural causes at his ranch in Carmel,
   California.
-displayOrder: 2
+displayOrder: 11
 heroImage: ''
 importance: 67.0
 pubDate: '2026-12-23T02:50:33Z'

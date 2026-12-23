@@ -5,7 +5,7 @@ countryCode: US
 description: Clint Eastwood, the renowned actor and director, has died at the age
   of 96 in Carmel, California. He was known for his iconic roles in films like "Dirty
   Harry" and for directing…
-displayOrder: 4
+displayOrder: 999
 heroImage: ''
 importance: 54.8
 pubDate: '2026-12-23T01:44:15Z'

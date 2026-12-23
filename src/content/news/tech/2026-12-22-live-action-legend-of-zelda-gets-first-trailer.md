@@ -3,7 +3,7 @@ category: Tech
 description: A trailer for the upcoming live-action film adaptation of The Legend
   of Zelda has been released by Nintendo. This marks a significant moment as it coincides
   with the 40th…
-displayOrder: 10
+displayOrder: 14
 heroImage: ''
 importance: 48.0
 pubDate: '2026-12-22T19:30:18Z'
