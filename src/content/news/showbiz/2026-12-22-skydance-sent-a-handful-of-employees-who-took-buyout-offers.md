@@ -5,7 +5,7 @@ countryCode: US
 description: Skydance overpaid several employees who accepted voluntary buyout packages
   after a merger involving Paramount and Warner Bros. Discovery. The company has requested
   that these…
-displayOrder: 1
+displayOrder: 6
 heroImage: ''
 importance: 72.8
 pubDate: '2026-12-22T18:00:39Z'

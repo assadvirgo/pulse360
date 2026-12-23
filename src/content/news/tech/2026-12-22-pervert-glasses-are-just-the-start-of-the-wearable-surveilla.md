@@ -2,7 +2,7 @@
 category: Tech
 description: Companies are attempting to make smart glasses less intrusive, but they
   are not the only devices that are capable of recording everything in the environment.
-displayOrder: 999
+displayOrder: 12
 heroImage: ''
 importance: 54.0
 pubDate: '2026-12-22T14:12:21Z'

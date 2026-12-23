@@ -2,7 +2,7 @@
 category: Tech
 description: The Arc browser is officially going out of service this week after more
   than five years in development. It was well-regarded by a dedicated group of fans.
-displayOrder: 11
+displayOrder: 999
 heroImage: ''
 importance: 58.2
 pubDate: '2026-12-22T13:00:00Z'
