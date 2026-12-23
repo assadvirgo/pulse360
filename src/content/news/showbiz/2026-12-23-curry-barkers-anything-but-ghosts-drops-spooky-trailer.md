@@ -5,7 +5,7 @@ countryCode: US
 description: A trailer has been released for Curry Barker's upcoming horror comedy
   film "Anything But Ghosts," which is set to launch in theaters on May 7. This film
   follows Barker's previous…
-displayOrder: 1
+displayOrder: 5
 heroImage: ''
 importance: 64.0
 pubDate: '2026-12-23T14:47:27Z'

@@ -5,7 +5,7 @@ countryCode: UA
 description: Russia has conducted deadly strikes on Ukraine, targeting Kyiv and Zaporizhzhia,
   resulting in civilian casualties and damage to residential areas. This escalation
   occurred shortly…
-displayOrder: 2
+displayOrder: 7
 heroImage: ''
 importance: 71.5
 pubDate: '2026-12-23T09:22:23Z'

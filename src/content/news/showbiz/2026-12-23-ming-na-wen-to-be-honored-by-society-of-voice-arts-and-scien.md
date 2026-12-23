@@ -5,7 +5,7 @@ countryCode: US
 description: The Society of Voice Arts and Sciences will honor Ming-Na Wen with the
   2027 Voice Arts Legacy Award. This recognition is for her career and contributions
   to the industry.
-displayOrder: 8
+displayOrder: 999
 heroImage: ''
 importance: 48.8
 pubDate: '2026-12-23T13:00:00Z'

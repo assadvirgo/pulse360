@@ -5,7 +5,7 @@ countryCode: US
 description: Windows laptop makers have improved their offerings in response to the
   MacBook Neo, with several new competitors now available. These laptops are reported
   to be of good quality,…
-displayOrder: 4
+displayOrder: 10
 heroImage: ''
 importance: 52.2
 pubDate: '2026-12-23T13:30:00Z'

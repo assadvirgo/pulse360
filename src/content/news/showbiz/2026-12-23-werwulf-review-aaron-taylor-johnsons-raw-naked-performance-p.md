@@ -5,7 +5,7 @@ countryCode: US
 description: A new film titled "Werwulf," directed by Robert Eggers and featuring
   Aaron Taylor-Johnson, is set to be released on Christmas Day. The film's premise
   contrasts with the…
-displayOrder: 3
+displayOrder: 999
 heroImage: ''
 importance: 50.0
 pubDate: '2026-12-23T15:00:00Z'

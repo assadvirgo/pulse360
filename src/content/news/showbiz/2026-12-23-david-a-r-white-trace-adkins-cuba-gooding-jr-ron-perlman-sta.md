@@ -5,7 +5,7 @@ countryCode: US
 description: Production has wrapped on the action-thriller film "Shotgun Vigilante,"
   which features David A.R. White, Trace Adkins, Cuba Gooding Jr., and Ron Perlman.
   The film is produced by…
-displayOrder: 5
+displayOrder: 999
 heroImage: ''
 importance: 50.0
 pubDate: '2026-12-23T14:30:00Z'

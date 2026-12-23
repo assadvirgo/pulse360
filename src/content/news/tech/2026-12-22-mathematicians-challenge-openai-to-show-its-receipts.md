@@ -5,7 +5,7 @@ countryCode: US
 description: OpenAI and Anthropic have claimed to have solved significant mathematics
   problems but are facing criticism from mathematicians for not adhering to the field's
   standard practice of…
-displayOrder: 13
+displayOrder: 999
 heroImage: ''
 importance: 52.2
 pubDate: '2026-12-22T19:43:10Z'

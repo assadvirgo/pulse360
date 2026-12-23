@@ -5,7 +5,7 @@ countryCode: IN
 description: An Indian version of the British show "Gogglebox" is in development,
   with production set to begin soon, according to Variety. Deepak Dhar, founder and
   group CEO of Banijay Asia…
-displayOrder: 7
+displayOrder: 999
 heroImage: ''
 importance: 52.8
 pubDate: '2026-12-23T11:31:14Z'
