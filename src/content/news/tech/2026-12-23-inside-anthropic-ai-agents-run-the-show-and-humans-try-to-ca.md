@@ -5,7 +5,7 @@ countryCode: US
 description: Anthropic, the first publicly traded AI company, is reportedly operated
   by tens of thousands of AI agents. Employees and independent researchers indicate
   that humans are…
-displayOrder: 12
+displayOrder: 999
 heroImage: ''
 importance: 50.0
 pubDate: '2026-12-23T18:51:10Z'

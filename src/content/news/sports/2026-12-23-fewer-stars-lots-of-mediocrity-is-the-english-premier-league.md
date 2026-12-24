@@ -5,7 +5,7 @@ countryCode: GB
 description: The English Premier League is described as healthier and more competitive
   than ever, with significant depth across the table. However, there are questions
   about whether it is…
-displayOrder: 29
+displayOrder: 999
 heroImage: ''
 importance: 46.5
 pubDate: '2026-12-23T17:25:18Z'

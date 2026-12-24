@@ -5,7 +5,7 @@ countryCode: US
 description: Production has officially wrapped on "A Kingfisher Christmas," a holiday
   special spinoff of the show "Heated Rivalry." The film centers on characters Scott
   Hunter and Kip Grady.
-displayOrder: 10
+displayOrder: 999
 heroImage: ''
 importance: 58.8
 pubDate: '2026-12-24T00:55:00Z'

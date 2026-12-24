@@ -5,7 +5,7 @@ countryCode: US
 description: Taylor Sheridan, known for creating the TV series "Yellowstone," refunded
   Jennifer Lawrence's mother for an acting lesson when Lawrence was 17 years old.
   He believed that Lawrence…
-displayOrder: 7
+displayOrder: 999
 heroImage: ''
 importance: 61.8
 pubDate: '2026-12-24T03:51:12Z'

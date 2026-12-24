@@ -5,7 +5,7 @@ countryCode: US
 description: SpaceX has clarified that it intentionally slowed down Starlink services
   in Ukraine to prevent misuse. The company provided details about the changes made
   in October that limited…
-displayOrder: 11
+displayOrder: 999
 heroImage: ''
 importance: 58.2
 pubDate: '2026-12-23T21:40:44Z'

@@ -5,7 +5,7 @@ countryCode: US
 description: The FCC has announced a retroactive ban on products from nine companies
   identified as "DJI white-label entities," which includes Xtra cameras and Skyrover
   drones. These companies…
-displayOrder: 6
+displayOrder: 999
 heroImage: ''
 importance: 42.2
 pubDate: '2026-12-24T11:27:03Z'

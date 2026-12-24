@@ -5,7 +5,7 @@ countryCode: US
 description: Jon Batiste discussed various aspects of his life and career in a recent
   interview. He shared his thoughts on creativity, his experiences on 'Late Night,'
   and his wife's battle…
-displayOrder: 5
+displayOrder: 999
 heroImage: ''
 importance: 38.8
 pubDate: '2026-12-24T14:00:00Z'

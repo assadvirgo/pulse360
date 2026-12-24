@@ -5,7 +5,7 @@ countryCode: US
 description: US President Donald Trump signed a nearly $1.4 trillion farm bill into
   law. The five-year bill is expected to benefit grocery chains and food retailers
   by delaying a plan that…
-displayOrder: 8
+displayOrder: 13
 heroImage: ''
 importance: 60.5
 pubDate: '2026-12-24T03:43:41Z'
