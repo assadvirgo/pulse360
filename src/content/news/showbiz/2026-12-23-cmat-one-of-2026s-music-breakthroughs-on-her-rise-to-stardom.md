@@ -5,7 +5,7 @@ countryCode: IE
 description: As the music industry identifies breakout stars for 2026, Irish pop star
   CMAT is recognized as a significant emerging talent. She has gained attention in
   the U.S. after already…
-displayOrder: 1
+displayOrder: 5
 heroImage: ''
 importance: 67.8
 pubDate: '2026-12-23T20:43:40Z'

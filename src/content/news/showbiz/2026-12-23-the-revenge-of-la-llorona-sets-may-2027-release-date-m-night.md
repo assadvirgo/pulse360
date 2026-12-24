@@ -5,7 +5,7 @@ countryCode: US
 description: Warner Bros. Pictures, Clockwork, and New Line Cinema have announced
   updates to their film release schedule. "The Revenge of La Llorona," a spinoff from
   "The Conjuring," has been…
-displayOrder: 3
+displayOrder: 999
 heroImage: ''
 importance: 54.8
 pubDate: '2026-12-23T20:00:08Z'

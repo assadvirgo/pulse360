@@ -5,7 +5,7 @@ countryCode: FR
 description: Goodfellas has acquired international rights to Suzanne Lindon’s film
   L’Équipe, which features Pierfrancesco Favino. The film will be launched at the
   Unifrance Rendez-vous in…
-displayOrder: 6
+displayOrder: 999
 heroImage: ''
 importance: 57.0
 pubDate: '2026-12-23T17:10:32Z'

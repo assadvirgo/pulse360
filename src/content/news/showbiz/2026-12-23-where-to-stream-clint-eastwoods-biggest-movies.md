@@ -5,7 +5,7 @@ countryCode: US
 description: Clint Eastwood, an iconic actor and Oscar-winning director, passed away
   on December 22 at the age of 96. He had a career that spanned over seven decades
   and included numerous…
-displayOrder: 4
+displayOrder: 999
 heroImage: ''
 importance: 54.8
 pubDate: '2026-12-23T18:58:16Z'
