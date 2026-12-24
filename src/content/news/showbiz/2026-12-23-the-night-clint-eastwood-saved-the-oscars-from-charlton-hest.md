@@ -5,7 +5,7 @@ countryCode: US
 description: Clint Eastwood, who recently passed away at age 96, was a notable figure
   at the Academy Awards, having won four Oscars and the Academy's Thalberg Award.
   He is remembered for a…
-displayOrder: 7
+displayOrder: 999
 heroImage: ''
 importance: 59.0
 pubDate: '2026-12-23T20:50:57Z'

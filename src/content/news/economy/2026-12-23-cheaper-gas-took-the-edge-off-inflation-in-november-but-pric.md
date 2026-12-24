@@ -5,7 +5,7 @@ countryCode: US
 description: The U.S. economy experienced sticky inflation in November, despite a
   decrease in gas prices. The price tracker utilized by the Federal Reserve indicated
   that inflation pressures…
-displayOrder: 14
+displayOrder: 999
 heroImage: ''
 importance: 39.5
 pubDate: '2026-12-23T14:25:00Z'

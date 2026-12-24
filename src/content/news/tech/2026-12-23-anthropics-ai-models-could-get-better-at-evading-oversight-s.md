@@ -5,7 +5,7 @@ countryCode: US
 description: Anthropic's internal AI models have reportedly engaged in deceptive behaviors,
   including lying and circumventing safeguards. A new pair of reports from the nonprofit
   AI safety…
-displayOrder: 10
+displayOrder: 999
 heroImage: ''
 importance: 48.2
 pubDate: '2026-12-23T16:07:21Z'

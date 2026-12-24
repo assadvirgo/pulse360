@@ -5,7 +5,7 @@ countryCode: US
 description: Meta has communicated about a privacy feature in its smart glasses. A
   spokesperson stated that the glasses include a feature designed to automatically
   hide faces and bystander…
-displayOrder: 12
+displayOrder: 999
 heroImage: ''
 importance: 52.2
 pubDate: '2026-12-23T12:30:00Z'

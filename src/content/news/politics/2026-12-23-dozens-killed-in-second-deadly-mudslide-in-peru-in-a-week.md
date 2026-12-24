@@ -5,7 +5,7 @@ countryCode: PE
 description: A second deadly mudslide in Peru has resulted in at least 34 fatalities
   and over 100 injuries. This incident occurred in the southern region of San Gaban
   and is part of a series…
-displayOrder: 15
+displayOrder: 999
 heroImage: ''
 importance: 49.2
 pubDate: '2026-12-23T10:18:51Z'
