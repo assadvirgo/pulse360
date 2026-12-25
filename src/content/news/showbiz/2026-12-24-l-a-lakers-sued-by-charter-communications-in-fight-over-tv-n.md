@@ -5,7 +5,7 @@ countryCode: US
 description: Charter Communications has filed a lawsuit against the Los Angeles Lakers,
   seeking a federal court's affirmation to dissolve the regional sports network Spectrum
   SportsNet L.A.…
-displayOrder: 7
+displayOrder: 999
 heroImage: ''
 importance: 50.0
 pubDate: '2026-12-24T14:59:40Z'

@@ -5,7 +5,7 @@ countryCode: US
 description: The new trio for the 'Harry Potter' series has been announced, featuring
   Dominic McLaughlin as Harry Potter, Alastair Stout as Ron Weasley, and Arabella
   Stanton as Hermione…
-displayOrder: 9
+displayOrder: 999
 heroImage: ''
 importance: 44.8
 pubDate: '2026-12-24T16:37:09Z'

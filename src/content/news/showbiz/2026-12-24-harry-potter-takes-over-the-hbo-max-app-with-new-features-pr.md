@@ -5,7 +5,7 @@ countryCode: US
 description: HBO Max has introduced a "Harry Potter"-themed takeover experience ahead
   of the launch of its $200 million adaptation of the series. The update includes
   themed animations and…
-displayOrder: 1
+displayOrder: 2
 heroImage: ''
 importance: 61.8
 pubDate: '2026-12-24T20:15:00Z'

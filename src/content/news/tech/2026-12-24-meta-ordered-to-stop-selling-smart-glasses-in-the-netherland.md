@@ -5,7 +5,7 @@ countryCode: NL
 description: A Dutch court has ordered Meta to stop selling its smart glasses in the
   Netherlands. The ruling was based on the finding that Meta did not implement necessary
   privacy safeguards…
-displayOrder: 8
+displayOrder: 9
 heroImage: ''
 importance: 56.2
 pubDate: '2026-12-24T12:34:55Z'
