@@ -5,7 +5,7 @@ countryCode: CU
 description: Speculation about possible US military action against Cuba is intensifying,
   according to BBC. The Financial Times reports that Donald Trump has escalated rhetoric
   against Cuba and…
-displayOrder: 8
+displayOrder: 10
 heroImage: ''
 importance: 53.2
 pubDate: '2026-12-24T19:30:36Z'

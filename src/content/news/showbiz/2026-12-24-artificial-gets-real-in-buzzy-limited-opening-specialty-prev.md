@@ -5,7 +5,7 @@ countryCode: US
 description: The film "Artificial" is set to premiere in limited release alongside
   Mubi's "Coward" and Focus Features' "Werewulf," which is opening wide. A24's "The
   Debut," directed by Jesse…
-displayOrder: 3
+displayOrder: 999
 heroImage: ''
 importance: 49.0
 pubDate: '2026-12-24T23:00:00Z'

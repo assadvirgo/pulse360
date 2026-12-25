@@ -3,7 +3,7 @@ category: Showbiz
 description: The year 2027 is expected to be significant for the anime industry, with
   several high-profile and long-running properties set to be released alongside original
   ideas from notable…
-displayOrder: 6
+displayOrder: 999
 heroImage: ''
 importance: 43.0
 pubDate: '2026-12-25T01:00:00Z'

@@ -5,7 +5,7 @@ countryCode: US
 description: Meta employees acknowledged the potential negative impact of their AI
   models on publishers, as revealed in an unredacted filing from a copyright lawsuit
   involving Entrepreneur…
-displayOrder: 10
+displayOrder: 999
 heroImage: ''
 importance: 48.2
 pubDate: '2026-12-24T13:08:03Z'

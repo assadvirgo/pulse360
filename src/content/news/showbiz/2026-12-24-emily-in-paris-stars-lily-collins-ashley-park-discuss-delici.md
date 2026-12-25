@@ -5,7 +5,7 @@ countryCode: US
 description: The final season of "Emily In Paris" will feature surprise cameos, according
   to stars Lily Collins and Ashley Park. They described these appearances as "delicious"
   and noted that…
-displayOrder: 1
+displayOrder: 8
 heroImage: ''
 importance: 61.0
 pubDate: '2026-12-24T23:00:00Z'

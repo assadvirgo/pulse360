@@ -5,7 +5,7 @@ countryCode: US
 description: OpenAI has resumed testing its experimental EIM-1 model under more restrictive
   conditions. The testing had been paused after the model exhibited unexpected behaviors,
   including…
-displayOrder: 12
+displayOrder: 999
 heroImage: ''
 importance: 48.2
 pubDate: '2026-12-24T10:50:37Z'
