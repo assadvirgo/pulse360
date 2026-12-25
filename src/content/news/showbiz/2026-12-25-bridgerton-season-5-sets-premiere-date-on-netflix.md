@@ -4,7 +4,7 @@ country: United States
 countryCode: US
 description: Netflix has announced the premiere date for the fifth season of "Bridgerton."
   The new season will be available to fans on Christmas Day.
-displayOrder: 7
+displayOrder: 999
 heroImage: ''
 importance: 33.0
 pubDate: '2026-12-25T13:00:00Z'

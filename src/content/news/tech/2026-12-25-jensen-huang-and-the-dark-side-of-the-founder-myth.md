@@ -5,7 +5,7 @@ countryCode: US
 description: Jensen Huang has returned to lead Nvidia, a decision that has drawn criticism.
   Some observers believe it was a poor choice for the company, despite Huang's own
   desire to resume…
-displayOrder: 2
+displayOrder: 9
 heroImage: ''
 importance: 48.2
 pubDate: '2026-12-25T12:00:00Z'

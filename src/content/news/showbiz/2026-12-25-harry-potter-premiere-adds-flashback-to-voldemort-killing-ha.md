@@ -5,7 +5,7 @@ countryCode: US
 description: The premiere of the "Harry Potter" TV remake on HBO Max includes new
   scenes, such as a flashback to Voldemort killing Harry's parents and insights into
   Ron and Hermione's home…
-displayOrder: 4
+displayOrder: 999
 heroImage: ''
 importance: 44.8
 pubDate: '2026-12-25T11:00:00Z'

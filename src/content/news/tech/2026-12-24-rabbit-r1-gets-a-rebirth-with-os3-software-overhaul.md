@@ -5,7 +5,7 @@ countryCode: US
 description: Rabbit has updated the R1, an early dedicated AI gadget, with new software
   termed OS3, which the company describes as a "rebirth" for the device. This update
   follows the…
-displayOrder: 11
+displayOrder: 999
 heroImage: ''
 importance: 62.2
 pubDate: '2026-12-24T18:00:00Z'

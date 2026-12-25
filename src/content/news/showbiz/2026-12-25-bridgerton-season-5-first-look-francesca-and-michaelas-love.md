@@ -4,7 +4,7 @@ country: United States
 countryCode: US
 description: '"Bridgerton" Season 5 is scheduled to premiere on May 13, 2027. All
   eight episodes will be released simultaneously on Netflix.'
-displayOrder: 5
+displayOrder: 999
 heroImage: ''
 importance: 38.8
 pubDate: '2026-12-25T13:00:00Z'

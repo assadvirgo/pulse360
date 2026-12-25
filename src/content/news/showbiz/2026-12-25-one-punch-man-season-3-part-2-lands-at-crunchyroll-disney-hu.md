@@ -5,7 +5,7 @@ countryCode: US
 description: The second part of "One-Punch Man" Season 3 will be available for international
   streaming on Crunchyroll, Disney+, Hulu, and Netflix starting January 9, coinciding
   with its…
-displayOrder: 3
+displayOrder: 999
 heroImage: ''
 importance: 50.8
 pubDate: '2026-12-25T09:00:00Z'
