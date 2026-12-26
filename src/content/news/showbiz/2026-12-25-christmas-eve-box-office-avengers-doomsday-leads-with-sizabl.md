@@ -5,7 +5,7 @@ countryCode: US
 description: '"Avengers: Doomsday" led the Christmas Eve box office, earning $24.2
   million from 4,020 North American theaters. The film is projected to continue its
   success in its second…'
-displayOrder: 5
+displayOrder: 999
 heroImage: ''
 importance: 44.8
 pubDate: '2026-12-25T18:37:40Z'

@@ -5,7 +5,7 @@ countryCode: US
 description: Nick Frost portrays Hagrid in the new "Harry Potter" series on HBO Max,
   delivering the iconic line, "You're a wizard, Harry." The series is currently streaming
   and includes plot…
-displayOrder: 3
+displayOrder: 999
 heroImage: ''
 importance: 41.8
 pubDate: '2026-12-25T21:00:00Z'

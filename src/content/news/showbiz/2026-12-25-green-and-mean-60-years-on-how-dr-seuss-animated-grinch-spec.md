@@ -5,7 +5,7 @@ countryCode: US
 description: The animated special "How the Grinch Stole Christmas!" has been influential
   for over sixty years, according to Seuss Enterprises CEO Susan Brandt and others
   involved in the…
-displayOrder: 8
+displayOrder: 999
 heroImage: ''
 importance: 40.8
 pubDate: '2026-12-25T15:45:00Z'

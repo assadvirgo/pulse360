@@ -5,7 +5,7 @@ countryCode: GB
 description: HBO has released a review of its new project related to the Harry Potter
   franchise, marking a significant return to the Wizarding World. The original novel
   "Harry Potter and the…
-displayOrder: 2
+displayOrder: 999
 heroImage: ''
 importance: 50.8
 pubDate: '2026-12-25T16:57:22Z'

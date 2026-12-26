@@ -5,7 +5,7 @@ countryCode: US
 description: Jeff Headlee, a cast member of the reality show "Mountain Monsters,"
   has died at the age of 69. According to his brother Cody, Headlee had been facing
   health issues and passed…
-displayOrder: 4
+displayOrder: 999
 heroImage: ''
 importance: 47.0
 pubDate: '2026-12-25T17:37:56Z'
