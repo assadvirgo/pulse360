@@ -5,7 +5,7 @@ countryCode: US
 description: A mandatory wood burning ban in Los Angeles County has been extended
   through 11:59 p.m. tonight. The South Coast Air Quality Management District initially
   announced the no-burn…
-displayOrder: 2
+displayOrder: 7
 heroImage: ''
 importance: 47.0
 pubDate: '2026-12-26T01:48:55Z'

@@ -5,7 +5,7 @@ countryCode: US
 description: 'Disney/Marvel''s "Avengers: Doomsday" has achieved a significant milestone,
   tying with "Brand New Day" as the fastest film to reach half a billion dollars at
   the domestic box…'
-displayOrder: 6
+displayOrder: 999
 heroImage: ''
 importance: 57.0
 pubDate: '2026-12-25T16:38:00Z'

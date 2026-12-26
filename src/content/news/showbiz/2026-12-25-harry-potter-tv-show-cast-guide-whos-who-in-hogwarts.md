@@ -5,7 +5,7 @@ countryCode: US
 description: HBO is set to release a TV remake of "Harry Potter," returning viewers
   to Hogwarts. The series will premiere on Christmas with two episodes, followed by
   weekly episodes on Sundays.
-displayOrder: 7
+displayOrder: 999
 heroImage: ''
 importance: 60.8
 pubDate: '2026-12-25T15:00:00Z'

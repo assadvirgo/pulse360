@@ -5,7 +5,7 @@ countryCode: US
 description: Ted Grossman, a longtime Hollywood stuntman and actor, has died at the
   age of 95. He was known for his work in films such as "Jaws," "Indiana Jones," and
   "Return of the Jedi."
-displayOrder: 3
+displayOrder: 11
 heroImage: ''
 importance: 49.0
 pubDate: '2026-12-25T21:33:15Z'
