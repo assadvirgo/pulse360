@@ -5,7 +5,7 @@ countryCode: US
 description: The first two episodes of HBO's new "Harry Potter" adaptation have been
   released, allowing fans to see Dominic McLaughlin portray the character of Harry
   Potter. The episodes…
-displayOrder: 3
+displayOrder: 999
 heroImage: ''
 importance: 52.8
 pubDate: '2026-12-26T17:00:00Z'

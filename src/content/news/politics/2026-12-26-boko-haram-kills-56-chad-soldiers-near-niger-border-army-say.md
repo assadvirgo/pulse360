@@ -5,7 +5,7 @@ countryCode: TD
 description: Boko Haram attacked Chadian soldiers in the Lake Chad region, resulting
   in the deaths of 56 soldiers, according to the Chadian army. The attack is part
   of a resurgence of jihadist…
-displayOrder: 10
+displayOrder: 12
 heroImage: ''
 importance: 45.2
 pubDate: '2026-12-26T08:34:20Z'

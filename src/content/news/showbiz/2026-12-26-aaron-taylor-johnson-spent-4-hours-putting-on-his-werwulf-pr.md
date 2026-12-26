@@ -5,7 +5,7 @@ countryCode: US
 description: Aaron Taylor-Johnson underwent a four-hour process to put on his prosthetic
   head and torso for the film "Werwulf." The makeup team utilized 30 liters of blood
   during the…
-displayOrder: 5
+displayOrder: 999
 heroImage: ''
 importance: 48.8
 pubDate: '2026-12-26T17:55:18Z'

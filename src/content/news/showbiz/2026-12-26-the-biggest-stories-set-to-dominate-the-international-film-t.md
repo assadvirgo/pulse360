@@ -3,7 +3,7 @@ category: Showbiz
 description: Seismic shifts are anticipated in the international film and TV industry
   in 2027, following significant developments in 2026. Deadline outlines several major
   stories expected to…
-displayOrder: 9
+displayOrder: 999
 heroImage: ''
 importance: 40.0
 pubDate: '2026-12-26T14:00:00Z'
