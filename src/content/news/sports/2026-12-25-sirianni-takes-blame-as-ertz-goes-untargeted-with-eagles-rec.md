@@ -5,7 +5,7 @@ countryCode: US
 description: Eagles coach Nick Sirianni faced criticism after tight end Zach Ertz
   was not targeted during a game against the Texans. Ertz needed just one catch to
   set the franchise career…
-displayOrder: 8
+displayOrder: 27
 heroImage: ''
 importance: 63.5
 pubDate: '2026-12-25T20:52:14Z'

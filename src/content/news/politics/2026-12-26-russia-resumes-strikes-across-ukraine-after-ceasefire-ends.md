@@ -5,7 +5,7 @@ countryCode: UA
 description: Russia has resumed missile strikes across Ukraine following the end of
   a ceasefire. Reports indicate casualties and damage in several cities, including
   Kyiv.
-displayOrder: 1
+displayOrder: 2
 heroImage: ''
 importance: 67.2
 pubDate: '2026-12-26T13:05:14Z'

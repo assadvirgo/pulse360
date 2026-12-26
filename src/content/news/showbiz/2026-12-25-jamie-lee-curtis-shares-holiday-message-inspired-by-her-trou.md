@@ -5,7 +5,7 @@ countryCode: US
 description: Jamie Lee Curtis shared a holiday message on Instagram inspired by her
   character from the show "The Bear." In her post, she encouraged followers to show
   grace to difficult…
-displayOrder: 12
+displayOrder: 999
 heroImage: ''
 importance: 39.0
 pubDate: '2026-12-25T23:46:33Z'

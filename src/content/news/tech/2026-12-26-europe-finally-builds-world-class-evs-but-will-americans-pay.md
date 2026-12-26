@@ -3,7 +3,7 @@ category: Tech
 description: The 2027 BMW iX3 50 xDrive is reported to have a real-world range of
   430 miles, surpassing the Tesla Model Y Performance by approximately 130 miles.
   This extended range is noted…
-displayOrder: 3
+displayOrder: 7
 heroImage: ''
 importance: 52.2
 pubDate: '2026-12-26T12:00:00Z'

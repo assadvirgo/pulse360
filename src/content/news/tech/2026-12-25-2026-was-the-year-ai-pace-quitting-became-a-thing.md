@@ -3,7 +3,7 @@ category: Tech
 description: AI researchers are reportedly engaging in "pace-quitting" due to concerns
   that the pace of development is surpassing safety measures. This trend is contributing
   to a rising demand…
-displayOrder: 9
+displayOrder: 11
 heroImage: ''
 importance: 46.0
 pubDate: '2026-12-25T23:25:29Z'

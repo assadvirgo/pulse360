@@ -5,7 +5,7 @@ countryCode: IN
 description: Bollywood star Shah Rukh Khan's action thriller "King" will remove a
   fight scene related to the Hindu festival of Durga Puja after receiving a legal
   notice. The change comes just…
-displayOrder: 5
+displayOrder: 999
 heroImage: ''
 importance: 44.8
 pubDate: '2026-12-26T11:05:10Z'

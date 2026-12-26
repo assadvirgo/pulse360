@@ -5,7 +5,7 @@ countryCode: US
 description: The Trump administration has certified a company's plans to mine the
   deep sea, marking a significant development in the ongoing debate over regulations
   governing deep-sea mining.…
-displayOrder: 2
+displayOrder: 6
 heroImage: ''
 importance: 52.2
 pubDate: '2026-12-26T13:00:00Z'
