@@ -5,7 +5,7 @@ countryCode: US
 description: Robin Carolan, the composer for "Werwulf," discussed his collaboration
   with director Robert Eggers, highlighting their shared interest in folklore and
   medieval history. Carolan…
-displayOrder: 8
+displayOrder: 999
 heroImage: ''
 importance: 47.8
 pubDate: '2026-12-26T19:15:00Z'

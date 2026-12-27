@@ -5,7 +5,7 @@ countryCode: US
 description: Elizabeth Debicki discusses her role in David Fincher's film "The Further
   Mis-Adventures of Cliff Booth." She mentions an improvised moment where she slaps
   Brad Pitt's character…
-displayOrder: 3
+displayOrder: 4
 heroImage: ''
 importance: 54.8
 pubDate: '2026-12-26T21:47:25Z'
