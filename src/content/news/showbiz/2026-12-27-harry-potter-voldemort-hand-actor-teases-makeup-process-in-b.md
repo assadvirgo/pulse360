@@ -5,7 +5,7 @@ countryCode: GB
 description: British actor Ashley Bagley shared behind-the-scenes photos and videos
   showcasing the makeup process for his role as Voldemort's hand in the opening attack
   on Godric's Hollow in…
-displayOrder: 4
+displayOrder: 999
 heroImage: ''
 importance: 43.0
 pubDate: '2026-12-27T02:51:15Z'

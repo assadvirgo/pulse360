@@ -5,7 +5,7 @@ countryCode: US
 description: The first two episodes of HBO's "Harry Potter" series were released on
   Christmas Day, eliciting mixed reactions from critics. The series is presented as
   a more faithful adaptation…
-displayOrder: 3
+displayOrder: 999
 heroImage: ''
 importance: 48.8
 pubDate: '2026-12-27T00:48:40Z'

@@ -5,7 +5,7 @@ countryCode: US
 description: James Garner's daughter, Gigi Garner, praised David Boreanaz for his
   performance in the reboot of The Rockford Files. She mentioned that she helped him
   get into character for the…
-displayOrder: 5
+displayOrder: 999
 heroImage: ''
 importance: 47.0
 pubDate: '2026-12-27T00:59:12Z'

@@ -5,7 +5,7 @@ countryCode: US
 description: Aisha Tyler directed the latest episode of "Yellowjackets," titled "Other
   Ty," which includes a significant scene depicting the wilderness before the team's
   arrival. Tyler…
-displayOrder: 2
+displayOrder: 999
 heroImage: ''
 importance: 60.0
 pubDate: '2026-12-26T23:01:33Z'
