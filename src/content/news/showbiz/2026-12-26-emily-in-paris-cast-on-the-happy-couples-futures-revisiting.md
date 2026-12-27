@@ -5,7 +5,7 @@ countryCode: US
 description: The final season of "Emily in Paris" premiered on Christmas Eve, concluding
   the series. Stars Lily Collins and Ashley Park discussed their hopes for a potential
   reunion,…
-displayOrder: 2
+displayOrder: 999
 heroImage: ''
 importance: 65.8
 pubDate: '2026-12-26T19:00:00Z'
