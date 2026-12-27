@@ -4,7 +4,7 @@ country: United States
 countryCode: US
 description: Frank Ocean released his first new song in nearly seven years during
   the holiday weekend. The song was posted on his "Blonded" social media accounts.
-displayOrder: 6
+displayOrder: 999
 heroImage: ''
 importance: 44.8
 pubDate: '2026-12-27T16:18:21Z'

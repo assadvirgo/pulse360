@@ -5,7 +5,7 @@ countryCode: JP
 description: The upcoming anime series "Mobile Suit Gundam RG Xarx-Zero" has unveiled
   new cast members and released its second trailer. The series is set to premiere
   in April 2027.
-displayOrder: 8
+displayOrder: 999
 heroImage: ''
 importance: 48.8
 pubDate: '2026-12-27T08:49:28Z'

@@ -5,7 +5,7 @@ countryCode: GB
 description: Hull City earned a 1-1 draw against Liverpool after coming from behind.
   The equaliser occurred while Liverpool was temporarily down to ten men due to a
   stoppage in play for a foul…
-displayOrder: 29
+displayOrder: 999
 heroImage: ''
 importance: 30.2
 pubDate: '2026-12-26T22:37:30Z'

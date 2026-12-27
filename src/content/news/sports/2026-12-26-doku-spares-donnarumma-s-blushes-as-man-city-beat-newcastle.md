@@ -5,7 +5,7 @@ countryCode: GB
 description: Manchester City defeated Newcastle United 2-1 in a Premier League match.
   Jeremy Doku scored a curling effort that helped to mitigate a mistake by Gianluigi
   Donnarumma.
-displayOrder: 11
+displayOrder: 999
 heroImage: ''
 importance: 40.2
 pubDate: '2026-12-26T22:37:47Z'

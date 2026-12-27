@@ -5,7 +5,7 @@ countryCode: US
 description: David Howard Thornton, known for his role in "Terrifier," has responded
   to Robert Eggers' criticism of the film series. Eggers previously stated, "I hate
   a Terrifier movie," which…
-displayOrder: 5
+displayOrder: 999
 heroImage: ''
 importance: 46.0
 pubDate: '2026-12-27T17:09:41Z'
