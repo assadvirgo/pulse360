@@ -5,7 +5,7 @@ countryCode: US
 description: Kit Harington has stated that he does not wish to discuss the controversy
   surrounding J.K. Rowling and her beliefs regarding the transgender community. He
   mentioned that people…
-displayOrder: 1
+displayOrder: 999
 heroImage: ''
 importance: 58.8
 pubDate: '2026-12-28T00:19:48Z'

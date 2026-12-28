@@ -5,7 +5,7 @@ countryCode: US
 description: Denosh Bennett, a singer and dancer known for her participation in "Making
   the Band," has died at the age of 50 after a six-year battle with cancer. Her husband,
   Greg Sieradzan,…
-displayOrder: 3
+displayOrder: 999
 heroImage: ''
 importance: 68.8
 pubDate: '2026-12-27T19:55:03Z'

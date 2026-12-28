@@ -5,7 +5,7 @@ countryCode: US
 description: TechCrunch has released a list of the 38 top biotech, pharma, health,
   and wellness startups selected for its Startup Battlefield pitch contest. This annual
   event attracts…
-displayOrder: 10
+displayOrder: 999
 heroImage: ''
 importance: 50.0
 pubDate: '2026-12-27T15:00:00Z'

@@ -5,7 +5,7 @@ countryCode: US
 description: Donald Trump announced that he will not sign a bill imposing tighter
   restrictions on AI chip exports. He expressed concerns that the legislation could
   harm the US relationship…
-displayOrder: 2
+displayOrder: 10
 heroImage: ''
 importance: 59.2
 pubDate: '2026-12-27T22:57:46Z'
