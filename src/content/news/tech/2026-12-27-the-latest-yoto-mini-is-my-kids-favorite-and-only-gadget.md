@@ -5,7 +5,7 @@ countryCode: US
 description: The Yoto Mini is a music player that has become a favorite gadget for
   a parent’s almost-three-year-old child. The parent had an interest in the device
   prior to having a child and…
-displayOrder: 10
+displayOrder: 12
 heroImage: ''
 importance: 48.2
 pubDate: '2026-12-27T14:00:00Z'

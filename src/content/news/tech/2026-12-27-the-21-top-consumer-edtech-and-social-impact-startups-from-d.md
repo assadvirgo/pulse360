@@ -5,7 +5,7 @@ countryCode: US
 description: Every year, TechCrunch’s Startup Battlefield pitch contest features a
   selection of startups. The latest contest has highlighted 21 top consumer, edtech,
   and social impact startups.
-displayOrder: 7
+displayOrder: 8
 heroImage: ''
 importance: 54.0
 pubDate: '2026-12-27T16:00:00Z'

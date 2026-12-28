@@ -5,7 +5,7 @@ countryCode: US
 description: Hilary Swank has welcomed her third baby at the age of 52. The two-time
   Oscar winner shared pictures of herself holding the newborn on Instagram during
   the Christmas celebration.
-displayOrder: 5
+displayOrder: 999
 heroImage: ''
 importance: 54.8
 pubDate: '2026-12-27T18:31:49Z'

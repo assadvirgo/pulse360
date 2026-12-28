@@ -5,7 +5,7 @@ countryCode: US
 description: David Krumholtz has clarified his recent decision to put his acting career
   on hold. He stated that he did not intend to "just run away" or "stop acting," but
   instead wants to take…
-displayOrder: 4
+displayOrder: 999
 heroImage: ''
 importance: 47.8
 pubDate: '2026-12-27T22:46:42Z'

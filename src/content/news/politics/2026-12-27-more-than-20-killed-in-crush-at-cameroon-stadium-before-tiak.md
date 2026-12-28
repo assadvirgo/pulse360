@@ -5,7 +5,7 @@ countryCode: CM
 description: More than 20 people were killed in a crowd crush at a stadium in Cameroon
   before a concert by rapper Tiakola. Witnesses reported that people began pushing
   at the entrance, leading…
-displayOrder: 8
+displayOrder: 9
 heroImage: ''
 importance: 49.2
 pubDate: '2026-12-27T15:37:15Z'

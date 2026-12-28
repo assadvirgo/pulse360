@@ -5,7 +5,7 @@ countryCode: US
 description: Norbert Putnam, a prominent bassist and producer, has died at the age
   of 84. His career included playing bass on over 120 tracks for Elvis Presley and
   producing significant hits…
-displayOrder: 2
+displayOrder: 5
 heroImage: ''
 importance: 54.8
 pubDate: '2026-12-27T21:04:51Z'

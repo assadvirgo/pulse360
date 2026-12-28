@@ -5,7 +5,7 @@ countryCode: US
 description: Jack Black has expressed his support for Inde Navarrette as a leading
   contender for the Best Actress Oscar for her performance in the film "Obsession."
   During an appearance on the…
-displayOrder: 3
+displayOrder: 6
 heroImage: ''
 importance: 54.8
 pubDate: '2026-12-27T20:53:30Z'
