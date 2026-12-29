@@ -4,7 +4,7 @@ country: Cuba
 countryCode: CU
 description: The United States has conducted a military strike on a naval facility
   in Havana, Cuba. This action follows speculation about potential military intervention.
-displayOrder: 10
+displayOrder: 999
 heroImage: ''
 importance: 59.2
 pubDate: '2026-12-28T16:36:02Z'

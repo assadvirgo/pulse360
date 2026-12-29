@@ -5,7 +5,7 @@ countryCode: US
 description: TechCrunch's Startup Battlefield pitch contest has selected 16 startups
   from various sectors including e-commerce, retail, marketing, advertising, entertainment,
   and media. The…
-displayOrder: 11
+displayOrder: 999
 heroImage: ''
 importance: 58.0
 pubDate: '2026-12-28T16:00:00Z'

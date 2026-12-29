@@ -5,7 +5,7 @@ countryCode: GB
 description: Jennifer Saunders stated that the BBC lacks the "will or money" for sketch
   comedy today. This comment was made in an interview where she discussed the unlikelihood
   of a reboot of…
-displayOrder: 2
+displayOrder: 999
 heroImage: ''
 importance: 57.0
 pubDate: '2026-12-29T10:24:46Z'

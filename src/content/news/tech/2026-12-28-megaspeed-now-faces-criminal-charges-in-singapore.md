@@ -5,7 +5,7 @@ countryCode: SG
 description: Singapore has charged Megaspeed over the alleged illegal transfer of
   servers containing Nvidia chips. The amount involved is approximately $162 million.
   This case is separate from…
-displayOrder: 8
+displayOrder: 999
 heroImage: ''
 importance: 44.0
 pubDate: '2026-12-28T21:24:37Z'

@@ -5,7 +5,7 @@ countryCode: US
 description: Dave Filoni, the president and chief creative officer of Lucasfilm, has
   addressed claims regarding the recycling of characters in the "Star Wars" franchise.
   He stated that he has…
-displayOrder: 3
+displayOrder: 999
 heroImage: ''
 importance: 64.8
 pubDate: '2026-12-29T04:16:15Z'
