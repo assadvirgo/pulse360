@@ -5,7 +5,7 @@ countryCode: US
 description: Several book-to-movie adaptations are set to be released in 2027, following
   the conclusion of major adaptations in 2026. Among these is a prequel to the Hunger
   Games series,…
-displayOrder: 1
+displayOrder: 6
 heroImage: ''
 importance: 53.0
 pubDate: '2026-12-29T00:40:53Z'

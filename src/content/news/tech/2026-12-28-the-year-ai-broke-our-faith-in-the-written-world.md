@@ -3,7 +3,7 @@ category: Tech
 description: AI writing has become prevalent across various platforms, including fanfiction
   websites and major newspapers. Publishers are withdrawing books from authors accused
   of using AI,…
-displayOrder: 10
+displayOrder: 999
 heroImage: ''
 importance: 54.2
 pubDate: '2026-12-28T12:30:00Z'

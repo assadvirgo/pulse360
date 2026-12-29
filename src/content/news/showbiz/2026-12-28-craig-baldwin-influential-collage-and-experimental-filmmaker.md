@@ -5,7 +5,7 @@ countryCode: US
 description: Craig Baldwin, an influential collage and experimental filmmaker, has
   died at the age of 74 in San Francisco after a battle with throat cancer. His passing
   was confirmed through a…
-displayOrder: 3
+displayOrder: 999
 heroImage: ''
 importance: 52.8
 pubDate: '2026-12-28T23:40:48Z'

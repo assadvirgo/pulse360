@@ -3,7 +3,7 @@ category: Tech
 description: Springer Nature's websites, including Nature and BioMed Central, have
   been offline for three days following a cyberattack detected on December 24th. The
   publisher announced on…
-displayOrder: 9
+displayOrder: 12
 heroImage: ''
 importance: 52.2
 pubDate: '2026-12-28T15:46:39Z'

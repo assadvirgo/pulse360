@@ -5,7 +5,7 @@ countryCode: US
 description: HBO's new adaptation of "Harry Potter and the Philosopher's Stone" has
   achieved a record 46.8 million global viewers within its first three days of release.
   The series premiered…
-displayOrder: 2
+displayOrder: 999
 heroImage: ''
 importance: 62.8
 pubDate: '2026-12-28T20:03:47Z'

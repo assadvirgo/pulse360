@@ -3,7 +3,7 @@ category: Showbiz
 description: The article discusses the character Matt Groove, who is the villain in
   "The Further Mis-Adventures of Cliff Booth." It highlights an "epic" brawl between
   Groove and Brad Pitt's…
-displayOrder: 6
+displayOrder: 999
 heroImage: ''
 importance: 48.8
 pubDate: '2026-12-29T00:09:01Z'
