@@ -5,7 +5,7 @@ countryCode: US
 description: KevOnStage will receive an honorary award at Hollywood Confidential's
   inaugural 'Money Talks' event. He is being recognized with the Creator Economy Innovator
   Award.
-displayOrder: 5
+displayOrder: 999
 heroImage: ''
 importance: 53.0
 pubDate: '2026-12-28T17:00:00Z'

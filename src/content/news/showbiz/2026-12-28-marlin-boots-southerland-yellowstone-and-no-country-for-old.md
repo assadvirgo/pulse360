@@ -5,7 +5,7 @@ countryCode: US
 description: Marlin “Boots” Southerland, an actor known for his roles in Westerns,
   has died at the age of 80. His daughter Tara confirmed his passing on Facebook,
   stating that he died on…
-displayOrder: 6
+displayOrder: 999
 heroImage: ''
 importance: 54.8
 pubDate: '2026-12-28T15:57:55Z'

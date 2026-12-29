@@ -5,7 +5,7 @@ countryCode: US
 description: Kit Harington commented on the James Bond casting search, describing
   it as "shockingly white." He stated that he was not a candidate for the role but
   expressed concerns about the…
-displayOrder: 7
+displayOrder: 999
 heroImage: ''
 importance: 54.8
 pubDate: '2026-12-28T15:32:42Z'
