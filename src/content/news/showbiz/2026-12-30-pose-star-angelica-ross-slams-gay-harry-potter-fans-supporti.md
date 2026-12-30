@@ -5,7 +5,7 @@ countryCode: US
 description: “Pose” star Angelica Ross criticized gay “Harry Potter” fans who support
   J.K. Rowling while watching HBO's new series. She expressed her views on social
   media, stating that these…
-displayOrder: 7
+displayOrder: 999
 heroImage: ''
 importance: 50.8
 pubDate: '2026-12-30T05:45:43Z'

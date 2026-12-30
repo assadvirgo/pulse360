@@ -5,7 +5,7 @@ countryCode: US
 description: Joseph Culp, the original actor who portrayed Doctor Doom, is urging
   fans to sign a petition for the release of the 1994 film "The Fantastic Four," in
   which he starred. The film…
-displayOrder: 8
+displayOrder: 999
 heroImage: ''
 importance: 61.8
 pubDate: '2026-12-30T00:35:17Z'

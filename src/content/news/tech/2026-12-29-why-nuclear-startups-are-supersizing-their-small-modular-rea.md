@@ -3,7 +3,7 @@ category: Tech
 description: Nuclear startups are exploring the potential of small modular reactors
   to reduce costs in energy production. However, it remains uncertain if this approach
   will provide a…
-displayOrder: 12
+displayOrder: 999
 heroImage: ''
 importance: 52.0
 pubDate: '2026-12-29T16:17:00Z'

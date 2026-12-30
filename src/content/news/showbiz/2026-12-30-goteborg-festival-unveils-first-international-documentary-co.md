@@ -5,7 +5,7 @@ countryCode: SE
 description: 'The Göteborg Festival has announced its first International Documentary
   Competition, featuring three films: "Hazara Town," "Father’s House," and "Ashland."
   This competition…'
-displayOrder: 6
+displayOrder: 999
 heroImage: ''
 importance: 48.8
 pubDate: '2026-12-30T08:00:03Z'

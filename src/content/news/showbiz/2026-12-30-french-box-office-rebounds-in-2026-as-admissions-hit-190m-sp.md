@@ -5,7 +5,7 @@ countryCode: FR
 description: French cinema admissions increased by 18.9% in 2026, reaching 189.8 million.
   This figure represents a gross of approximately €1.4 billion ($1.49 billion) and
   marks the best annual…
-displayOrder: 5
+displayOrder: 999
 heroImage: ''
 importance: 50.0
 pubDate: '2026-12-30T10:42:20Z'

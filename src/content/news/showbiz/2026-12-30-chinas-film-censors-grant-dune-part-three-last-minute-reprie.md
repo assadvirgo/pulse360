@@ -5,7 +5,7 @@ countryCode: CN
 description: 'Denis Villeneuve''s film "Dune: Part Three" will open as planned in
   China. This decision comes amid a controversy involving the Dalai Lama, as Beijing
   regulators are eager to…'
-displayOrder: 4
+displayOrder: 999
 heroImage: ''
 importance: 51.8
 pubDate: '2026-12-30T10:48:39Z'
