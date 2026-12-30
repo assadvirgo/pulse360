@@ -5,7 +5,7 @@ countryCode: US
 description: Alexandr Wang, the chief AI officer at Meta, has apologized for using
   a slur during a private retreat. His comments were reported by the New York Times,
   prompting his apology on X.
-displayOrder: 3
+displayOrder: 999
 heroImage: ''
 importance: 51.8
 pubDate: '2026-12-30T00:15:18Z'

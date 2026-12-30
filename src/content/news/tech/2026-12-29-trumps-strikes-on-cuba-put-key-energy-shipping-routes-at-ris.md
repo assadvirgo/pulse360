@@ -4,7 +4,7 @@ country: United States
 countryCode: US
 description: The Trump administration's attacks on Cuban military facilities have
   raised concerns about the security of major oil and gas shipping lanes.
-displayOrder: 8
+displayOrder: 10
 heroImage: ''
 importance: 42.2
 pubDate: '2026-12-29T23:24:45Z'

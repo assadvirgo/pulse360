@@ -3,7 +3,7 @@ category: Tech
 description: AI investors and founders anticipate that the cost of using artificial
   intelligence will decrease by 2027, while the expenses associated with building
   AI will increase. This shift…
-displayOrder: 10
+displayOrder: 13
 heroImage: ''
 importance: 54.0
 pubDate: '2026-12-29T15:45:00Z'

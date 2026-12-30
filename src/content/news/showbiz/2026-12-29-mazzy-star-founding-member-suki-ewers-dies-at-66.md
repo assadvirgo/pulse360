@@ -5,7 +5,7 @@ countryCode: US
 description: Suki Ewers, a founding member of the band Mazzy Star, has died at the
   age of 66. The announcement of her death was made on the band's Facebook account,
   but no cause of death was…
-displayOrder: 6
+displayOrder: 999
 heroImage: ''
 importance: 58.8
 pubDate: '2026-12-29T19:02:16Z'

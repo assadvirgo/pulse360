@@ -5,7 +5,7 @@ countryCode: US
 description: A federal judge ruled that Trump Media & Technology Group's service offering
   "real-time" access to posts on Truth Social, including those by President Donald
   Trump, likely…
-displayOrder: 2
+displayOrder: 999
 heroImage: ''
 importance: 62.8
 pubDate: '2026-12-29T21:14:20Z'

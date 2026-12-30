@@ -5,7 +5,7 @@ countryCode: JP
 description: Sony has reportedly been using personal data collected from PlayStation
   accounts to train its AI systems for several months. This information was disclosed
   to users only last week…
-displayOrder: 9
+displayOrder: 999
 heroImage: ''
 importance: 62.2
 pubDate: '2026-12-29T13:57:14Z'

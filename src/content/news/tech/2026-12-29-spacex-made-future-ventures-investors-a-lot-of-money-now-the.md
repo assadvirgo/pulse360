@@ -5,7 +5,7 @@ countryCode: US
 description: Steve Jurvetson and Maryanna Saenko have significantly profited their
   Future Ventures investors, primarily due to SpaceX. Despite increased interest from
   potential investors, they…
-displayOrder: 7
+displayOrder: 11
 heroImage: ''
 importance: 56.0
 pubDate: '2026-12-29T19:44:30Z'
