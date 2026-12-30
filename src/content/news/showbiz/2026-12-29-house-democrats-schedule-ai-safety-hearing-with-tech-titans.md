@@ -5,7 +5,7 @@ countryCode: US
 description: House Democrats have scheduled a hearing on AI safety featuring several
   prominent tech leaders. The hearing will include appearances from CEOs of major
   companies such as…
-displayOrder: 4
+displayOrder: 999
 heroImage: ''
 importance: 55.0
 pubDate: '2026-12-29T16:02:48Z'

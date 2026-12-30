@@ -5,7 +5,7 @@ countryCode: US
 description: SteelSeries has announced the Aeon Pro, a high-end gaming controller,
   which marks the company's return to controller production after several years focused
   on gaming audio. The…
-displayOrder: 8
+displayOrder: 999
 heroImage: ''
 importance: 58.2
 pubDate: '2026-12-29T14:00:00Z'

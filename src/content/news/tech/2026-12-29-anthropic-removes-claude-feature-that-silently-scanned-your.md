@@ -5,7 +5,7 @@ countryCode: US
 description: Anthropic has removed a module from the Claude Desktop app that was used
   to gather information about users' devices. This decision followed backlash that
   labeled the inspection…
-displayOrder: 3
+displayOrder: 11
 heroImage: ''
 importance: 71.2
 pubDate: '2026-12-29T11:11:29Z'

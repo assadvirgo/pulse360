@@ -5,7 +5,7 @@ countryCode: US
 description: Democrats are preparing to implement their plans for regulating Big Tech
   and AI following the 2026 midterm elections. The elections featured significant
   messaging focused on…
-displayOrder: 6
+displayOrder: 999
 heroImage: ''
 importance: 62.2
 pubDate: '2026-12-29T13:00:00Z'

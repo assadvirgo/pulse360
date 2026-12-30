@@ -5,7 +5,7 @@ countryCode: US
 description: Francesca Eastwood shared the last photo she took of her father, Clint
   Eastwood, shortly before his death. The photo, which shows Clint Eastwood smiling
   outside, was taken on a…
-displayOrder: 5
+displayOrder: 999
 heroImage: ''
 importance: 51.0
 pubDate: '2026-12-29T17:42:34Z'

@@ -5,7 +5,7 @@ countryCode: US
 description: Wooting is set to release its next full-size keyboard, the 100HE, which
   will succeed the Wooting Two HE. The keyboard is expected to launch in the third
   quarter of 2027.
-displayOrder: 10
+displayOrder: 999
 heroImage: ''
 importance: 48.2
 pubDate: '2026-12-29T16:04:50Z'
