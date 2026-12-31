@@ -5,7 +5,7 @@ countryCode: US
 description: Sidney Kimmel, a film financier and fashion mogul, has died at the age
   of 98 in Beverly Hills. He was known for producing "Crazy Rich Asians" and for his
   significant philanthropic…
-displayOrder: 2
+displayOrder: 999
 heroImage: ''
 importance: 61.8
 pubDate: '2026-12-30T18:20:50Z'

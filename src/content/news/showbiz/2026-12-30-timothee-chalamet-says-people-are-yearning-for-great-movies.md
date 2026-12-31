@@ -5,7 +5,7 @@ countryCode: US
 description: 'Timothée Chalamet expressed that "people are yearning for great movies
   made real" in a promotional behind-the-scenes video for "Dune: Part Three." This
   statement echoes his recent…'
-displayOrder: 6
+displayOrder: 999
 heroImage: ''
 importance: 68.8
 pubDate: '2026-12-30T10:16:36Z'

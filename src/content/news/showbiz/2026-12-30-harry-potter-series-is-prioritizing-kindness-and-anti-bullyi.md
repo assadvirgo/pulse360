@@ -5,7 +5,7 @@ countryCode: US
 description: A producer of the new "Harry Potter" series stated that the creative
   team aims to emphasize "kindness and anti-bullying" messages in the franchise. This
   focus comes amid ongoing…
-displayOrder: 9
+displayOrder: 999
 heroImage: ''
 importance: 48.8
 pubDate: '2026-12-30T15:41:42Z'

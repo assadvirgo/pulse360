@@ -5,7 +5,7 @@ countryCode: US
 description: The upcoming ninth season of ABC's "The Rookie" will include a returning
   fan favorite and a high-profile guest star. Nathan Fillion, the series star and
   executive producer, shared…
-displayOrder: 3
+displayOrder: 999
 heroImage: ''
 importance: 60.0
 pubDate: '2026-12-30T18:15:00Z'

@@ -5,7 +5,7 @@ countryCode: US
 description: Rob Gronkowski, an NFL star, has shared insights into his financial habits,
   highlighting a surprisingly conservative approach to money despite his public persona.
   He has built a…
-displayOrder: 14
+displayOrder: 15
 heroImage: ''
 importance: 29.5
 pubDate: '2026-12-30T10:03:00Z'

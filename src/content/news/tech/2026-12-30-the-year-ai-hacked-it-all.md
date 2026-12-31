@@ -3,7 +3,7 @@ category: Tech
 description: In 2026, AI security disasters became a significant issue, with numerous
   incidents reported throughout the year. These events were frequent, occurring almost
   monthly, highlighting…
-displayOrder: 7
+displayOrder: 11
 heroImage: ''
 importance: 62.2
 pubDate: '2026-12-30T12:00:00Z'

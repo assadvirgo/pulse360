@@ -5,7 +5,7 @@ countryCode: US
 description: One in three older adults lack internet access, according to MarketWatch.
   The report highlights that affordability is the biggest obstacle to getting connected,
   which poses risks…
-displayOrder: 13
+displayOrder: 14
 heroImage: ''
 importance: 29.5
 pubDate: '2026-12-30T16:04:00Z'

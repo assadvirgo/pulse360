@@ -5,7 +5,7 @@ countryCode: US
 description: Google is discontinuing the Camera Coach feature for its Pixel 10 and
   Pixel 11 devices. The feature, which was introduced last year, is designed to assist
   users in taking better…
-displayOrder: 11
+displayOrder: 999
 heroImage: ''
 importance: 55.2
 pubDate: '2026-12-30T11:00:48Z'
