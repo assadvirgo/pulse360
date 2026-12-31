@@ -5,7 +5,7 @@ countryCode: US
 description: A woman involved in an incident during a photo shoot for the anniversary
   of "The Wire" has prompted her alleged employer to release a statement. The employer
   stated that the…
-displayOrder: 7
+displayOrder: 999
 heroImage: ''
 importance: 53.0
 pubDate: '2026-12-30T22:37:02Z'

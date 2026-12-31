@@ -5,7 +5,7 @@ countryCode: US
 description: The annual Rose Parade has been postponed due to severe incoming storms
   expected to impact Pasadena on New Year's Eve and New Year's Day. Organizers plan
   to reschedule the event…
-displayOrder: 1
+displayOrder: 7
 heroImage: ''
 importance: 69.8
 pubDate: '2026-12-30T23:54:56Z'

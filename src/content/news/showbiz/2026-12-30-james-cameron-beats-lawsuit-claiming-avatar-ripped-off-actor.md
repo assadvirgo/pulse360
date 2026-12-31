@@ -5,7 +5,7 @@ countryCode: US
 description: James Cameron has won a lawsuit brought by Indigenous actress Q’orianka
   Kilcher, who claimed that he used her likeness for the character Neytiri in the
   "Avatar" franchise. A…
-displayOrder: 4
+displayOrder: 999
 heroImage: ''
 importance: 62.8
 pubDate: '2026-12-30T22:05:15Z'

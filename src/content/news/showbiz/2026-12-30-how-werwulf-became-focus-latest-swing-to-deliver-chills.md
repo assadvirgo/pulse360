@@ -5,7 +5,7 @@ countryCode: US
 description: Focus Features is promoting its latest film, "Werwulf," following the
   success of "Obsession." According to Lisa Bunnell, president of distribution at
   Focus Features, the strategy…
-displayOrder: 6
+displayOrder: 999
 heroImage: ''
 importance: 58.8
 pubDate: '2026-12-30T20:53:51Z'

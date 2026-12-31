@@ -5,7 +5,7 @@ countryCode: US
 description: On Tuesday night, the White House announced that President Trump has
   signed new legislation that expands the bans on certain contracts offered by CFTC-registered
   prediction…
-displayOrder: 3
+displayOrder: 11
 heroImage: ''
 importance: 75.2
 pubDate: '2026-12-30T18:25:25Z'

@@ -5,7 +5,7 @@ countryCode: US
 description: All major streaming platforms have become profitable, with NBCUniversal's
   Peacock achieving this milestone. However, the industry is experiencing significant
   upheaval,…
-displayOrder: 2
+displayOrder: 999
 heroImage: ''
 importance: 64.0
 pubDate: '2026-12-31T00:30:00Z'

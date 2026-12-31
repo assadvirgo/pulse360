@@ -5,7 +5,7 @@ countryCode: US
 description: Snapchat has agreed to implement new measures aimed at enhancing child
   safety, including a 90-minute daily time limit for teens. This decision is part
   of a settlement reached with…
-displayOrder: 10
+displayOrder: 13
 heroImage: ''
 importance: 52.2
 pubDate: '2026-12-30T15:23:46Z'
