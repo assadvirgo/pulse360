@@ -5,7 +5,7 @@ countryCode: IT
 description: Italy's box office reached $696 million in 2026, marking the best performance
   since 2016. This resurgence in moviegoing admissions totaled over 85.5 million,
   reflecting a…
-displayOrder: 3
+displayOrder: 999
 heroImage: ''
 importance: 54.8
 pubDate: '2026-12-31T10:40:56Z'

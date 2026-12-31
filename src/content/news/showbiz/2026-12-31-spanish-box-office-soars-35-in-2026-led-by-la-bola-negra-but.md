@@ -5,7 +5,7 @@ countryCode: ES
 description: The Spanish box office experienced significant growth in 2026, with a
   35% increase compared to the previous year. This surge was driven by a variety of
   successful films, including…
-displayOrder: 4
+displayOrder: 999
 heroImage: ''
 importance: 51.8
 pubDate: '2026-12-31T11:14:07Z'

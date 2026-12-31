@@ -5,7 +5,7 @@ countryCode: IN
 description: Robert Eggers' film "Werwulf" has been denied certification by India's
   Central Board of Film Certification (CBFC), preventing its planned theatrical release
   on January 1. The CBFC…
-displayOrder: 5
+displayOrder: 999
 heroImage: ''
 importance: 48.8
 pubDate: '2026-12-31T08:37:07Z'

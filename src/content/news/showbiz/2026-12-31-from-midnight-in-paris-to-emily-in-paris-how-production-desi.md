@@ -5,7 +5,7 @@ countryCode: FR
 description: Anne Seibel, a French production designer, has played a significant role
   in shaping the portrayal of Paris in Hollywood films and TV shows. Her work has
   influenced the fantasy of…
-displayOrder: 1
+displayOrder: 999
 heroImage: ''
 importance: 61.8
 pubDate: '2026-12-31T11:04:18Z'

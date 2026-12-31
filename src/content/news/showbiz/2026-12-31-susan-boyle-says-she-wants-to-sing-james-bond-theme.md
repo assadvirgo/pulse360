@@ -5,7 +5,7 @@ countryCode: GB
 description: Susan Boyle has expressed her desire to perform the next James Bond theme
   song. The Scottish singer, known for her viral success in 2009, joins other contenders
   like Dua Lipa,…
-displayOrder: 6
+displayOrder: 999
 heroImage: ''
 importance: 44.8
 pubDate: '2026-12-31T09:53:14Z'

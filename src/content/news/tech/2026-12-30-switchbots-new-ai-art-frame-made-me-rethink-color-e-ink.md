@@ -5,7 +5,7 @@ countryCode: US
 description: SwitchBot has introduced its second-generation AI Art Frame, which has
   prompted a reevaluation of color E Ink displays. The frame has impressed some users
   who previously favored…
-displayOrder: 31
+displayOrder: 999
 heroImage: ''
 importance: 48.2
 pubDate: '2026-12-30T14:00:00Z'
