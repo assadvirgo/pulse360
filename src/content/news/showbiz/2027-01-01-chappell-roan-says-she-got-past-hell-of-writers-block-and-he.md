@@ -5,7 +5,7 @@ countryCode: US
 description: Chappell Roan has reported progress on her second album, stating that
   it is 80% written. She mentioned overcoming a period of writer's block, which she
   described as "hell," and…
-displayOrder: 4
+displayOrder: 999
 heroImage: ''
 importance: 48.8
 pubDate: '2027-01-01T00:06:04Z'

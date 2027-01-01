@@ -5,7 +5,7 @@ countryCode: US
 description: Screenwriter Caroline Thompson, known for her work on "Edward Scissorhands"
   and "The Nightmare Before Christmas," has died at the age of 70. She passed away
   from ALS at her ranch…
-displayOrder: 1
+displayOrder: 6
 heroImage: ''
 importance: 75.8
 pubDate: '2026-12-31T19:03:17Z'

@@ -5,7 +5,7 @@ countryCode: US
 description: A booming box office in 2026 significantly boosted the performance of
   movie theater stocks, with several companies making the top 10 best performers list.
   Live event demand also…
-displayOrder: 6
+displayOrder: 999
 heroImage: ''
 importance: 47.0
 pubDate: '2026-12-31T22:34:51Z'

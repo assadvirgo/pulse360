@@ -5,7 +5,7 @@ countryCode: US
 description: At the start of the year, Meta's new AI data center in rural Louisiana
   was projected to consume three times the annual electricity usage of the City of
   New Orleans. To accommodate…
-displayOrder: 11
+displayOrder: 999
 heroImage: ''
 importance: 44.2
 pubDate: '2026-12-31T12:00:00Z'

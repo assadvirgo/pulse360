@@ -5,7 +5,7 @@ countryCode: US
 description: In 2026, The Verge reported on various notable events and trends in the
   art and technology sectors. The year has seen a backlash against data centers, the
   50th anniversary of…
-displayOrder: 10
+displayOrder: 999
 heroImage: ''
 importance: 44.2
 pubDate: '2026-12-31T13:00:00Z'

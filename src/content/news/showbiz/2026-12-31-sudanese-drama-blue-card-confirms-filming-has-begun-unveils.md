@@ -5,7 +5,7 @@ countryCode: SD
 description: Filming has begun for the Sudanese drama "Blue Card," which is produced
   by the team behind "You Will Die At Twenty" and "Goodbye Julia." The film explores
   the friendship between a…
-displayOrder: 5
+displayOrder: 999
 heroImage: ''
 importance: 63.0
 pubDate: '2026-12-31T16:47:09Z'

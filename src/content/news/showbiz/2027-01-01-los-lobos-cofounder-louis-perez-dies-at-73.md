@@ -5,7 +5,7 @@ countryCode: US
 description: Louis Pérez, a cofounder of the band Los Lobos, has died at the age of
   73. The group announced his passing on its social media platforms, but did not provide
   a cause of death.
-displayOrder: 3
+displayOrder: 5
 heroImage: ''
 importance: 47.8
 pubDate: '2027-01-01T00:45:33Z'

@@ -5,7 +5,7 @@ countryCode: US
 description: The 2027 Mercedes-AMG GT 55 4-Door Coupe was showcased at Formula 1's
   Circuit of the Americas track in Austin, Texas. The vehicle features a sound reminiscent
   of AMG's 4.0-liter…
-displayOrder: 8
+displayOrder: 999
 heroImage: ''
 importance: 54.2
 pubDate: '2026-12-31T12:00:00Z'
