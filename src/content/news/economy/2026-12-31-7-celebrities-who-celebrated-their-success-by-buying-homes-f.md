@@ -2,7 +2,7 @@
 category: Economy
 description: For some celebrities, significant real estate purchases include homes
   gifted to their parents rather than their own multimillion-dollar mansions.
-displayOrder: 9
+displayOrder: 12
 heroImage: ''
 importance: 39.5
 pubDate: '2026-12-31T10:02:00Z'

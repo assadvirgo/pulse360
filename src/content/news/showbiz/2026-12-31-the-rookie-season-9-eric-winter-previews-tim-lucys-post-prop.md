@@ -5,7 +5,7 @@ countryCode: US
 description: ABC's "The Rookie" is set to return after an eight-month hiatus, following
   a cliffhanger in Season 8 where characters Tim and Lucy were abducted shortly after
   Tim's romantic…
-displayOrder: 5
+displayOrder: 999
 heroImage: ''
 importance: 57.0
 pubDate: '2026-12-31T17:15:00Z'

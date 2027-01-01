@@ -4,7 +4,7 @@ country: United States
 countryCode: US
 description: A24 has purchased the historic Los Feliz Theatre in Los Angeles as part
   of its expansion into exhibition. The theater will close for renovations in 2027.
-displayOrder: 4
+displayOrder: 999
 heroImage: ''
 importance: 58.8
 pubDate: '2026-12-31T17:25:41Z'

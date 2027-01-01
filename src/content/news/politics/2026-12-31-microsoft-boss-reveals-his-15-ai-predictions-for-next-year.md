@@ -5,7 +5,7 @@ countryCode: US
 description: Artificial intelligence is expected to lead to a "major loss of control
   incident" next year, according to Microsoft's AI chief. He characterized the rapid
   development of AI…
-displayOrder: 10
+displayOrder: 21
 heroImage: ''
 importance: 50.0
 pubDate: '2026-12-31T03:14:00Z'

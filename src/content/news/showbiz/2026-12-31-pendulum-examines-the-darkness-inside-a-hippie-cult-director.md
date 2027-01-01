@@ -5,7 +5,7 @@ countryCode: US
 description: The movie "Pendulum," directed by Mark Heyman, is currently in theaters.
   The film stars Joseph Gordon-Levitt and Phoebe Dynevor as a couple seeking spiritual
   answers after a…
-displayOrder: 6
+displayOrder: 999
 heroImage: ''
 importance: 54.8
 pubDate: '2026-12-31T16:48:43Z'
