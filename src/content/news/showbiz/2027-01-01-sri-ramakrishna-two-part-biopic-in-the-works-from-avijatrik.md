@@ -5,7 +5,7 @@ countryCode: IN
 description: A two-part biopic titled "Yugavatar Sri Ramakrishna" is in development,
   focusing on the life of Sri Ramakrishna Paramahamsa, a 19th-century Bengali mystic.
   The film is directed by…
-displayOrder: 3
+displayOrder: 999
 heroImage: ''
 importance: 60.8
 pubDate: '2027-01-01T02:30:00Z'

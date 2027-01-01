@@ -5,7 +5,7 @@ countryCode: US
 description: Ryan Seacrest hosted the countdown to the start of 2027 on ABC's "Dick
   Clark's New Year's Rockin' Eve With Ryan Seacrest 2027." He was joined by co-host
   Rita Ora and a lineup of…
-displayOrder: 2
+displayOrder: 999
 heroImage: ''
 importance: 54.8
 pubDate: '2027-01-01T05:02:00Z'
