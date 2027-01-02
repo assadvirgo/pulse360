@@ -3,7 +3,7 @@ category: Showbiz
 description: The domestic box office has rebounded, reaching $10 billion for the first
   time since the pandemic. As a result, anticipation is building for major films set
   to release in 2027,…
-displayOrder: 2
+displayOrder: 3
 heroImage: ''
 importance: 64.8
 pubDate: '2027-01-01T16:15:00Z'

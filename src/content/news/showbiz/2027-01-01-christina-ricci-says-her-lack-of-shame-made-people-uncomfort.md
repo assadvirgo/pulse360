@@ -5,7 +5,7 @@ countryCode: US
 description: Christina Ricci discussed her experience filming a topless scene in the
   series "Yellowjackets," stating that her "lack of shame" made people "uncomfortable"
   on set. The scene is…
-displayOrder: 8
+displayOrder: 999
 heroImage: ''
 importance: 57.0
 pubDate: '2027-01-01T13:02:09Z'

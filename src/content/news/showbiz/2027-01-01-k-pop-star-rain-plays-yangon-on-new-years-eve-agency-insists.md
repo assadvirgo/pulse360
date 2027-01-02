@@ -5,7 +5,7 @@ countryCode: MM
 description: K-pop star Rain performed a New Year's Eve concert in Yangon, Myanmar.
   His agency stated that the concert had no political intent, despite appeals from
   a United Nations human…
-displayOrder: 4
+displayOrder: 5
 heroImage: ''
 importance: 54.8
 pubDate: '2027-01-01T17:28:30Z'

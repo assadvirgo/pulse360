@@ -3,7 +3,7 @@ category: Showbiz
 description: Deadline has released its annual list of premiere dates for new and returning
   TV series set to debut in 2027. The list includes hundreds of programs across broadcast,
   cable, and…
-displayOrder: 6
+displayOrder: 999
 heroImage: ''
 importance: 47.0
 pubDate: '2027-01-01T18:00:00Z'

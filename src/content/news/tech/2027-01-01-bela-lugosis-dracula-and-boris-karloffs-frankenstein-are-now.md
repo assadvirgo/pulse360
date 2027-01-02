@@ -5,7 +5,7 @@ countryCode: US
 description: Bela Lugosi's "Dracula" and Boris Karloff's "Frankenstein" are now in
   the public domain in the United States. This change allows these works, along with
   other copyrighted…
-displayOrder: 9
+displayOrder: 10
 heroImage: ''
 importance: 52.2
 pubDate: '2027-01-01T14:00:00Z'
