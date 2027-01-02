@@ -5,7 +5,7 @@ countryCode: US
 description: The Consumer Electronics Show (CES) 2027 is set to take place next week
   in Las Vegas, featuring major players in the tech industry. The event will showcase
   product demos, new…
-displayOrder: 12
+displayOrder: 999
 heroImage: ''
 importance: 48.2
 pubDate: '2027-01-01T13:00:00Z'

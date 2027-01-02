@@ -5,7 +5,7 @@ countryCode: US
 description: Wisconsin's governor has commuted the sentence of Brendan Dassey, who
   was sentenced to life in prison 20 years ago for his alleged involvement in the
   2005 death of Teresa Halbach.…
-displayOrder: 6
+displayOrder: 4
 heroImage: ''
 importance: 39.0
 pubDate: '2027-01-01T23:40:54Z'

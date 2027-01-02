@@ -5,7 +5,7 @@ countryCode: US
 description: Fox 11's Ross Palombo conducted a live weather update from Hancock Park,
   where he interviewed a man about flooding in the area. The man he interviewed was
   actor Thomas Lennon, but…
-displayOrder: 4
+displayOrder: 3
 heroImage: ''
 importance: 37.0
 pubDate: '2027-01-02T01:44:17Z'

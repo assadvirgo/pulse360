@@ -5,7 +5,7 @@ countryCode: US
 description: Terri White, a musical theater actor known for her roles in Broadway
   productions such as "Ain’t Misbehavin’" and "Chicago," has died at the age of 73.
   She passed away at a hospice…
-displayOrder: 8
+displayOrder: 999
 heroImage: ''
 importance: 53.0
 pubDate: '2027-01-01T17:31:35Z'

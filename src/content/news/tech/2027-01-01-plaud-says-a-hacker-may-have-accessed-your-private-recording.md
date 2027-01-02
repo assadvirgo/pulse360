@@ -3,7 +3,7 @@ category: Tech
 description: Plaud announced a data breach, indicating that a hacker may have accessed
   users' private recordings, transcriptions, and AI summaries. The company is known
   for its AI voice…
-displayOrder: 1
+displayOrder: 2
 heroImage: ''
 importance: 59.2
 pubDate: '2027-01-01T21:08:31Z'

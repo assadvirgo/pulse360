@@ -5,7 +5,7 @@ countryCode: US
 description: Anthropic reported that it "unintentionally" sent chat titles and location
   data to the third-party fraud prevention platform, Sift, for over two years. The
   company acknowledged…
-displayOrder: 9
+displayOrder: 25
 heroImage: ''
 importance: 48.2
 pubDate: '2027-01-01T16:56:47Z'
